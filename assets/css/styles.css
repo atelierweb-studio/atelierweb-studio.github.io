@@ -553,7 +553,7 @@ html[lang="vi"] .hero h1{font-size:clamp(32px,3.6vw,50px);line-height:1.2}
 /* ==========================================================================
    PROCESS
    ========================================================================== */
-.steps{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--charcoal-12)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--charcoal-12)}
 .step{padding:26px 20px 0 0;border-right:1px solid var(--charcoal-12);position:relative}
 .step:last-child{border-right:0}
 .step .step-n{
@@ -995,7 +995,7 @@ details.faq:first-child{border-top:1px solid var(--charcoal-12)}
   .why-item{padding:26px 22px 24px 0;border-bottom:1px solid var(--charcoal-12)}
   .why-item:nth-child(2){border-right:0}
   .why-item:nth-child(3),.why-item:nth-child(4){border-bottom:0}
-  .steps{grid-template-columns:repeat(5,1fr)}
+  .steps{grid-template-columns:repeat(4,1fr)}
   .cat-tree{grid-template-columns:repeat(2,1fr)}
   .order-card-body{grid-template-columns:1fr 1fr}
   .order-card-body .oc-block:nth-child(2){border-right:0}

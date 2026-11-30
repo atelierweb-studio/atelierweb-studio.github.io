@@ -15,7 +15,7 @@
     { key: 'nav_home', href: 'index.html#top', page: 'home' },
     { key: 'nav_service', href: 'services.html', page: 'services' },
     { key: 'nav_portfolio', href: 'index.html#portfolio', page: 'portfolio' },
-    { key: 'nav_process', href: 'index.html#process', page: 'process' },
+    { key: 'nav_process', href: 'index.html#how-we-work', page: 'process' },
     { key: 'nav_about', href: 'index.html#about', page: 'about' },
     { key: 'nav_contact', href: 'index.html#contact', page: 'contact' }
   ];
