@@ -240,7 +240,7 @@
     ['biz_email_l', 'Contact', '고객문의', 'お問い合わせ', '联系', 'Contacto', 'Liên hệ'],
     ['biz_tel_l', 'Phone', '전화', '電話', '电话', 'Teléfono', 'Điện thoại'],
     ['biz_mailorder_l', 'Mail-order sales', '통신판매업 신고', '通信販売業の届出', '网络销售备案', 'Venta a distancia', 'Bán hàng online'],
-    ['biz_mailorder_v', 'Registration pending — filed once the PG purchase-safety (escrow) certificate is issued', 'PG 구매안전서비스 확인증 발급 후 신고 등록 예정', 'PG購入安全サービス証明書の発行後に届出予定', '待支付机构出具购买安全证明后备案', 'Pendiente: se registra al emitirse el certificado del PG', 'Chờ chứng nhận escrow của PG để đăng ký'],
+    ['biz_mailorder_v', 'No. 2026-Gyeongbuk Gumi-1017', '제 2026-경북구미-1017 호', '第 2026-慶北亀尾-1017 号', '第 2026-庆北龟尾-1017 号', 'N.º 2026-Gyeongbuk Gumi-1017', 'Số 2026-Gyeongbuk Gumi-1017'],
     ['foot_refund', 'Refunds: 100% before work begins; once design or development has started, settlement is agreed according to the stage reached.', '환불·취소: 작업 착수 전에는 100% 환불 가능하며, 시안·개발 착수 후에는 진행 단계에 따라 협의해 정산합니다.', '返金・キャンセル：着手前は100%返金、デザイン・開発着手後は進行段階に応じて協議のうえ精算します。', '退款与取消：开工前 100% 退款；设计或开发开始后按进度协商结算。', 'Reembolsos: 100% antes de empezar; después se acuerda según la etapa.', 'Hoàn tiền: 100% trước khi bắt đầu; sau đó thoả thuận theo giai đoạn.'],
     ['foot_rights', '© 2026 Atelier Web', '© 2026 Atelier Web', '© 2026 Atelier Web', '© 2026 Atelier Web', '© 2026 Atelier Web', '© 2026 Atelier Web'],
     ['foot_lang', 'Language: EN · KO · JA · ZH · ES · VI', '언어: EN · KO · JA · ZH · ES · VI', '言語: EN · KO · JA · ZH · ES · VI', '语言: EN · KO · JA · ZH · ES · VI', 'Idioma: EN · KO · JA · ZH · ES · VI', 'Ngôn ngữ: EN · KO · JA · ZH · ES · VI'],
