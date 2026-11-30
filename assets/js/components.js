@@ -82,10 +82,6 @@
   }
 
   function footer() {
-    var cats = C.categories.map(function (c) {
-      return '<li><a href="services.html#cat-' + c.id + '" data-i18n-cat="' + c.id + '">' + tv(c.name) + '</a></li>';
-    }).join('');
-
     return '' +
       '<footer class="cw-footer">' +
       '  <div class="wrap">' +
@@ -93,25 +89,6 @@
       '      <div>' +
       '        <div class="foot-brand"><span class="cw-brand-mark">AW</span><strong>Atelier Web</strong></div>' +
       '        <p data-i18n="foot_tagline">' + t('foot_tagline') + '</p>' +
-      '      </div>' +
-      '      <div>' +
-      '        <h4 data-i18n="foot_nav">' + t('foot_nav') + '</h4>' +
-      '        <ul>' + NAV.map(function (n) { return '<li><a href="' + n.href + '" data-i18n="' + n.key + '">' + t(n.key) + '</a></li>'; }).join('') + '</ul>' +
-      '      </div>' +
-      '      <div>' +
-      '        <h4 data-i18n="foot_products">' + t('foot_products') + '</h4>' +
-      '        <ul>' + cats + '</ul>' +
-      '      </div>' +
-      '      <div>' +
-      '        <h4 data-i18n="foot_account">' + t('foot_account') + '</h4>' +
-      '        <ul>' +
-      '          <li><a href="order.html" data-i18n="nav_cart">' + t('nav_cart') + '</a></li>' +
-      '          <li><a href="mypage.html" data-i18n="nav_mypage">' + t('nav_mypage') + '</a></li>' +
-      '          <li><a href="submit.html" data-i18n="sub_kicker">' + t('sub_kicker') + '</a></li>' +
-      '          <li><a href="admin.html" data-i18n="nav_admin">' + t('nav_admin') + '</a></li>' +
-      '          <li><button type="button" data-legal="privacy" data-i18n="foot_privacy">' + t('foot_privacy') + '</button></li>' +
-      '          <li><button type="button" data-legal="terms" data-i18n="foot_terms">' + t('foot_terms') + '</button></li>' +
-      '        </ul>' +
       '      </div>' +
       '    </div>' +
       '    <div class="foot-biz">' +
@@ -129,8 +106,14 @@
       '      <p class="foot-refund" data-i18n="foot_refund">' + t('foot_refund') + '</p>' +
       '    </div>' +
       '    <div class="foot-bottom">' +
-      '      <span data-i18n="foot_rights">' + t('foot_rights') + '</span>' +
-      '      <span data-i18n="foot_lang">' + t('foot_lang') + '</span>' +
+      '      <div class="foot-legal">' +
+      '        <button type="button" data-legal="privacy" data-i18n="foot_privacy">' + t('foot_privacy') + '</button>' +
+      '        <button type="button" data-legal="terms" data-i18n="foot_terms">' + t('foot_terms') + '</button>' +
+      '      </div>' +
+      '      <div class="foot-meta">' +
+      '        <span data-i18n="foot_rights">' + t('foot_rights') + '</span>' +
+      '        <span data-i18n="foot_lang">' + t('foot_lang') + '</span>' +
+      '      </div>' +
       '    </div>' +
       '  </div>' +
       '</footer>';
