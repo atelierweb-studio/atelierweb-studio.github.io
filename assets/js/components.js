@@ -186,14 +186,18 @@
   function productCard(p) {
     var cat = C.cat(p.cat);
     var buy = p.price.mode === 'fixed';
+    /* a product with a photograph shows it alone — no tonal block, code label or big word over it */
+    var thumb = p.img
+      ? '<div class="prod-thumb has-shot"><img src="' + p.img + '" alt="' + String(tv(p.name)).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;') + '" loading="lazy" decoding="async" width="1200" height="825"></div>'
+      : '<div class="prod-thumb">' +
+        '    <div class="th-fill ' + (p.tone || 'th-a') + '"></div>' +
+        '    <span class="th-label">' + cat.code + '</span>' +
+        '    <span class="th-no">' + String(p.order).padStart(2, '0') + '</span>' +
+        '    <span class="th-word">' + p.word + '</span>' +
+        '  </div>';
     return '' +
       '<a class="prod-card" href="product.html?id=' + p.id + '">' +
-      '  <div class="prod-thumb">' +
-      '    <div class="th-fill ' + (p.tone || 'th-a') + '"></div>' +
-      '    <span class="th-label">' + cat.code + '</span>' +
-      '    <span class="th-no">' + String(p.order).padStart(2, '0') + '</span>' +
-      '    <span class="th-word">' + p.word + '</span>' +
-      '  </div>' +
+      thumb +
       '  <div class="prod-body">' +
       '    <span class="prod-cat">' + tv(cat.name) + '</span>' +
       '    <h3 class="prod-name">' + tv(p.name) + '</h3>' +

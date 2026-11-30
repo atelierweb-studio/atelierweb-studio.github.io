@@ -119,7 +119,7 @@
   var products = [
     /* ① 상세페이지 디자인 -------------------------------------------------- */
     {
-      id: 'detail-page', cat: 'detail', tone: 'th-b', word: 'DETAIL', featured: true, order: 1,
+      id: 'detail-page', img: 'assets/img/products/detail-page.jpg', cat: 'detail', tone: 'th-b', word: 'DETAIL', featured: true, order: 1,
       price: { mode: 'fixed', currency: 'KRW', base: 100000, fromInclVat: 110000 },
       name: L('Detail Page Production', '상세페이지 제작', '詳細ページ制作', '详情页制作', 'Producción de página de producto', 'Thiết kế trang chi tiết'),
       desc: L('A single product detail page, designed around your photos and delivered as final images. 10,000px standard.',
@@ -181,7 +181,7 @@
         'Chỉnh sửa cơ bản gồm chữ, ảnh và bố cục trong hướng đã chốt, một lần. Làm lại toàn bộ hoặc đổi độ dài tính phí riêng.')
     },
     {
-      id: 'detail-renewal', cat: 'detail', tone: 'th-a', word: 'RENEW', order: 2,
+      id: 'detail-renewal', img: 'assets/img/products/detail-renewal.jpg', cat: 'detail', tone: 'th-a', word: 'RENEW', order: 2,
       price: { mode: 'quote', currency: 'KRW' },
       name: L('Detail Page Renewal', '상세페이지 리뉴얼', '詳細ページリニューアル', '详情页改版', 'Renovación de página', 'Làm mới trang chi tiết'),
       desc: L('We rebuild an existing page that no longer converts — new structure, same product facts.',
@@ -193,7 +193,7 @@
       quoteFrom: L('Quoted after reviewing the current page', '현재 페이지를 확인한 뒤 견적 안내', '現行ページを確認して見積もり', '查看现有页面后报价', 'Se cotiza tras revisar la página actual', 'Báo giá sau khi xem trang hiện tại')
     },
     {
-      id: 'detail-plan', cat: 'detail', tone: 'th-c', word: 'PLAN', featured: true, order: 3, preset: { plan: 'included' },
+      id: 'detail-plan', img: 'assets/img/products/detail-plan.jpg', cat: 'detail', tone: 'th-c', word: 'PLAN', featured: true, order: 3, preset: { plan: 'included' },
       price: { mode: 'fixed', currency: 'KRW', base: 150000, fromInclVat: 165000 },
       name: L('Detail Page with Planning', '기획 포함 상세페이지', '企画込み詳細ページ', '含策划详情页', 'Página con planificación', 'Trang chi tiết có kế hoạch'),
       desc: L('We plan the structure and write the copy, then design the page. 10,000px standard, planning included.',
@@ -210,7 +210,7 @@
         'Mở cùng công cụ tính với mục kế hoạch đã chọn. 10.000px có kế hoạch: 165.000 KRW gồm VAT.')
     },
     {
-      id: 'detail-bulk', cat: 'detail', tone: 'th-g', word: 'BULK', order: 4,
+      id: 'detail-bulk', img: 'assets/img/products/detail-bulk.jpg', cat: 'detail', tone: 'th-g', word: 'BULK', order: 4,
       price: { mode: 'quote', currency: 'KRW' },
       name: L('Bulk Detail Pages', '대량 상세페이지 제작', '大量詳細ページ制作', '批量详情页', 'Páginas en volumen', 'Trang chi tiết số lượng lớn'),
       desc: L('Five pages or more on one template system, with a shared component library and staged delivery.',
@@ -224,7 +224,7 @@
 
     /* ② 웹사이트 제작 (기존 상품 유지) -------------------------------------- */
     {
-      id: 'web-starter', cat: 'website', tone: 'th-a', word: 'STARTER', order: 5, legacy: true,
+      id: 'web-starter', img: 'assets/img/products/web-starter.jpg', cat: 'website', tone: 'th-a', word: 'STARTER', order: 5, legacy: true,
       price: { mode: 'quote', currency: 'KRW', amountFrom: 550000 },
       name: L('Starter · 1-Page', 'Starter · 1페이지', 'Starter・1ページ', 'Starter 单页', 'Starter · 1 página', 'Starter · 1 trang'),
       desc: L('One page, done well. For a new brand, a launch or a single offer.', '한 페이지를 제대로. 새 브랜드, 런칭, 단일 상품 소개에.', '1ページを丁寧に。新ブランド、ローンチ、単一サービスの紹介に。', '把一页做好。适合新品牌、上线或单一服务。', 'Una página bien hecha, para una marca nueva o un lanzamiento.', 'Một trang chỉn chu cho thương hiệu mới hoặc ra mắt.'),
@@ -236,7 +236,7 @@
       ]
     },
     {
-      id: 'web-business', cat: 'website', tone: 'th-d', word: 'BUSINESS', order: 6, legacy: true,
+      id: 'web-business', img: 'assets/img/products/web-business.jpg', cat: 'website', tone: 'th-d', word: 'BUSINESS', order: 6, legacy: true,
       price: { mode: 'quote', currency: 'KRW', amountFrom: 1200000 },
       name: L('Business · Multi-Page', 'Business · 멀티 페이지', 'Business・複数ページ', 'Business 多页', 'Business · multipágina', 'Business · nhiều trang'),
       desc: L('For shops, clinics and local service businesses.', '매장, 클리닉, 지역 서비스업에.', '店舗、クリニック、地域サービス業に。', '适合门店、诊所与本地服务业。', 'Para tiendas, clínicas y servicios locales.', 'Cho cửa hàng, phòng khám và dịch vụ địa phương.'),
@@ -248,7 +248,7 @@
       ]
     },
     {
-      id: 'web-global', cat: 'website', tone: 'th-b', word: 'GLOBAL', order: 7, legacy: true,
+      id: 'web-global', img: 'assets/img/products/web-global.jpg', cat: 'website', tone: 'th-b', word: 'GLOBAL', order: 7, legacy: true,
       price: { mode: 'quote', currency: 'KRW', amountFrom: 2000000 },
       name: L('Global Multilingual Pro', 'Global Multilingual Pro', 'Global Multilingual Pro', 'Global Multilingual Pro', 'Global Multilingual Pro', 'Global Multilingual Pro'),
       desc: L('Two days, six markets. For teams selling across borders from day one.', '이틀이면 여섯 시장. 첫날부터 국경을 넘어 판매하는 팀에.', '2日で6市場。初日から国境を越えて販売するチームに。', '两天进入六个市场，适合起步即跨境的团队。', 'Dos días, seis mercados, para equipos que venden fuera desde el inicio.', 'Hai ngày, sáu thị trường cho đội bán xuyên biên giới.'),
@@ -261,70 +261,70 @@
     },
 
     /* ③ 웹디자인 ------------------------------------------------------------ */
-    { id: 'web-banner', cat: 'webdesign', tone: 'th-c', word: 'BANNER', order: 8, price: { mode: 'fixed', currency: 'KRW', base: 30000, fromInclVat: 33000 }, qty: { min: 1, max: 9, def: 1 },
+    { id: 'web-banner', img: 'assets/img/products/web-banner.jpg', cat: 'webdesign', tone: 'th-c', word: 'BANNER', order: 8, price: { mode: 'fixed', currency: 'KRW', base: 30000, fromInclVat: 33000 }, qty: { min: 1, max: 9, def: 1 },
       name: L('Web Banner', '웹배너', 'ウェブバナー', '网页横幅', 'Banner web', 'Banner web'),
       desc: L('Small, sharp banner sets for a site header, sidebar or campaign slot.', '사이트 상단·사이드·캠페인 영역에 들어가는 배너 세트입니다.', 'サイト上部・サイド・キャンペーン枠に入るバナーセット。', '用于站点头部、侧栏或活动位的横幅套组。', 'Juegos de banners para cabecera, lateral o campaña.', 'Bộ banner cho đầu trang, cột bên hoặc chiến dịch.') },
-    { id: 'web-event', cat: 'webdesign', tone: 'th-a', word: 'EVENT', order: 9, price: { mode: 'fixed', currency: 'KRW', base: 80000, fromInclVat: 88000 }, qty: { min: 1, max: 9, def: 1 },
+    { id: 'web-event', img: 'assets/img/products/web-event.jpg', cat: 'webdesign', tone: 'th-a', word: 'EVENT', order: 9, price: { mode: 'fixed', currency: 'KRW', base: 80000, fromInclVat: 88000 }, qty: { min: 1, max: 9, def: 1 },
       name: L('Event Page', '이벤트페이지', 'イベントページ', '活动页', 'Página de evento', 'Trang sự kiện'),
       desc: L('A one-scroll landing page for a sale, opening or seasonal campaign.', '세일·오픈·시즌 캠페인을 위한 원스크롤 랜딩 페이지입니다.', 'セール・開業・季節キャンペーンの1スクロールLP。', '用于促销、开业或季节活动的单页落地页。', 'Landing de un scroll para una oferta o campaña.', 'Landing một cuộn cho khuyến mãi hoặc mở bán.') },
-    { id: 'web-promo', cat: 'webdesign', tone: 'th-f', word: 'PROMO', order: 10, price: { mode: 'fixed', currency: 'KRW', base: 120000, fromInclVat: 132000 }, qty: { min: 1, max: 9, def: 1 },
+    { id: 'web-promo', img: 'assets/img/products/web-promo.jpg', cat: 'webdesign', tone: 'th-f', word: 'PROMO', order: 10, price: { mode: 'fixed', currency: 'KRW', base: 120000, fromInclVat: 132000 }, qty: { min: 1, max: 9, def: 1 },
       name: L('Promotion Page', '프로모션 페이지', 'プロモーションページ', '推广页', 'Página promocional', 'Trang khuyến mãi'),
       desc: L('A campaign page with a clear offer, proof and one action.', '혜택·근거·행동 하나가 분명한 캠페인 페이지입니다.', '特典・根拠・行動が明確なキャンペーンページ。', '卖点、信任与行动一目了然的推广页。', 'Página de campaña con oferta, prueba y una acción.', 'Trang chiến dịch với ưu đãi, bằng chứng và một hành động.') },
-    { id: 'web-popup', cat: 'webdesign', tone: 'th-h', word: 'POP-UP', order: 11, price: { mode: 'fixed', currency: 'KRW', base: 30000, fromInclVat: 33000 }, qty: { min: 1, max: 9, def: 1 },
+    { id: 'web-popup', img: 'assets/img/products/web-popup.jpg', cat: 'webdesign', tone: 'th-h', word: 'POP-UP', order: 11, price: { mode: 'fixed', currency: 'KRW', base: 30000, fromInclVat: 33000 }, qty: { min: 1, max: 9, def: 1 },
       name: L('Pop-up Image', '팝업 이미지', 'ポップアップ画像', '弹窗图片', 'Imagen emergente', 'Ảnh pop-up'),
       desc: L('Popup artwork sized for the platform that shows it.', '노출되는 플랫폼 규격에 맞춘 팝업 이미지입니다.', '表示されるプラットフォームの規格に合わせたポップアップ。', '按展示平台规格制作的弹窗图。', 'Arte emergente al tamaño de la plataforma.', 'Ảnh pop-up đúng quy cách nền tảng.') },
-    { id: 'web-smartstore', cat: 'webdesign', tone: 'th-g', word: 'STORE', order: 12, price: { mode: 'fixed', currency: 'KRW', base: 100000, fromInclVat: 110000 }, qty: { min: 1, max: 9, def: 1 },
+    { id: 'web-smartstore', img: 'assets/img/products/web-smartstore.jpg', cat: 'webdesign', tone: 'th-g', word: 'STORE', order: 12, price: { mode: 'fixed', currency: 'KRW', base: 100000, fromInclVat: 110000 }, qty: { min: 1, max: 9, def: 1 },
       name: L('Smart Store Design', '스마트스토어 디자인', 'スマートストアデザイン', '智能商店设计', 'Diseño de Smart Store', 'Thiết kế Smart Store'),
       desc: L('Store skin, category images and thumbnail rules for a marketplace shop.', '마켓플레이스 매장의 스킨·카테고리 이미지·썸네일 규칙을 정리합니다.', 'モール店舗のスキン・カテゴリ画像・サムネイル規則を整えます。', '整理平台店铺皮肤、分类图与缩略图规则。', 'Skin de tienda, imágenes de categoría y reglas de miniaturas.', 'Giao diện shop, ảnh danh mục và quy tắc thumbnail.') },
 
     /* ④ SNS 디자인 ---------------------------------------------------------- */
-    { id: 'sns-feed', cat: 'sns', tone: 'th-e', word: 'FEED', order: 13, price: { mode: 'fixed', currency: 'KRW', base: 50000, fromInclVat: 55000 }, qty: { min: 1, max: 9, def: 1 },
+    { id: 'sns-feed', img: 'assets/img/products/sns-feed.jpg', cat: 'sns', tone: 'th-e', word: 'FEED', order: 13, price: { mode: 'fixed', currency: 'KRW', base: 50000, fromInclVat: 55000 }, qty: { min: 1, max: 9, def: 1 },
       name: L('Instagram Feed', '인스타그램 피드', 'Instagramフィード', 'Instagram 帖文', 'Feed de Instagram', 'Feed Instagram'),
       desc: L('A grid of feed posts that reads as one brand at a glance.', '한눈에 하나의 브랜드로 읽히는 피드 그리드입니다.', '一目で1つのブランドに見えるフィードグリッド。', '一眼看去像一个品牌的帖文网格。', 'Una cuadrícula de publicaciones que se lee como una marca.', 'Lưới bài đăng đọc như một thương hiệu.') },
-    { id: 'sns-cardnews', cat: 'sns', tone: 'th-a', word: 'CARD NEWS', order: 14, price: { mode: 'fixed', currency: 'KRW', base: 80000, fromInclVat: 88000 }, qty: { min: 1, max: 9, def: 1 },
+    { id: 'sns-cardnews', img: 'assets/img/products/sns-cardnews.jpg', cat: 'sns', tone: 'th-a', word: 'CARD NEWS', order: 14, price: { mode: 'fixed', currency: 'KRW', base: 80000, fromInclVat: 88000 }, qty: { min: 1, max: 9, def: 1 },
       name: L('Card News', '카드뉴스', 'カードニュース', '卡片新闻', 'Card news', 'Card news'),
       desc: L('A swipeable card sequence for one message, built to the last slide.', '하나의 메시지를 마지막 장까지 설계한 카드뉴스 시퀀스입니다.', '1つのメッセージを最後まで設計したカードニュース。', '围绕一个信息设计到最后一页的卡片序列。', 'Secuencia de tarjetas para un mensaje, diseñada hasta el final.', 'Chuỗi thẻ cho một thông điệp, thiết kế đến thẻ cuối.') },
-    { id: 'sns-ad', cat: 'sns', tone: 'th-g', word: 'AD SET', order: 15, price: { mode: 'fixed', currency: 'KRW', base: 60000, fromInclVat: 66000 }, qty: { min: 1, max: 9, def: 1 },
+    { id: 'sns-ad', img: 'assets/img/products/sns-ad.jpg', cat: 'sns', tone: 'th-g', word: 'AD SET', order: 15, price: { mode: 'fixed', currency: 'KRW', base: 60000, fromInclVat: 66000 }, qty: { min: 1, max: 9, def: 1 },
       name: L('SNS Ad Banner', 'SNS 광고 배너', 'SNS広告バナー', 'SNS 广告横幅', 'Banner publicitario', 'Banner quảng cáo'),
       desc: L('Ad creatives in every ratio the channel asks for.', '채널이 요구하는 모든 비율로 광고 소재를 준비합니다.', 'チャンネルが求める全比率で広告クリエイティブを用意。', '按渠道要求的全部比例准备广告素材。', 'Creativos en todas las proporciones que pide el canal.', 'Ấn phẩm đủ mọi tỷ lệ kênh yêu cầu.') },
-    { id: 'sns-promo', cat: 'sns', tone: 'th-c', word: 'CONTENT', order: 16, price: { mode: 'fixed', currency: 'KRW', base: 100000, fromInclVat: 110000 }, qty: { min: 1, max: 9, def: 1 },
+    { id: 'sns-promo', img: 'assets/img/products/sns-promo.jpg', cat: 'sns', tone: 'th-c', word: 'CONTENT', order: 16, price: { mode: 'fixed', currency: 'KRW', base: 100000, fromInclVat: 110000 }, qty: { min: 1, max: 9, def: 1 },
       name: L('Online Promo Content', '온라인 홍보 콘텐츠', 'オンライン広報コンテンツ', '线上宣传内容', 'Contenido promocional', 'Nội dung quảng bá'),
       desc: L('A set of images and short copy for a launch or a seasonal push.', '런칭·시즌 홍보를 위한 이미지 세트와 짧은 카피입니다.', 'ローンチや季節PR向けの画像セットと短いコピー。', '为上线或季节推广准备的图片套组与短文案。', 'Set de imágenes y textos breves para un lanzamiento.', 'Bộ ảnh và nội dung ngắn cho ra mắt.') },
 
     /* ⑤ 인쇄 디자인 ---------------------------------------------------------- */
-    { id: 'print-card', cat: 'print', tone: 'th-f', word: 'CARD', order: 17, price: { mode: 'fixed', currency: 'KRW', base: 50000, fromInclVat: 55000 }, qty: { min: 1, max: 9, def: 1 },
+    { id: 'print-card', img: 'assets/img/products/print-card.jpg', cat: 'print', tone: 'th-f', word: 'CARD', order: 17, price: { mode: 'fixed', currency: 'KRW', base: 50000, fromInclVat: 55000 }, qty: { min: 1, max: 9, def: 1 },
       name: L('Business Card', '명함', '名刺', '名片', 'Tarjeta de visita', 'Danh thiếp'),
       desc: L('Front and back, print-ready, with the paper and finish noted for the printer.', '앞면·뒷면 인쇄용 원고와 인쇄소 전달용 용지·후가공 메모를 함께 드립니다.', '表裏の入稿データと、用紙・加工の指示メモを添えます。', '正反面印刷文件，并附纸张与工艺说明。', 'Anverso y reverso listos para imprimir, con nota de papel y acabado.', 'Hai mặt sẵn in, kèm ghi chú giấy và gia công.') },
-    { id: 'print-xbanner', cat: 'print', tone: 'th-a', word: 'X-BANNER', order: 18, price: { mode: 'fixed', currency: 'KRW', base: 50000, fromInclVat: 55000 }, qty: { min: 1, max: 9, def: 1 },
+    { id: 'print-xbanner', img: 'assets/img/products/print-xbanner.jpg', cat: 'print', tone: 'th-a', word: 'X-BANNER', order: 18, price: { mode: 'fixed', currency: 'KRW', base: 50000, fromInclVat: 55000 }, qty: { min: 1, max: 9, def: 1 },
       name: L('X-Banner', 'X배너', 'Xバナー', 'X 展架', 'X-Banner', 'X-banner'),
       desc: L('Standing banner artwork at the printer’s output size.', '인쇄소 출력 규격에 맞춘 X배너 원고입니다.', '印刷所の出力規格に合わせたXバナー入稿データ。', '按印刷厂输出尺寸制作的 X 展架画面。', 'Arte de banner de pie al tamaño de salida.', 'File X-banner đúng khổ nhà in.') },
-    { id: 'print-banner', cat: 'print', tone: 'th-d', word: 'BANNER', order: 19, price: { mode: 'fixed', currency: 'KRW', base: 50000, fromInclVat: 55000 }, qty: { min: 1, max: 9, def: 1 },
+    { id: 'print-banner', img: 'assets/img/products/print-banner.jpg', cat: 'print', tone: 'th-d', word: 'BANNER', order: 19, price: { mode: 'fixed', currency: 'KRW', base: 50000, fromInclVat: 55000 }, qty: { min: 1, max: 9, def: 1 },
       name: L('Large Banner', '현수막', 'のぼり・横断幕', '横幅布幔', 'Lona de gran formato', 'Băng rôn lớn'),
       desc: L('Outdoor banner artwork with distance-readable type.', '멀리서도 읽히는 타이포로 설계한 옥외 현수막 원고입니다.', '遠くから読める文字組みの屋外幕データ。', '远距离可读的户外布幔画面。', 'Arte para exterior con tipografía legible a distancia.', 'File ngoài trời với chữ đọc được từ xa.') },
-    { id: 'print-menu', cat: 'print', tone: 'th-c', word: 'MENU', order: 20, price: { mode: 'fixed', currency: 'KRW', base: 60000, fromInclVat: 66000 }, qty: { min: 1, max: 9, def: 1 },
+    { id: 'print-menu', img: 'assets/img/products/print-menu.jpg', cat: 'print', tone: 'th-c', word: 'MENU', order: 20, price: { mode: 'fixed', currency: 'KRW', base: 60000, fromInclVat: 66000 }, qty: { min: 1, max: 9, def: 1 },
       name: L('Menu Board', '메뉴판', 'メニューボード', '菜单板', 'Carta / menú', 'Bảng menu'),
       desc: L('A menu laid out for the way the shop actually serves.', '매장 운영 방식에 맞춰 정보 위계를 잡은 메뉴판입니다.', '店舗の運用に合わせた情報階層のメニュー。', '按门店实际运营方式编排信息层级的菜单。', 'Carta organizada según cómo sirve realmente el local.', 'Menu sắp xếp theo cách quán vận hành.') },
-    { id: 'print-poster', cat: 'print', tone: 'th-g', word: 'POSTER', order: 21, price: { mode: 'fixed', currency: 'KRW', base: 70000, fromInclVat: 77000 }, qty: { min: 1, max: 9, def: 1 },
+    { id: 'print-poster', img: 'assets/img/products/print-poster.jpg', cat: 'print', tone: 'th-g', word: 'POSTER', order: 21, price: { mode: 'fixed', currency: 'KRW', base: 70000, fromInclVat: 77000 }, qty: { min: 1, max: 9, def: 1 },
       name: L('Poster', '포스터', 'ポスター', '海报', 'Póster', 'Poster'),
       desc: L('One strong image and one message, sized for the wall it hangs on.', '하나의 이미지와 하나의 메시지로 정리한 포스터입니다.', '1つの画像と1つのメッセージに絞ったポスター。', '一个画面、一个信息的海报。', 'Una imagen y un mensaje, al tamaño del muro.', 'Một hình ảnh, một thông điệp, đúng khổ treo.') },
-    { id: 'print-flyer', cat: 'print', tone: 'th-a', word: 'FLYER', order: 22, price: { mode: 'fixed', currency: 'KRW', base: 60000, fromInclVat: 66000 }, qty: { min: 1, max: 9, def: 1 },
+    { id: 'print-flyer', img: 'assets/img/products/print-flyer.jpg', cat: 'print', tone: 'th-a', word: 'FLYER', order: 22, price: { mode: 'fixed', currency: 'KRW', base: 60000, fromInclVat: 66000 }, qty: { min: 1, max: 9, def: 1 },
       name: L('Flyer', '전단지', 'チラシ', '传单', 'Folleto', 'Tờ rơi'),
       desc: L('A hand-out sheet with a single offer and a clear next step.', '혜택 하나와 다음 행동이 분명한 배포용 전단입니다.', '特典1つと次の行動が明確な配布用チラシ。', '单一优惠与明确下一步的派发传单。', 'Hoja con una oferta y un paso siguiente claro.', 'Tờ rơi một ưu đãi, một bước tiếp theo rõ ràng.') },
-    { id: 'print-leaflet', cat: 'print', tone: 'th-h', word: 'LEAFLET', order: 23, price: { mode: 'fixed', currency: 'KRW', base: 180000, fromInclVat: 198000 }, qty: { min: 1, max: 9, def: 1 },
+    { id: 'print-leaflet', img: 'assets/img/products/print-leaflet.jpg', cat: 'print', tone: 'th-h', word: 'LEAFLET', order: 23, price: { mode: 'fixed', currency: 'KRW', base: 180000, fromInclVat: 198000 }, qty: { min: 1, max: 9, def: 1 },
       name: L('Leaflet', '리플렛', 'リーフレット', '折页', 'Díptico / tríptico', 'Tờ gấp'),
       desc: L('Folded leaflet with a panel-by-panel reading order.', '접히는 면 순서대로 읽히도록 설계한 리플렛입니다.', '折り面ごとの読み順を設計したリーフレット。', '按折页面顺序设计阅读节奏的折页。', 'Díptico con orden de lectura panel a panel.', 'Tờ gấp với thứ tự đọc từng mặt.') },
-    { id: 'print-etc', cat: 'print', tone: 'th-f', word: 'PRINT', order: 24, price: { mode: 'quote', currency: 'KRW' },
+    { id: 'print-etc', img: 'assets/img/products/print-etc.jpg', cat: 'print', tone: 'th-f', word: 'PRINT', order: 24, price: { mode: 'quote', currency: 'KRW' },
       name: L('Other Print Items', '기타 인쇄물', 'その他印刷物', '其他印刷品', 'Otros impresos', 'Ấn phẩm in khác'),
       desc: L('Signage, stickers, packaging inserts — tell us the item and the printer.', '사인물, 스티커, 패키지 동봉물 등 품목과 인쇄소를 알려 주세요.', 'サインツール、ステッカー、同梱物など、品目と印刷所をお知らせください。', '标识、贴纸、包装附件等，请告知品项与印刷厂。', 'Señalética, pegatinas, insertos: dinos el artículo y la imprenta.', 'Biển hiệu, sticker, phụ kiện đóng gói: cho chúng tôi biết hạng mục và nhà in.') },
 
     /* ⑥ 디자인 패키지 -------------------------------------------------------- */
-    { id: 'pkg-brand', cat: 'package', tone: 'th-d', word: 'BRAND', order: 25, price: { mode: 'fixed', currency: 'KRW', base: 350000, fromInclVat: 385000 }, qty: { min: 1, max: 9, def: 1 },
+    { id: 'pkg-brand', img: 'assets/img/products/pkg-brand.jpg', cat: 'package', tone: 'th-d', word: 'BRAND', order: 25, price: { mode: 'fixed', currency: 'KRW', base: 350000, fromInclVat: 385000 }, qty: { min: 1, max: 9, def: 1 },
       name: L('Brand Promo Package', '브랜드 홍보 패키지', 'ブランドPRパッケージ', '品牌宣传套餐', 'Paquete de marca', 'Gói quảng bá thương hiệu'),
       desc: L('Identity pieces, detail page and SNS set planned as one brand system.', '아이덴티티물·상세페이지·SNS 세트를 하나의 브랜드 시스템으로 기획합니다.', 'アイデンティティ・詳細ページ・SNSを1つのブランド体系として企画。', '把品牌物料、详情页与 SNS 套组作为一套品牌系统策划。', 'Identidad, página de producto y set SNS como un sistema de marca.', 'Nhận diện, trang chi tiết và bộ SNS trong một hệ thống thương hiệu.') },
-    { id: 'pkg-shop', cat: 'package', tone: 'th-g', word: 'LAUNCH', order: 26, price: { mode: 'fixed', currency: 'KRW', base: 380000, fromInclVat: 418000 }, qty: { min: 1, max: 9, def: 1 },
+    { id: 'pkg-shop', img: 'assets/img/products/pkg-shop.jpg', cat: 'package', tone: 'th-g', word: 'LAUNCH', order: 26, price: { mode: 'fixed', currency: 'KRW', base: 380000, fromInclVat: 418000 }, qty: { min: 1, max: 9, def: 1 },
       name: L('Shop Launch Package', '쇼핑몰 오픈 패키지', 'ショップ開業パッケージ', '网店开业套餐', 'Paquete de apertura', 'Gói mở shop'),
       desc: L('Store skin, detail pages and launch creatives for an opening date.', '오픈일에 맞춰 스토어 스킨·상세페이지·런칭 소재를 함께 준비합니다.', '開業日に合わせてストアスキン・詳細ページ・ローンチ素材を用意。', '围绕开业日准备店铺皮肤、详情页与上线素材。', 'Skin de tienda, páginas y creativos para la fecha de apertura.', 'Giao diện shop, trang chi tiết và ấn phẩm khai trương.') },
-    { id: 'pkg-retainer', cat: 'package', tone: 'th-e', word: 'MONTHLY', order: 27, price: { mode: 'fixed', currency: 'KRW', base: 400000, fromInclVat: 440000 }, qty: { min: 1, max: 9, def: 1 },
+    { id: 'pkg-retainer', img: 'assets/img/products/pkg-retainer.jpg', cat: 'package', tone: 'th-e', word: 'MONTHLY', order: 27, price: { mode: 'fixed', currency: 'KRW', base: 400000, fromInclVat: 440000 }, qty: { min: 1, max: 9, def: 1 },
       name: L('Monthly Design Service', '정기 디자인 서비스', '定額デザインサービス', '包月设计服务', 'Servicio mensual', 'Dịch vụ thiết kế định kỳ'),
       desc: L('A monthly design slot for brands that publish every week.', '매주 콘텐츠를 내보내는 브랜드를 위한 월 단위 디자인 슬롯입니다.', '毎週発信するブランド向けの月額デザイン枠。', '为每周发布内容的品牌保留的按月设计额度。', 'Cupo de diseño mensual para marcas que publican cada semana.', 'Suất thiết kế hàng tháng cho thương hiệu đăng đều.') }
   ];
