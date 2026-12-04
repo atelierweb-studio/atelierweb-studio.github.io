@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ko" data-lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>해내음식품 — 인천 장류·식자재 제조 수출 (개념 시안)</title>
+<meta name="description" content="Concept preview for Haenaeum Food, an Incheon maker of jang, sauces and food ingredients with exports, in six languages.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#3E5147">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230F0E0B'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='13' fill='%23F5F1E8' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#F7F5EF; --bg2:#EFEBE1; --card:#FFFFFF; --ink:#15140F; --ink2:#43403A;
+    --muted:#787264; --line:rgba(21,20,15,.14); --accent:#8C5A2B; --accent2:#2E4038;
+    --tint:rgba(140,90,43,.08);
+    --serif:"New York",ui-serif,"Iowan Old Style","Palatino Linotype",Georgia,"Noto Serif KR",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Pretendard",Roboto,Arial,sans-serif;
+    --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+    --r:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+  h1,h2,h3{margin:0;font-family:var(--serif);font-weight:400;letter-spacing:-.01em}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 28px}
+  .eyebrow{font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
+  .topbar{position:fixed;inset:0 0 auto;z-index:50;background:var(--bg);background:color-mix(in srgb,var(--bg) 93%,transparent);
+    -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .topbar-in{max-width:1140px;margin:0 auto;padding:11px 28px;display:flex;align-items:center;gap:22px}
+  .brand{display:flex;flex-direction:column;line-height:1}
+  .brand strong{font-family:var(--serif);font-weight:400;font-size:20px;letter-spacing:.01em}
+  .brand i{font-style:normal;font-family:var(--mono);font-size:7.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+  .nav{display:flex;gap:18px}
+  .nav a{font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);
+    padding-bottom:3px;border-bottom:1px solid transparent}
+  .nav a:hover{color:var(--accent);border-color:var(--accent)}
+  .langs{display:flex;gap:5px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+  .langs::-webkit-scrollbar{display:none}
+  .lang{font-family:var(--mono);font-size:9.5px;border:1px solid var(--line);border-radius:99px;padding:6px 8px;
+    white-space:nowrap;color:var(--ink2);transition:.16s}
+  .lang:hover{border-color:var(--accent);color:var(--accent)}
+  .lang.is-on{background:var(--accent2);color:#fff;border-color:var(--accent2)}
+  .btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent2);color:#fff;border:1px solid var(--accent2);
+    font-family:var(--mono);font-size:9.5px;letter-spacing:.13em;text-transform:uppercase;padding:12px 18px;border-radius:99px;transition:.18s}
+  .btn:hover{background:var(--accent);border-color:var(--accent)}
+  .btn-sm{padding:9px 14px;font-size:8.5px;flex:0 0 auto}
+  .btn-ghost{background:transparent;color:var(--accent2);border-color:var(--line)}
+  .btn-ghost:hover{background:var(--accent2);color:#fff;border-color:var(--accent2)}
+
+  .hero{padding:132px 0 60px}
+  .hero-grid{display:grid;grid-template-columns:1.04fr .96fr;gap:48px;align-items:center}
+  .kicker{font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+  h1{margin-top:16px;font-size:clamp(36px,4.8vw,58px);line-height:1.05}
+  h1 em{font-style:italic;color:var(--accent)}
+  .hero p{margin:18px 0 0;font-size:15.5px;line-height:1.7;color:var(--ink2);max-width:46ch}
+  .hero-cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+  .art{position:relative;border-radius:20px;overflow:hidden;min-height:360px;border:1px solid var(--line);
+    background:linear-gradient(168deg,var(--bg2),var(--bg));
+    background-image:linear-gradient(168deg,var(--bg2),color-mix(in srgb,var(--accent) 12%,var(--bg2)))}
+  .art::before{content:"";position:absolute;width:280px;height:280px;border-radius:50%;left:-50px;top:-70px;
+    border:1px solid var(--line);border-color:color-mix(in srgb,var(--accent) 30%,transparent)}
+  .art::after{content:"";position:absolute;width:150px;height:150px;border-radius:50%;right:-30px;bottom:70px;
+    background:radial-gradient(circle at 35% 30%,#fff,transparent 70%)}
+  .art-note{position:absolute;left:22px;top:22px;font-family:var(--mono);font-size:8px;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--accent)}
+  .art-quote{position:absolute;left:22px;right:22px;top:46%;transform:translateY(-50%);font-family:var(--serif);
+    font-size:23px;line-height:1.28;color:var(--accent2);max-width:24ch}
+  .art-fact{position:absolute;left:22px;right:22px;bottom:20px;background:rgba(255,255,255,.86);border-radius:12px;
+    padding:12px 14px;font-family:var(--mono);font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);
+    box-shadow:0 12px 26px -20px rgba(21,20,15,.5)}
+  .concept{position:absolute;right:16px;top:16px;background:rgba(255,255,255,.9);border:1px solid var(--line);border-radius:99px;
+    padding:5px 10px;font-family:var(--mono);font-size:7.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+
+  .sec{padding:58px 0;border-top:1px solid var(--line)}
+  .sec-head{margin-bottom:26px;max-width:62ch}
+  h2{font-size:clamp(25px,3vw,36px);line-height:1.12;margin-top:10px}
+  .sec-head p{margin:10px 0 0;font-size:13px;line-height:1.65;color:var(--muted)}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .item{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;transition:.2s}
+  .item:hover{border-color:var(--accent);box-shadow:0 16px 30px -26px rgba(21,20,15,.5)}
+  .item .n{font-family:var(--mono);font-size:8.5px;letter-spacing:.16em;color:var(--accent)}
+  .item h3{font-size:18px;margin-top:8px;line-height:1.28}
+  .item p{margin:8px 0 0;font-size:12px;line-height:1.62;color:var(--muted)}
+
+  .visit{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+  .row{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--line);font-size:12px}
+  .row b{font-family:var(--mono);font-size:8.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:400}
+  .row span{font-family:var(--mono);font-size:10.5px;color:var(--ink2);text-align:right}
+  .blocks{margin-top:18px}
+  .block{margin-top:14px}
+  .block b{display:block;font-family:var(--mono);font-size:8px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+  .block span{display:block;margin-top:5px;font-size:12.5px;line-height:1.65;color:var(--ink2)}
+  .contact{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;align-self:start}
+  .contact h3{font-size:19px}
+  .cline{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:12px}
+  .cline:last-of-type{border-bottom:0}
+  .cline b{font-family:var(--mono);font-size:8px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:400}
+  .cline a{font-size:12px;color:var(--accent2);border-bottom:1px solid var(--line);border-bottom-color:color-mix(in srgb,var(--accent) 50%,transparent);
+    text-underline-offset:2px;word-break:break-all}
+  .contact .btn{margin-top:16px;width:100%;justify-content:center}
+
+  footer{background:var(--ink);color:#EEE9DF;padding:44px 0 26px;margin-top:14px}
+  .foot{display:grid;grid-template-columns:1.4fr .6fr;gap:26px}
+  .foot strong{font-family:var(--serif);font-weight:400;font-size:19px}
+  .foot p{margin:12px 0 0;font-size:10.5px;line-height:1.7;color:#B6AE9E;max-width:52ch}
+  .foot .credit{margin-top:14px;font-family:var(--mono);font-size:8.5px;letter-spacing:.08em;color:#D8D0C0}
+  .foot .credit a{border-bottom:1px solid rgba(216,208,192,.5)}
+  .foot-bottom{margin-top:24px;padding-top:14px;border-top:1px solid rgba(238,233,223,.16);display:flex;
+    justify-content:space-between;gap:12px;flex-wrap:wrap;font-family:var(--mono);font-size:8px;letter-spacing:.1em;
+    text-transform:uppercase;color:#9A9282}
+  .foot .concept-note{font-size:10px;line-height:1.6;color:#9A9282;max-width:60ch}
+
+  @media (max-width:960px){
+    .nav{display:none}
+    .hero{padding-top:112px}
+    .hero-grid,.visit,.grid{grid-template-columns:1fr;gap:26px}
+    .foot{grid-template-columns:1fr}
+    .topbar-in{flex-wrap:wrap;gap:10px}
+    .langs{order:3;width:100%;margin-left:0}
+    .btn-sm{margin-left:auto}
+    .art{min-height:320px}
+  }
+  @media (max-width:600px){
+    .wrap,.topbar-in{padding-left:18px;padding-right:18px}
+    .art-quote{font-size:20px}
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="#top"><strong>해내음식품</strong><i data-i18n="brand_sub">인천 장류·식자재</i></a>
+    <nav class="nav">
+      <a href="#offer" data-i18n="nav1">제품</a>
+      <a href="#visit" data-i18n="nav2">회사</a>
+      <a href="mailto:hfood2002@empas.com" data-i18n="nav3">문의</a>
+    </nav>
+    <div class="langs" role="group" data-i18n-aria="lang_aria" aria-label="Language">
+      <button type="button" class="lang" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" class="lang is-on" data-lang="ko" aria-pressed="true">KO</button>
+      <button type="button" class="lang" data-lang="ja" aria-pressed="false">JA</button>
+      <button type="button" class="lang" data-lang="zh" aria-pressed="false">ZH</button>
+      <button type="button" class="lang" data-lang="es" aria-pressed="false">ES</button>
+      <button type="button" class="lang" data-lang="vi" aria-pressed="false">VI</button>
+    </div>
+    <a class="btn btn-sm" href="#visit" data-i18n="nav_cta">거래 문의</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="kicker" data-i18n="hero_kick">인천 · 공장 두 곳</div>
+        <h1 data-i18n="hero_title">오늘의 식탁을 위한 <em>한국의 장.</em></h1>
+        <p data-i18n="hero_lede">해내음식품은 인천에서 고추장과 된장, 간장, 소스, 식자재를 만들고 파주에 두 번째 공장을 두고 있습니다. 30년의 복합 발효 기술로 소비자 브랜드와 함께 외식·제조·수출용 식자재를 생산합니다.</p>
+        <div class="hero-cta">
+          <a class="btn" href="#offer" data-i18n="cta1">제품 보기</a>
+          <a class="btn btn-ghost" href="#visit" data-i18n="cta2">회사 소개</a>
+        </div>
+      </div>
+      <div class="art" aria-hidden="true">
+        <div class="concept" data-i18n="concept_badge">Concept preview · Atelier Web</div>
+        <div class="art-note" data-i18n="art_note">규모로 이어가는 발효</div>
+        <div class="art-quote" data-i18n="art_quote">“느린 발효를 원료에서 완제품까지 같은 결로.”</div>
+        <div class="art-fact" data-i18n="art_fact">공장 2곳 · 수출 · 해내음·예나지나·시골집</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="offer">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow" data-i18n="sec1_kick">01 — 제품</div>
+        <h2 data-i18n="sec1_title">장류를 먼저, 소스와 고춧가루, 기름까지.</h2>
+        <p data-i18n="sec1_lede">고추장·된장·쌈장, 간장·청국장, 한식용 소스, 고춧가루, 참기름·들기름·향미유, 젓갈·액젓까지 다룹니다. 2026년 3월에는 일본 FOODEX 전시회에 참가했습니다.</p>
+      </div>
+      <div class="grid">
+        <article class="item"><div class="n">i1</div><h3 data-i18n="i1_n">고추장·된장·쌈장</h3><p data-i18n="i1_d">시간을 들여 삭힌 핵심 장류. 소매용과 업소용으로 포장합니다.</p></article>
+        <article class="item"><div class="n">i2</div><h3 data-i18n="i2_n">간장·청국장</h3><p data-i18n="i2_d">가정과 전문 주방 모두에 쓰는 간장과 청국장.</p></article>
+        <article class="item"><div class="n">i3</div><h3 data-i18n="i3_n">소스·고춧가루</h3><p data-i18n="i3_d">한식 조리용 소스와 고춧가루. 제조사와 유통사를 위한 공급.</p></article>
+        <article class="item"><div class="n">i4</div><h3 data-i18n="i4_n">기름·젓갈</h3><p data-i18n="i4_d">참기름, 들기름, 향미유와 젓갈·액젓.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="visit">
+    <div class="wrap visit">
+      <div>
+        <div class="eyebrow" data-i18n="sec2_kick">02 — 회사</div>
+        <h2 data-i18n="sec2_title">인천 본사·1·2공장, 파주 3공장.</h2>
+        <div style="margin-top:18px">
+          <div class="row"><b data-i18n="h1_l">회사</b><span data-i18n="h1_v">주식회사 해내음식품</span></div>
+          <div class="row"><b data-i18n="h2_l">브랜드</b><span data-i18n="h2_v">해내음 · 예나지나 · 시골집</span></div>
+          <div class="row"><b data-i18n="h3_l">문의</b><span data-i18n="h3_v">09:00–17:30 · 평일</span></div>
+        </div>
+        <div class="blocks">
+          <div class="block"><b data-i18n="lbl_address">Address</b><span data-i18n="addr">인천광역시 계양구 선주로 69 (본사·1·2공장) / 파주공장: 파주시 광탄면 장지산로 278번길 66-11, 1동</span></div>
+          <div class="block"><b data-i18n="lbl_getting">Getting here</b><span data-i18n="transit">본사와 1·2공장은 인천 계양구에, 3공장은 파주 광탄면에 있습니다. 수출·납품 문의는 평일 고객센터로 받습니다.</span></div>
+        </div>
+      </div>
+      <div class="contact">
+        <h3 data-i18n="contact_title" style="font-size:16px">Talk to us directly</h3>
+        <div style="margin-top:8px">
+          <div class="cline"><b data-i18n="lbl_email">Email</b><a href="mailto:hfood2002@empas.com">hfood2002@empas.com</a></div>
+          <div class="cline"><b data-i18n="lbl_phone">Phone</b><a href="tel:15997648">1599-7648</a></div>
+
+        </div>
+        <a class="btn" href="mailto:hfood2002@empas.com" data-i18n="cta_email">Write an email</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <strong>해내음식품</strong>
+        <p data-i18n="foot_tagline">인천에서 장류와 소스, 식자재를 만들어 수출하는 회사. 두 곳의 공장에서 한국의 발효식을 만듭니다.</p>
+        <p class="concept-note" data-i18n="concept_note">이 페이지는 Atelier Web이 제안용으로 만든 시안이며 해내음식품의 공식 홈페이지가 아닙니다.</p>
+        <div class="credit">Concept preview prepared by Atelier Web (<a href="https://atelierweb-studio.github.io/" target="_blank" rel="noopener">atelierweb-studio.github.io</a>)</div>
+      </div>
+      <div>
+        <p style="font-family:var(--mono);font-size:8px;letter-spacing:.18em;text-transform:uppercase;color:#8E8677;margin:0" data-i18n="lbl_hours">Hours</p>
+        <p style="margin-top:8px;font-family:var(--mono);font-size:10px;line-height:1.9;color:#CBC3B3">장류·소스·식자재 제조 · 수출 · OEM</p>
+        <p style="margin-top:10px;font-family:var(--mono);font-size:9px;color:#8E8677" data-i18n="foot_lang">EN · KO · JA · ZH · ES · VI</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>해내음식품 · Incheon · Gyeyang-gu</span>
+      <span>© 2026 Atelier Web · concept</span>
+    </div>
+  </div>
+</footer>
+
+<noscript><div style="position:fixed;left:0;right:0;bottom:0;z-index:80;background:#15140F;color:#EEE9DF;font-family:monospace;font-size:9px;padding:9px 14px;text-align:center">JavaScript is off. Open this page in Safari or Chrome for the six-language switch.</div></noscript>
+
+<script>
+window.I18N = {"en":{"lang_aria":"Language","lbl_hours":"Hours","lbl_address":"Address","lbl_getting":"Getting here","lbl_email":"Email","lbl_phone":"Phone","lbl_messenger":"Message","concept_badge":"Concept preview · Atelier Web","concept_note":"This page is an unsolicited concept preview prepared by Atelier Web. It is not the official website of 해내음식품.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"Talk to us directly","cta_email":"Write an email","brand_sub":"Jang and ingredients · Incheon","nav1":"What we make","nav2":"Company","nav3":"Contact","nav_cta":"Business enquiry","hero_kick":"Incheon, Korea · two plants","hero_title":"Korean jang, <em>made for today's table.</em>","hero_lede":"Haenaeum Food makes gochujang, doenjang, soy sauce, sauces and food ingredients in Incheon, with a second plant in Paju. Thirty years of fermentation know-how go into retail brands and into ingredients for restaurants, manufacturers and export buyers.","cta1":"The range","cta2":"The company","art_note":"Fermentation, at scale","art_quote":"“Slow fermentation, kept steady from raw material to the finished jar.”","art_fact":"Two plants · exports · brands Haenaeum, Yenajina, Sigoljip","sec1_kick":"01 — The range","sec1_title":"Jang first, then sauces, chilli powder and oils.","sec1_lede":"The lines cover gochujang, doenjang and ssamjang; soy sauce and cheonggukjang; sauces for Korean cooking; gochugaru; sesame and perilla oils and flavoured oils; and salted seafood. The company exhibited at FOODEX Japan in March 2026.","i1_n":"Gochujang · doenjang · ssamjang","i1_d":"The core jang lines, fermented for depth of flavour and packed for retail and food service.","i2_n":"Soy sauce · cheonggukjang","i2_d":"Soy sauce and fast-fermented soybean paste for home and professional kitchens.","i3_n":"Sauces and gochugaru","i3_d":"Korean cooking sauces and chilli powder, for manufacturers and distributors.","i4_n":"Oils and salted seafood","i4_d":"Sesame oil, perilla oil and flavoured oils, plus salted seafood and fish sauce.","sec2_kick":"02 — The company","sec2_title":"Incheon head office and plants, Paju second plant.","h1_l":"Company","h1_v":"Haenaeum Food Co., Ltd.","h2_l":"Brands","h2_v":"Haenaeum · Yenajina · Sigoljip","h3_l":"Enquiries","h3_v":"09:00–17:30 · weekdays","addr":"69 Seonju-ro, Gyeyang-gu, Incheon (head office and plants 1–2); Paju plant: 66-11 Jangjisan-ro 278beon-gil, Gwangtan-myeon, Paju","transit":"The head office and first two plants are in Gyeyang-gu, Incheon; the third plant is in Gwangtan-myeon, Paju. Export and supply enquiries go to the customer centre on weekdays.","foot_tagline":"An Incheon maker of jang, sauces and food ingredients, exporting Korean fermented foods from two plant sites."},"ko":{"lang_aria":"언어 선택","lbl_hours":"영업시간","lbl_address":"주소","lbl_getting":"오시는 길","lbl_email":"이메일","lbl_phone":"전화","lbl_messenger":"메신저","concept_badge":"시안 미리보기 · Atelier Web","concept_note":"이 페이지는 Atelier Web이 제안용으로 만든 시안이며 해내음식품의 공식 홈페이지가 아닙니다.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"바로 연락하기","cta_email":"이메일 보내기","brand_sub":"인천 장류·식자재","nav1":"제품","nav2":"회사","nav3":"문의","nav_cta":"거래 문의","hero_kick":"인천 · 공장 두 곳","hero_title":"오늘의 식탁을 위한 <em>한국의 장.</em>","hero_lede":"해내음식품은 인천에서 고추장과 된장, 간장, 소스, 식자재를 만들고 파주에 두 번째 공장을 두고 있습니다. 30년의 복합 발효 기술로 소비자 브랜드와 함께 외식·제조·수출용 식자재를 생산합니다.","cta1":"제품 보기","cta2":"회사 소개","art_note":"규모로 이어가는 발효","art_quote":"“느린 발효를 원료에서 완제품까지 같은 결로.”","art_fact":"공장 2곳 · 수출 · 해내음·예나지나·시골집","sec1_kick":"01 — 제품","sec1_title":"장류를 먼저, 소스와 고춧가루, 기름까지.","sec1_lede":"고추장·된장·쌈장, 간장·청국장, 한식용 소스, 고춧가루, 참기름·들기름·향미유, 젓갈·액젓까지 다룹니다. 2026년 3월에는 일본 FOODEX 전시회에 참가했습니다.","i1_n":"고추장·된장·쌈장","i1_d":"시간을 들여 삭힌 핵심 장류. 소매용과 업소용으로 포장합니다.","i2_n":"간장·청국장","i2_d":"가정과 전문 주방 모두에 쓰는 간장과 청국장.","i3_n":"소스·고춧가루","i3_d":"한식 조리용 소스와 고춧가루. 제조사와 유통사를 위한 공급.","i4_n":"기름·젓갈","i4_d":"참기름, 들기름, 향미유와 젓갈·액젓.","sec2_kick":"02 — 회사","sec2_title":"인천 본사·1·2공장, 파주 3공장.","h1_l":"회사","h1_v":"주식회사 해내음식품","h2_l":"브랜드","h2_v":"해내음 · 예나지나 · 시골집","h3_l":"문의","h3_v":"09:00–17:30 · 평일","addr":"인천광역시 계양구 선주로 69 (본사·1·2공장) / 파주공장: 파주시 광탄면 장지산로 278번길 66-11, 1동","transit":"본사와 1·2공장은 인천 계양구에, 3공장은 파주 광탄면에 있습니다. 수출·납품 문의는 평일 고객센터로 받습니다.","foot_tagline":"인천에서 장류와 소스, 식자재를 만들어 수출하는 회사. 두 곳의 공장에서 한국의 발효식을 만듭니다."},"ja":{"lang_aria":"言語","lbl_hours":"営業時間","lbl_address":"住所","lbl_getting":"アクセス","lbl_email":"メール","lbl_phone":"電話","lbl_messenger":"メッセージ","concept_badge":"コンセプトプレビュー · Atelier Web","concept_note":"このページは Atelier Web が提案用に制作したコンセプトで、해내음식품 の公式サイトではありません。","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"直接のご連絡","cta_email":"メールを書く","brand_sub":"仁川 醤・食材","nav1":"製品","nav2":"会社","nav3":"お問い合わせ","nav_cta":"取引の相談","hero_kick":"韓国・仁川 · 工場2か所","hero_title":"今日の食卓のための<em>韓国の醤。</em>","hero_lede":"ヘネウム食品は仁川でコチュジャン、テンジャン、醤油、ソース、食材を作り、坡州に2つ目の工場を持っています。30年の複合発酵技術で、消費者ブランドと外食・製造・輸出向けの食材を生産します。","cta1":"製品を見る","cta2":"会社案内","art_note":"規模でつなぐ発酵","art_quote":"「ゆっくりした発酵を、原料から完成品まで同じ質感で。」","art_fact":"工場2か所 · 輸出 · ヘネウム・イェナジナ・シゴルジプ","sec1_kick":"01 — 製品","sec1_title":"まず醤、そしてソース、粉唐辛子、油まで。","sec1_lede":"コチュジャン・テンジャン・サムジャン、醤油・チョングクチャン、韓食向けソース、粉唐辛子、ごま油・えごま油・香味油、塩辛・魚醤まで扱います。2026年3月には日本FOODEXに出展しました。","i1_n":"コチュジャン・テンジャン・サムジャン","i1_d":"時間をかけて熟成した中心の醤。小売用と業務用に包装します。","i2_n":"醤油・チョングクチャン","i2_d":"家庭でも業務用厨房でも使う醤油とチョングクチャン。","i3_n":"ソース・粉唐辛子","i3_d":"韓国料理用ソースと粉唐辛子。製造・流通向けの供給。","i4_n":"油・塩辛","i4_d":"ごま油、えごま油、香味油と塩辛・魚醤。","sec2_kick":"02 — 会社","sec2_title":"仁川本社・第1・2工場、坡州第3工場。","h1_l":"会社","h1_v":"ヘネウム食品株式会社","h2_l":"ブランド","h2_v":"ヘネウム · イェナジナ · シゴルジプ","h3_l":"お問い合わせ","h3_v":"09:00〜17:30 · 平日","addr":"仁川広域市桂陽区ソンジュ路69（本社・第1・2工場）／坡州工場：坡州市広灘面チャンジサン路278番キル66-11、1棟","transit":"本社と第1・2工場は仁川桂陽区、第3工場は坡州広灘面にあります。輸出・納品のご相談は平日のカスタマーセンターで承ります。","foot_tagline":"仁川で醤、ソース、食材を作り輸出する会社。2か所の工場で韓国の発酵食品を作っています。"},"zh":{"lang_aria":"语言","lbl_hours":"营业时间","lbl_address":"地址","lbl_getting":"交通","lbl_email":"邮箱","lbl_phone":"电话","lbl_messenger":"消息","concept_badge":"方案预览 · Atelier Web","concept_note":"本页面是 Atelier Web 制作的概念方案，并非 해내음식품 的官方网站。","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"直接联系","cta_email":"写邮件","brand_sub":"仁川 酱类·食材","nav1":"产品","nav2":"公司","nav3":"联系","nav_cta":"业务咨询","hero_kick":"韩国仁川 · 两处工厂","hero_title":"为今日餐桌而做的<em>韩国酱。</em>","hero_lede":"海内音食品在仁川生产辣椒酱、大酱、酱油、酱料与食材，并在坡州设有第二工厂。凭借30年复合发酵技术，同时生产消费品牌产品与外食、制造、出口用食材。","cta1":"查看产品","cta2":"公司介绍","art_note":"以规模延续的发酵","art_quote":"“从原料到成品，慢发酵保持同一质感。”","art_fact":"两处工厂 · 出口 · 海内音·例拿知那·乡下家","sec1_kick":"01 — 产品","sec1_title":"先有酱，再有酱料、辣椒粉与油。","sec1_lede":"涵盖辣椒酱、大酱、包饭酱；酱油、清麴酱；韩餐用酱料；辣椒粉；芝麻油、苏子油与香味油；以及鱼虾酱。2026年3月参加了日本FOODEX展会。","i1_n":"辣椒酱·大酱·包饭酱","i1_d":"经时间熟成的核心酱类，按零售与商用规格包装。","i2_n":"酱油·清麴酱","i2_d":"家庭与专业厨房都可使用的酱油与清麴酱。","i3_n":"酱料·辣椒粉","i3_d":"韩餐调理酱料与辣椒粉，供应制造商与流通商。","i4_n":"油·鱼虾酱","i4_d":"芝麻油、苏子油、香味油与鱼虾酱。","sec2_kick":"02 — 公司","sec2_title":"仁川总部与第一、二工厂，坡州第三工厂。","h1_l":"公司","h1_v":"海内音食品株式会社","h2_l":"品牌","h2_v":"海内音 · 例拿知那 · 乡下家","h3_l":"联系","h3_v":"09:00–17:30 · 工作日","addr":"仁川广域市桂阳区仙舟路69（总部·第一、二工厂）／坡州工厂：坡州市广滩面长芝山路278番街66-11，1栋","transit":"总部与第一、二工厂位于仁川桂阳区，第三工厂位于坡州广滩面。出口与供货咨询请于工作日联系客服中心。","foot_tagline":"在仁川生产酱类、酱料与食材并出口的公司，在两处工厂制作韩国发酵食品。"},"es":{"lang_aria":"Idioma","lbl_hours":"Horario","lbl_address":"Dirección","lbl_getting":"Cómo llegar","lbl_email":"Correo","lbl_phone":"Teléfono","lbl_messenger":"Mensaje","concept_badge":"Vista de concepto · Atelier Web","concept_note":"Esta página es una propuesta de concepto preparada por Atelier Web. No es el sitio oficial de 해내음식품.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"Contacto directo","cta_email":"Escribir un correo","brand_sub":"Jang e ingredientes · Incheon","nav1":"Qué hacemos","nav2":"La empresa","nav3":"Contacto","nav_cta":"Consulta comercial","hero_kick":"Incheon, Corea · dos plantas","hero_title":"Jang coreano, <em>hecho para la mesa de hoy.</em>","hero_lede":"Haenaeum Food elabora gochujang, doenjang, salsa de soja, salsas e ingredientes en Incheon, con una segunda planta en Paju. Treinta años de saber fermentar sostienen sus marcas de consumo y los ingredientes para restauración, fabricantes y compradores de exportación.","cta1":"La gama","cta2":"La empresa","art_note":"Fermentación a escala","art_quote":"“Fermentación lenta, constante desde la materia prima hasta el tarro final.”","art_fact":"Dos plantas · exportación · Haenaeum, Yenajina, Sigoljip","sec1_kick":"01 — La gama","sec1_title":"Primero el jang, luego salsas, chile en polvo y aceites.","sec1_lede":"La oferta abarca gochujang, doenjang y ssamjang; salsa de soja y cheonggukjang; salsas para cocina coreana; gochugaru; aceites de sésamo, de perilla y aromatizados; y mariscos salados. La empresa expuso en FOODEX Japón en marzo de 2026.","i1_n":"Gochujang · doenjang · ssamjang","i1_d":"Las líneas centrales de jang, fermentadas para dar profundidad y envasadas para venta y restauración.","i2_n":"Salsa de soja · cheonggukjang","i2_d":"Salsa de soja y pasta de soja de fermentación rápida para cocinas domésticas y profesionales.","i3_n":"Salsas y gochugaru","i3_d":"Salsas para cocina coreana y chile en polvo, para fabricantes y distribuidores.","i4_n":"Aceites y mariscos salados","i4_d":"Aceite de sésamo, de perilla y aromatizados; mariscos salados y salsa de pescado.","sec2_kick":"02 — La empresa","sec2_title":"Sede y plantas en Incheon, tercera planta en Paju.","h1_l":"Empresa","h1_v":"Haenaeum Food Co., Ltd.","h2_l":"Marcas","h2_v":"Haenaeum · Yenajina · Sigoljip","h3_l":"Consultas","h3_v":"09:00–17:30 · días laborables","addr":"69 Seonju-ro, Gyeyang-gu, Incheon (sede y plantas 1–2); planta de Paju: 66-11 Jangjisan-ro 278beon-gil, Gwangtan-myeon, Paju","transit":"La sede y las dos primeras plantas están en Gyeyang-gu, Incheon; la tercera en Gwangtan-myeon, Paju. Las consultas de exportación y suministro se atienden en días laborables.","foot_tagline":"Fabricante de jang, salsas e ingredientes en Incheon, que exporta alimentos fermentados coreanos desde dos plantas."},"vi":{"lang_aria":"Ngôn ngữ","lbl_hours":"Giờ mở cửa","lbl_address":"Địa chỉ","lbl_getting":"Đường đi","lbl_email":"Email","lbl_phone":"Điện thoại","lbl_messenger":"Tin nhắn","concept_badge":"Bản xem trước ý tưởng · Atelier Web","concept_note":"Trang này là bản phác thảo ý tưởng do Atelier Web thực hiện, không phải website chính thức của 해내음식품.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"Liên hệ trực tiếp","cta_email":"Gửi email","brand_sub":"Jang và nguyên liệu · Incheon","nav1":"Sản phẩm","nav2":"Công ty","nav3":"Liên hệ","nav_cta":"Hỏi hợp tác","hero_kick":"Incheon, Hàn Quốc · hai nhà máy","hero_title":"Jang Hàn Quốc, <em>cho bữa ăn hôm nay.</em>","hero_lede":"Haenaeum Food làm gochujang, doenjang, nước tương, sốt và nguyên liệu thực phẩm tại Incheon, với nhà máy thứ hai ở Paju. Ba mươi năm kinh nghiệm lên men tạo nên các thương hiệu bán lẻ và nguyên liệu cho nhà hàng, nhà sản xuất và khách xuất khẩu.","cta1":"Dòng sản phẩm","cta2":"Công ty","art_note":"Lên men ở quy mô lớn","art_quote":"“Lên men chậm, giữ đều từ nguyên liệu đến hũ thành phẩm.”","art_fact":"Hai nhà máy · xuất khẩu · Haenaeum, Yenajina, Sigoljip","sec1_kick":"01 — Dòng sản phẩm","sec1_title":"Jang trước, rồi sốt, ớt bột và dầu.","sec1_lede":"Danh mục gồm gochujang, doenjang và ssamjang; nước tương và cheonggukjang; sốt cho món Hàn; ớt bột; dầu mè, dầu tía tô và dầu hương; cùng mắm hải sản. Công ty đã tham gia FOODEX Nhật Bản tháng 3/2026.","i1_n":"Gochujang · doenjang · ssamjang","i1_d":"Các dòng jang chủ lực, lên men sâu vị, đóng gói cho bán lẻ và nhà hàng.","i2_n":"Nước tương · cheonggukjang","i2_d":"Nước tương và tương đậu lên men nhanh cho gia đình và bếp chuyên nghiệp.","i3_n":"Sốt và ớt bột","i3_d":"Sốt nấu món Hàn và ớt bột, cung cấp cho nhà sản xuất và phân phối.","i4_n":"Dầu và mắm","i4_d":"Dầu mè, dầu tía tô, dầu hương, cùng mắm hải sản và nước mắm.","sec2_kick":"02 — Công ty","sec2_title":"Trụ sở và nhà máy Incheon, nhà máy thứ ba ở Paju.","h1_l":"Công ty","h1_v":"Haenaeum Food Co., Ltd.","h2_l":"Thương hiệu","h2_v":"Haenaeum · Yenajina · Sigoljip","h3_l":"Liên hệ","h3_v":"09:00–17:30 · ngày làm việc","addr":"69 Seonju-ro, Gyeyang-gu, Incheon (trụ sở và nhà máy 1–2); nhà máy Paju: 66-11 Jangjisan-ro 278beon-gil, Gwangtan-myeon, Paju","transit":"Trụ sở và hai nhà máy đầu ở Gyeyang-gu, Incheon; nhà máy thứ ba ở Gwangtan-myeon, Paju. Câu hỏi xuất khẩu và cung ứng được tiếp nhận vào ngày làm việc.","foot_tagline":"Công ty sản xuất jang, sốt và nguyên liệu tại Incheon, xuất khẩu thực phẩm lên men Hàn Quốc từ hai cơ sở."}};
+</script>
+<script>
+(function(){
+  var dict = window.I18N || {}, LANGS = ['en','ko','ja','zh','es','vi'], current = 'ko';
+  function t(k){
+    var pack = dict[current] || dict.en || {};
+    if (pack[k] !== undefined) return pack[k];
+    return (dict.en && dict.en[k] !== undefined) ? dict.en[k] : '';
+  }
+  function apply(lang){
+    if (LANGS.indexOf(lang) < 0) lang = 'en';
+    current = lang;
+    document.documentElement.setAttribute('lang', lang === 'zh' ? 'zh-Hans' : lang);
+    document.documentElement.setAttribute('data-lang', lang);
+    document.querySelectorAll('[data-i18n]').forEach(function(el){
+      var v = t(el.getAttribute('data-i18n'));
+      if (v !== '') el.innerHTML = v;
+    });
+    document.querySelectorAll('[data-i18n-aria]').forEach(function(el){
+      var v = t(el.getAttribute('data-i18n-aria'));
+      if (v !== '') el.setAttribute('aria-label', v);
+    });
+    document.querySelectorAll('.lang').forEach(function(b){
+      var on = b.getAttribute('data-lang') === lang;
+      b.classList.toggle('is-on', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    try { localStorage.setItem('aw_concept_lang', lang); } catch(e) {}
+  }
+  document.querySelectorAll('.lang').forEach(function(b){
+    b.addEventListener('click', function(){ apply(b.getAttribute('data-lang')); });
+  });
+  var saved = null;
+  try { saved = localStorage.getItem('aw_concept_lang'); } catch(e) {}
+  if (LANGS.indexOf(saved) < 0) saved = 'ko';
+  apply(saved);
+})();
+</script>
+</body>
+</html>

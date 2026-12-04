@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ko" data-lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>오산양조 — 오산 전통주 빚기 체험 (개념 시안)</title>
+<meta name="description" content="Concept preview for Osan Brewery in Osan, Gyeonggi-do: a day of brewing traditional Korean liquor, tasting and a brewery tour, in six languages.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#6B5334">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230F0E0B'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='13' fill='%23F5F1E8' text-anchor='middle'%3EO%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#F7F5EF; --bg2:#EFEBE1; --card:#FFFFFF; --ink:#15140F; --ink2:#43403A;
+    --muted:#787264; --line:rgba(21,20,15,.14); --accent:#8C5A2B; --accent2:#2E4038;
+    --tint:rgba(140,90,43,.08);
+    --serif:"New York",ui-serif,"Iowan Old Style","Palatino Linotype",Georgia,"Noto Serif KR",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Pretendard",Roboto,Arial,sans-serif;
+    --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+    --r:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+  h1,h2,h3{margin:0;font-family:var(--serif);font-weight:400;letter-spacing:-.01em}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 28px}
+  .eyebrow{font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
+  .topbar{position:fixed;inset:0 0 auto;z-index:50;background:var(--bg);background:color-mix(in srgb,var(--bg) 93%,transparent);
+    -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .topbar-in{max-width:1140px;margin:0 auto;padding:11px 28px;display:flex;align-items:center;gap:22px}
+  .brand{display:flex;flex-direction:column;line-height:1}
+  .brand strong{font-family:var(--serif);font-weight:400;font-size:20px;letter-spacing:.01em}
+  .brand i{font-style:normal;font-family:var(--mono);font-size:7.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+  .nav{display:flex;gap:18px}
+  .nav a{font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);
+    padding-bottom:3px;border-bottom:1px solid transparent}
+  .nav a:hover{color:var(--accent);border-color:var(--accent)}
+  .langs{display:flex;gap:5px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+  .langs::-webkit-scrollbar{display:none}
+  .lang{font-family:var(--mono);font-size:9.5px;border:1px solid var(--line);border-radius:99px;padding:6px 8px;
+    white-space:nowrap;color:var(--ink2);transition:.16s}
+  .lang:hover{border-color:var(--accent);color:var(--accent)}
+  .lang.is-on{background:var(--accent2);color:#fff;border-color:var(--accent2)}
+  .btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent2);color:#fff;border:1px solid var(--accent2);
+    font-family:var(--mono);font-size:9.5px;letter-spacing:.13em;text-transform:uppercase;padding:12px 18px;border-radius:99px;transition:.18s}
+  .btn:hover{background:var(--accent);border-color:var(--accent)}
+  .btn-sm{padding:9px 14px;font-size:8.5px;flex:0 0 auto}
+  .btn-ghost{background:transparent;color:var(--accent2);border-color:var(--line)}
+  .btn-ghost:hover{background:var(--accent2);color:#fff;border-color:var(--accent2)}
+
+  .hero{padding:132px 0 60px}
+  .hero-grid{display:grid;grid-template-columns:1.04fr .96fr;gap:48px;align-items:center}
+  .kicker{font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+  h1{margin-top:16px;font-size:clamp(36px,4.8vw,58px);line-height:1.05}
+  h1 em{font-style:italic;color:var(--accent)}
+  .hero p{margin:18px 0 0;font-size:15.5px;line-height:1.7;color:var(--ink2);max-width:46ch}
+  .hero-cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+  .art{position:relative;border-radius:20px;overflow:hidden;min-height:360px;border:1px solid var(--line);
+    background:linear-gradient(168deg,var(--bg2),var(--bg));
+    background-image:linear-gradient(168deg,var(--bg2),color-mix(in srgb,var(--accent) 12%,var(--bg2)))}
+  .art::before{content:"";position:absolute;width:280px;height:280px;border-radius:50%;left:-50px;top:-70px;
+    border:1px solid var(--line);border-color:color-mix(in srgb,var(--accent) 30%,transparent)}
+  .art::after{content:"";position:absolute;width:150px;height:150px;border-radius:50%;right:-30px;bottom:70px;
+    background:radial-gradient(circle at 35% 30%,#fff,transparent 70%)}
+  .art-note{position:absolute;left:22px;top:22px;font-family:var(--mono);font-size:8px;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--accent)}
+  .art-quote{position:absolute;left:22px;right:22px;top:46%;transform:translateY(-50%);font-family:var(--serif);
+    font-size:23px;line-height:1.28;color:var(--accent2);max-width:24ch}
+  .art-fact{position:absolute;left:22px;right:22px;bottom:20px;background:rgba(255,255,255,.86);border-radius:12px;
+    padding:12px 14px;font-family:var(--mono);font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);
+    box-shadow:0 12px 26px -20px rgba(21,20,15,.5)}
+  .concept{position:absolute;right:16px;top:16px;background:rgba(255,255,255,.9);border:1px solid var(--line);border-radius:99px;
+    padding:5px 10px;font-family:var(--mono);font-size:7.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+
+  .sec{padding:58px 0;border-top:1px solid var(--line)}
+  .sec-head{margin-bottom:26px;max-width:62ch}
+  h2{font-size:clamp(25px,3vw,36px);line-height:1.12;margin-top:10px}
+  .sec-head p{margin:10px 0 0;font-size:13px;line-height:1.65;color:var(--muted)}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .item{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;transition:.2s}
+  .item:hover{border-color:var(--accent);box-shadow:0 16px 30px -26px rgba(21,20,15,.5)}
+  .item .n{font-family:var(--mono);font-size:8.5px;letter-spacing:.16em;color:var(--accent)}
+  .item h3{font-size:18px;margin-top:8px;line-height:1.28}
+  .item p{margin:8px 0 0;font-size:12px;line-height:1.62;color:var(--muted)}
+
+  .visit{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+  .row{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--line);font-size:12px}
+  .row b{font-family:var(--mono);font-size:8.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:400}
+  .row span{font-family:var(--mono);font-size:10.5px;color:var(--ink2);text-align:right}
+  .blocks{margin-top:18px}
+  .block{margin-top:14px}
+  .block b{display:block;font-family:var(--mono);font-size:8px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+  .block span{display:block;margin-top:5px;font-size:12.5px;line-height:1.65;color:var(--ink2)}
+  .contact{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;align-self:start}
+  .contact h3{font-size:19px}
+  .cline{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:12px}
+  .cline:last-of-type{border-bottom:0}
+  .cline b{font-family:var(--mono);font-size:8px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:400}
+  .cline a{font-size:12px;color:var(--accent2);border-bottom:1px solid var(--line);border-bottom-color:color-mix(in srgb,var(--accent) 50%,transparent);
+    text-underline-offset:2px;word-break:break-all}
+  .contact .btn{margin-top:16px;width:100%;justify-content:center}
+
+  footer{background:var(--ink);color:#EEE9DF;padding:44px 0 26px;margin-top:14px}
+  .foot{display:grid;grid-template-columns:1.4fr .6fr;gap:26px}
+  .foot strong{font-family:var(--serif);font-weight:400;font-size:19px}
+  .foot p{margin:12px 0 0;font-size:10.5px;line-height:1.7;color:#B6AE9E;max-width:52ch}
+  .foot .credit{margin-top:14px;font-family:var(--mono);font-size:8.5px;letter-spacing:.08em;color:#D8D0C0}
+  .foot .credit a{border-bottom:1px solid rgba(216,208,192,.5)}
+  .foot-bottom{margin-top:24px;padding-top:14px;border-top:1px solid rgba(238,233,223,.16);display:flex;
+    justify-content:space-between;gap:12px;flex-wrap:wrap;font-family:var(--mono);font-size:8px;letter-spacing:.1em;
+    text-transform:uppercase;color:#9A9282}
+  .foot .concept-note{font-size:10px;line-height:1.6;color:#9A9282;max-width:60ch}
+
+  @media (max-width:960px){
+    .nav{display:none}
+    .hero{padding-top:112px}
+    .hero-grid,.visit,.grid{grid-template-columns:1fr;gap:26px}
+    .foot{grid-template-columns:1fr}
+    .topbar-in{flex-wrap:wrap;gap:10px}
+    .langs{order:3;width:100%;margin-left:0}
+    .btn-sm{margin-left:auto}
+    .art{min-height:320px}
+  }
+  @media (max-width:600px){
+    .wrap,.topbar-in{padding-left:18px;padding-right:18px}
+    .art-quote{font-size:20px}
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="#top"><strong>오산양조</strong><i data-i18n="brand_sub">경기 오산 양조장</i></a>
+    <nav class="nav">
+      <a href="#offer" data-i18n="nav1">체험</a>
+      <a href="#visit" data-i18n="nav2">방문 안내</a>
+      <a href="mailto:ohmay@nate.com" data-i18n="nav3">문의</a>
+    </nav>
+    <div class="langs" role="group" data-i18n-aria="lang_aria" aria-label="Language">
+      <button type="button" class="lang" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" class="lang is-on" data-lang="ko" aria-pressed="true">KO</button>
+      <button type="button" class="lang" data-lang="ja" aria-pressed="false">JA</button>
+      <button type="button" class="lang" data-lang="zh" aria-pressed="false">ZH</button>
+      <button type="button" class="lang" data-lang="es" aria-pressed="false">ES</button>
+      <button type="button" class="lang" data-lang="vi" aria-pressed="false">VI</button>
+    </div>
+    <a class="btn btn-sm" href="#visit" data-i18n="nav_cta">체험 예약</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="kicker" data-i18n="hero_kick">경기 오산 · 2016년부터</div>
+        <h1 data-i18n="hero_title">내 손으로 빚는 <em>한 잔의 전통주.</em></h1>
+        <p data-i18n="hero_lede">오산양조는 경기 오산 시장길의 작은 양조장으로, 오산의 지역 전통주를 빚습니다. 직접 술을 빚어 보거나 전 제품을 시음하고, 양조장을 둘러볼 수 있습니다.</p>
+        <div class="hero-cta">
+          <a class="btn" href="#offer" data-i18n="cta1">체험 프로그램</a>
+          <a class="btn btn-ghost" href="#visit" data-i18n="cta2">방문 안내</a>
+        </div>
+      </div>
+      <div class="art" aria-hidden="true">
+        <div class="concept" data-i18n="concept_badge">Concept preview · Atelier Web</div>
+        <div class="art-note" data-i18n="art_note">빚고, 맛보고, 가져갑니다</div>
+        <div class="art-quote" data-i18n="art_quote">“짧은 강의, 내가 빚은 한 단지, 그리고 양조장의 냄새.”</div>
+        <div class="art-fact" data-i18n="art_fact">일일 체험 · 시음 · 견학</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="offer">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow" data-i18n="sec1_kick">01 — 체험 프로그램</div>
+        <h2 data-i18n="sec1_title">하루의 양조, 가져가는 한 단지.</h2>
+        <p data-i18n="sec1_lede">기본 일일체험은 8인 이상부터 1시간 30분에서 2시간 동안 진행합니다. 짧은 강의와 시음, 그리고 직접 빚어 집으로 가져가 발효시킬 술 한 단지로 이루어집니다. 국화주 체험과 업계 방문객을 위한 견학도 있습니다.</p>
+      </div>
+      <div class="grid">
+        <article class="item"><div class="n">i1</div><h3 data-i18n="i1_n">기본 일일체험</h3><p data-i18n="i1_d">1인 40,000원, 8인 이상, 1.5–2시간. 강의·시음·빚은 술 한 단지.</p></article>
+        <article class="item"><div class="n">i2</div><h3 data-i18n="i2_n">국화주 빚기</h3><p data-i18n="i2_d">1인 50,000원, 8인 이상. 같은 형식으로 국화주 레시피를 빚습니다.</p></article>
+        <article class="item"><div class="n">i3</div><h3 data-i18n="i3_n">견학 프로그램</h3><p data-i18n="i3_d">8인 미만 200,000원, 약 1시간. 양조 관련 종사자 등 업계 방문객을 위한 과정입니다.</p></article>
+        <article class="item"><div class="n">i4</div><h3 data-i18n="i4_n">시음</h3><p data-i18n="i4_d">모든 체험에 양조장에서 빚은 술 시음이 포함됩니다.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="visit">
+    <div class="wrap visit">
+      <div>
+        <div class="eyebrow" data-i18n="sec2_kick">02 — 방문 안내</div>
+        <h2 data-i18n="sec2_title">오산 시장길, 차로 또는 버스로.</h2>
+        <div style="margin-top:18px">
+          <div class="row"><b data-i18n="h1_l">판매장</b><span data-i18n="h1_v">09:00–18:00 · 주말 10:00</span></div>
+          <div class="row"><b data-i18n="h2_l">고객센터</b><span data-i18n="h2_v">10:00–17:00</span></div>
+          <div class="row"><b data-i18n="h3_l">체험</b><span data-i18n="h3_v">8인부터 · 예약제</span></div>
+        </div>
+        <div class="blocks">
+          <div class="block"><b data-i18n="lbl_address">Address</b><span data-i18n="addr">경기도 오산시 시장길 63</span></div>
+          <div class="block"><b data-i18n="lbl_getting">Getting here</b><span data-i18n="transit">양조장과 판매장은 오산 중심의 시장길에 있습니다. 체험은 예약제이니 날짜와 인원을 정해 전화로 문의해 주세요.</span></div>
+        </div>
+      </div>
+      <div class="contact">
+        <h3 data-i18n="contact_title" style="font-size:16px">Talk to us directly</h3>
+        <div style="margin-top:8px">
+          <div class="cline"><b data-i18n="lbl_email">Email</b><a href="mailto:ohmay@nate.com">ohmay@nate.com</a></div>
+          <div class="cline"><b data-i18n="lbl_phone">Phone</b><a href="tel:82313742139">031-374-2139</a></div>
+
+        </div>
+        <a class="btn" href="mailto:ohmay@nate.com" data-i18n="cta_email">Write an email</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <strong>오산양조</strong>
+        <p data-i18n="foot_tagline">경기 오산의 작은 양조장 — 일일 체험과 시음, 양조장 견학.</p>
+        <p class="concept-note" data-i18n="concept_note">이 페이지는 Atelier Web이 제안용으로 만든 시안이며 오산양조의 공식 홈페이지가 아닙니다.</p>
+        <div class="credit">Concept preview prepared by Atelier Web (<a href="https://atelierweb-studio.github.io/" target="_blank" rel="noopener">atelierweb-studio.github.io</a>)</div>
+      </div>
+      <div>
+        <p style="font-family:var(--mono);font-size:8px;letter-spacing:.18em;text-transform:uppercase;color:#8E8677;margin:0" data-i18n="lbl_hours">Hours</p>
+        <p style="margin-top:8px;font-family:var(--mono);font-size:10px;line-height:1.9;color:#CBC3B3">전통주 빚기 체험 · 시음 · 견학</p>
+        <p style="margin-top:10px;font-family:var(--mono);font-size:9px;color:#8E8677" data-i18n="foot_lang">EN · KO · JA · ZH · ES · VI</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>오산양조 · Osan · Gyeonggi-do</span>
+      <span>© 2026 Atelier Web · concept</span>
+    </div>
+  </div>
+</footer>
+
+<noscript><div style="position:fixed;left:0;right:0;bottom:0;z-index:80;background:#15140F;color:#EEE9DF;font-family:monospace;font-size:9px;padding:9px 14px;text-align:center">JavaScript is off. Open this page in Safari or Chrome for the six-language switch.</div></noscript>
+
+<script>
+window.I18N = {"en":{"lang_aria":"Language","lbl_hours":"Hours","lbl_address":"Address","lbl_getting":"Getting here","lbl_email":"Email","lbl_phone":"Phone","lbl_messenger":"Message","concept_badge":"Concept preview · Atelier Web","concept_note":"This page is an unsolicited concept preview prepared by Atelier Web. It is not the official website of 오산양조.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"Talk to us directly","cta_email":"Write an email","brand_sub":"Brewery · Osan, Gyeonggi-do","nav1":"Experiences","nav2":"Visit","nav3":"Contact","nav_cta":"Book a session","hero_kick":"Osan, Gyeonggi-do · since 2016","hero_title":"Brew your own <em>Korean liquor.</em>","hero_lede":"Osan Brewery is a small brewery in the market street of Osan, Gyeonggi-do, making the city's traditional liquor. Visitors can brew a batch of their own, taste the range, or tour the brewhouse with the maker.","cta1":"The programmes","cta2":"Plan a visit","art_note":"Brew, taste, take home","art_quote":"“A short lecture, a jar of your own, and the smell of a working brewhouse.”","art_fact":"Day brewing · tasting · tour","sec1_kick":"01 — The programmes","sec1_title":"A day's brewing, a jar to take home.","sec1_lede":"The basic day programme runs for eight or more people and takes one and a half to two hours: a short lecture, a tasting, and brewing a batch to take home and ferment. A chrysanthemum-liquor programme and a brewhouse tour for trade visitors are also offered.","i1_n":"Day brewing","i1_d":"KRW 40,000 per person, eight people or more, 1.5–2 hours. Lecture, tasting and a batch to take home.","i2_n":"Chrysanthemum liquor","i2_d":"KRW 50,000 per person, eight people or more. The same format around the brewery's chrysanthemum recipe.","i3_n":"Brewhouse tour","i3_d":"KRW 200,000 for a group of fewer than eight, about one hour, for trade and industry visitors.","i4_n":"Tasting","i4_d":"Every programme includes a tasting of the liquors made in the brewhouse.","sec2_kick":"02 — Plan a visit","sec2_title":"In Osan market street, by car or bus.","h1_l":"Shop","h1_v":"09:00–18:00 · weekends 10:00","h2_l":"Customer centre","h2_v":"10:00–17:00","h3_l":"Experience","h3_v":"From 8 people · by booking","addr":"63 Sijang-gil, Osan, Gyeonggi-do","transit":"The brewery and its shop sit on Sijang-gil in central Osan. Experiences run by booking, so call ahead with your date and the number of people.","foot_tagline":"A small brewery in Osan, Gyeonggi-do, offering day brewing, tastings and brewhouse tours."},"ko":{"lang_aria":"언어 선택","lbl_hours":"영업시간","lbl_address":"주소","lbl_getting":"오시는 길","lbl_email":"이메일","lbl_phone":"전화","lbl_messenger":"메신저","concept_badge":"시안 미리보기 · Atelier Web","concept_note":"이 페이지는 Atelier Web이 제안용으로 만든 시안이며 오산양조의 공식 홈페이지가 아닙니다.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"바로 연락하기","cta_email":"이메일 보내기","brand_sub":"경기 오산 양조장","nav1":"체험","nav2":"방문 안내","nav3":"문의","nav_cta":"체험 예약","hero_kick":"경기 오산 · 2016년부터","hero_title":"내 손으로 빚는 <em>한 잔의 전통주.</em>","hero_lede":"오산양조는 경기 오산 시장길의 작은 양조장으로, 오산의 지역 전통주를 빚습니다. 직접 술을 빚어 보거나 전 제품을 시음하고, 양조장을 둘러볼 수 있습니다.","cta1":"체험 프로그램","cta2":"방문 안내","art_note":"빚고, 맛보고, 가져갑니다","art_quote":"“짧은 강의, 내가 빚은 한 단지, 그리고 양조장의 냄새.”","art_fact":"일일 체험 · 시음 · 견학","sec1_kick":"01 — 체험 프로그램","sec1_title":"하루의 양조, 가져가는 한 단지.","sec1_lede":"기본 일일체험은 8인 이상부터 1시간 30분에서 2시간 동안 진행합니다. 짧은 강의와 시음, 그리고 직접 빚어 집으로 가져가 발효시킬 술 한 단지로 이루어집니다. 국화주 체험과 업계 방문객을 위한 견학도 있습니다.","i1_n":"기본 일일체험","i1_d":"1인 40,000원, 8인 이상, 1.5–2시간. 강의·시음·빚은 술 한 단지.","i2_n":"국화주 빚기","i2_d":"1인 50,000원, 8인 이상. 같은 형식으로 국화주 레시피를 빚습니다.","i3_n":"견학 프로그램","i3_d":"8인 미만 200,000원, 약 1시간. 양조 관련 종사자 등 업계 방문객을 위한 과정입니다.","i4_n":"시음","i4_d":"모든 체험에 양조장에서 빚은 술 시음이 포함됩니다.","sec2_kick":"02 — 방문 안내","sec2_title":"오산 시장길, 차로 또는 버스로.","h1_l":"판매장","h1_v":"09:00–18:00 · 주말 10:00","h2_l":"고객센터","h2_v":"10:00–17:00","h3_l":"체험","h3_v":"8인부터 · 예약제","addr":"경기도 오산시 시장길 63","transit":"양조장과 판매장은 오산 중심의 시장길에 있습니다. 체험은 예약제이니 날짜와 인원을 정해 전화로 문의해 주세요.","foot_tagline":"경기 오산의 작은 양조장 — 일일 체험과 시음, 양조장 견학."},"ja":{"lang_aria":"言語","lbl_hours":"営業時間","lbl_address":"住所","lbl_getting":"アクセス","lbl_email":"メール","lbl_phone":"電話","lbl_messenger":"メッセージ","concept_badge":"コンセプトプレビュー · Atelier Web","concept_note":"このページは Atelier Web が提案用に制作したコンセプトで、오산양조 の公式サイトではありません。","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"直接のご連絡","cta_email":"メールを書く","brand_sub":"京畿道オサン 醸造所","nav1":"体験","nav2":"訪問案内","nav3":"お問い合わせ","nav_cta":"体験予約","hero_kick":"京畿道オサン · 2016年から","hero_title":"自分の手で仕込む<em>一杯の伝統酒。</em>","hero_lede":"オサン醸造は京畿道オサンの市場通りの小さな醸造所で、オサンの地域伝統酒を造っています。自分で酒を仕込んだり、全製品を試飲したり、醸造所を見学したりできます。","cta1":"体験プログラム","cta2":"訪問案内","art_note":"仕込み、試飲、持ち帰り","art_quote":"「短い講義、自分で仕込んだ一壺、そして醸造所の香り。」","art_fact":"一日体験 · 試飲 · 見学","sec1_kick":"01 — 体験プログラム","sec1_title":"一日の仕込み、持ち帰る一壺。","sec1_lede":"基本の一日体験は8名様以上、1時間半から2時間です。短い講義と試飲、そして自宅で発酵させる酒を一壺仕込みます。菊酒の体験や、業界向けの見学もあります。","i1_n":"基本一日体験","i1_d":"1人40,000ウォン、8名以上、1.5〜2時間。講義・試飲・仕込んだ酒一壺。","i2_n":"菊酒仕込み","i2_d":"1人50,000ウォン、8名以上。同じ形式で菊酒のレシピを仕込みます。","i3_n":"見学プログラム","i3_d":"8名未満200,000ウォン、約1時間。醸造関係者など業界の訪問者向けです。","i4_n":"試飲","i4_d":"すべての体験に醸造所の酒の試飲が含まれます。","sec2_kick":"02 — 訪問案内","sec2_title":"オサンの市場通り、車またはバスで。","h1_l":"販売店","h1_v":"09:00〜18:00 · 週末10:00","h2_l":"お客様センター","h2_v":"10:00〜17:00","h3_l":"体験","h3_v":"8名から · 予約制","addr":"京畿道オサン市シジャンギル63","transit":"醸造所と販売店はオサン中心部の市場通りにあります。体験は予約制ですので、日付と人数を決めてお電話ください。","foot_tagline":"京畿道オサンの小さな醸造所 — 一日体験と試飲、醸造所見学。"},"zh":{"lang_aria":"语言","lbl_hours":"营业时间","lbl_address":"地址","lbl_getting":"交通","lbl_email":"邮箱","lbl_phone":"电话","lbl_messenger":"消息","concept_badge":"方案预览 · Atelier Web","concept_note":"本页面是 Atelier Web 制作的概念方案，并非 오산양조 的官方网站。","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"直接联系","cta_email":"写邮件","brand_sub":"京畿道乌山 酿造厂","nav1":"体验","nav2":"到访指南","nav3":"联系","nav_cta":"预约体验","hero_kick":"京畿道乌山 · 始于2016年","hero_title":"亲手酿造<em>一杯传统酒。</em>","hero_lede":"乌山酿造是京畿道乌山市场街上的小酒厂，酿造乌山的地区传统酒。可以亲手酿一坛酒，品尝全线产品，也可以参观酿造间。","cta1":"体验项目","cta2":"到访指南","art_note":"酿造、品饮、带走","art_quote":"“一段短讲，一坛自酿，还有酿造间的气味。”","art_fact":"一日体验 · 品饮 · 参观","sec1_kick":"01 — 体验项目","sec1_title":"一天的酿造，带走的一坛。","sec1_lede":"基础一日体验适合8人以上，用时1.5至2小时：短讲、品饮，以及亲手酿一坛带回家发酵的酒。另有菊花酒体验与面向业界的参观项目。","i1_n":"基础一日体验","i1_d":"每人40,000韩元，8人以上，1.5–2小时。含讲解、品饮与自酿一坛。","i2_n":"菊花酒酿造","i2_d":"每人50,000韩元，8人以上。以同样形式酿造菊花酒。","i3_n":"参观项目","i3_d":"不足8人200,000韩元，约1小时，面向酿造业者等业界访客。","i4_n":"品饮","i4_d":"所有体验都包含酿造厂所酿酒的品饮。","sec2_kick":"02 — 到访指南","sec2_title":"乌山市场街，自驾或公交。","h1_l":"门店","h1_v":"09:00–18:00 · 周末10:00","h2_l":"客服","h2_v":"10:00–17:00","h3_l":"体验","h3_v":"8人起 · 需预约","addr":"京畿道乌山市市场街63","transit":"酿造厂与门店位于乌山中心的市场街。体验需预约，请确定日期与人数后电话咨询。","foot_tagline":"京畿道乌山的小酒厂 — 一日体验、品饮与酿造间参观。"},"es":{"lang_aria":"Idioma","lbl_hours":"Horario","lbl_address":"Dirección","lbl_getting":"Cómo llegar","lbl_email":"Correo","lbl_phone":"Teléfono","lbl_messenger":"Mensaje","concept_badge":"Vista de concepto · Atelier Web","concept_note":"Esta página es una propuesta de concepto preparada por Atelier Web. No es el sitio oficial de 오산양조.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"Contacto directo","cta_email":"Escribir un correo","brand_sub":"Destilería · Osan, Gyeonggi-do","nav1":"Experiencias","nav2":"Visita","nav3":"Contacto","nav_cta":"Reservar sesión","hero_kick":"Osan, Gyeonggi-do · desde 2016","hero_title":"Prepara tu propio <em>licor coreano.</em>","hero_lede":"Osan Brewery es una pequeña destilería en la calle del mercado de Osan, Gyeonggi-do, donde se hace el licor tradicional de la ciudad. Los visitantes pueden preparar su propio lote, probar toda la gama o recorrer la sala de elaboración con el maestro.","cta1":"Los programas","cta2":"Planear la visita","art_note":"Elaborar, probar, llevarse","art_quote":"“Una charla breve, una vasija propia y el olor de una sala de elaboración.”","art_fact":"Elaboración de un día · cata · visita","sec1_kick":"01 — Los programas","sec1_title":"Un día de elaboración y una vasija para casa.","sec1_lede":"El programa básico de un día se hace a partir de ocho personas y dura entre una hora y media y dos horas: una charla breve, una cata y la elaboración de un lote para llevarse y fermentar en casa. También hay un programa de licor de crisantemo y una visita para profesionales.","i1_n":"Elaboración de un día","i1_d":"40.000 wones por persona, desde ocho personas, 1,5–2 horas. Charla, cata y una vasija para casa.","i2_n":"Licor de crisantemo","i2_d":"50.000 wones por persona, desde ocho personas. El mismo formato con la receta de crisantemo de la casa.","i3_n":"Visita a la sala","i3_d":"200.000 wones para grupos de menos de ocho, alrededor de una hora, para profesionales del sector.","i4_n":"Cata","i4_d":"Todos los programas incluyen una cata de los licores elaborados en la casa.","sec2_kick":"02 — Planear la visita","sec2_title":"En la calle del mercado de Osan, en coche o autobús.","h1_l":"Tienda","h1_v":"09:00–18:00 · fines 10:00","h2_l":"Atención","h2_v":"10:00–17:00","h3_l":"Experiencia","h3_v":"Desde 8 personas · reserva","addr":"63 Sijang-gil, Osan, Gyeonggi-do","transit":"La destilería y su tienda están en Sijang-gil, en el centro de Osan. Las experiencias funcionan con reserva: llame con la fecha y el número de personas.","foot_tagline":"Una pequeña destilería en Osan, Gyeonggi-do, con elaboración de un día, catas y visitas a la sala."},"vi":{"lang_aria":"Ngôn ngữ","lbl_hours":"Giờ mở cửa","lbl_address":"Địa chỉ","lbl_getting":"Đường đi","lbl_email":"Email","lbl_phone":"Điện thoại","lbl_messenger":"Tin nhắn","concept_badge":"Bản xem trước ý tưởng · Atelier Web","concept_note":"Trang này là bản phác thảo ý tưởng do Atelier Web thực hiện, không phải website chính thức của 오산양조.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"Liên hệ trực tiếp","cta_email":"Gửi email","brand_sub":"Nhà nấu rượu · Osan, Gyeonggi","nav1":"Trải nghiệm","nav2":"Thăm quan","nav3":"Liên hệ","nav_cta":"Đặt trải nghiệm","hero_kick":"Osan, Gyeonggi · từ 2016","hero_title":"Tự tay nấu <em>một mẻ rượu Hàn.</em>","hero_lede":"Osan Brewery là nhà nấu rượu nhỏ trên phố chợ Osan, Gyeonggi, làm loại rượu truyền thống của thành phố. Khách có thể tự nấu một mẻ, nếm toàn bộ dòng sản phẩm, hoặc xem xưởng nấu cùng người làm rượu.","cta1":"Các chương trình","cta2":"Chuẩn bị chuyến đi","art_note":"Nấu, nếm, mang về","art_quote":"“Một buổi giảng ngắn, một hũ rượu của mình, và mùi xưởng nấu.”","art_fact":"Nấu một ngày · nếm thử · tham quan","sec1_kick":"01 — Các chương trình","sec1_title":"Một ngày nấu, một hũ mang về.","sec1_lede":"Chương trình cơ bản kéo dài 1,5–2 giờ, dành cho nhóm từ tám người: giảng ngắn, nếm thử và nấu một mẻ để mang về ủ tiếp. Ngoài ra có chương trình rượu hoa cúc và buổi tham quan cho người trong ngành.","i1_n":"Nấu một ngày","i1_d":"40.000 won/người, từ tám người, 1,5–2 giờ. Giảng, nếm và một hũ rượu tự nấu.","i2_n":"Rượu hoa cúc","i2_d":"50.000 won/người, từ tám người. Cùng hình thức với công thức hoa cúc của nhà.","i3_n":"Tham quan xưởng","i3_d":"200.000 won cho nhóm dưới tám người, khoảng một giờ, dành cho người trong ngành.","i4_n":"Nếm thử","i4_d":"Mọi chương trình đều có phần nếm các loại rượu nấu tại xưởng.","sec2_kick":"02 — Chuẩn bị chuyến đi","sec2_title":"Trên phố chợ Osan, đi ô tô hoặc xe buýt.","h1_l":"Cửa hàng","h1_v":"09:00–18:00 · cuối tuần 10:00","h2_l":"Chăm sóc khách","h2_v":"10:00–17:00","h3_l":"Trải nghiệm","h3_v":"Từ 8 người · đặt trước","addr":"63 Sijang-gil, Osan, Gyeonggi-do","transit":"Nhà nấu rượu và cửa hàng nằm trên phố Sijang-gil, trung tâm Osan. Trải nghiệm cần đặt trước, hãy gọi kèm ngày và số người.","foot_tagline":"Nhà nấu rượu nhỏ ở Osan, Gyeonggi, có trải nghiệm nấu một ngày, nếm thử và tham quan xưởng."}};
+</script>
+<script>
+(function(){
+  var dict = window.I18N || {}, LANGS = ['en','ko','ja','zh','es','vi'], current = 'ko';
+  function t(k){
+    var pack = dict[current] || dict.en || {};
+    if (pack[k] !== undefined) return pack[k];
+    return (dict.en && dict.en[k] !== undefined) ? dict.en[k] : '';
+  }
+  function apply(lang){
+    if (LANGS.indexOf(lang) < 0) lang = 'en';
+    current = lang;
+    document.documentElement.setAttribute('lang', lang === 'zh' ? 'zh-Hans' : lang);
+    document.documentElement.setAttribute('data-lang', lang);
+    document.querySelectorAll('[data-i18n]').forEach(function(el){
+      var v = t(el.getAttribute('data-i18n'));
+      if (v !== '') el.innerHTML = v;
+    });
+    document.querySelectorAll('[data-i18n-aria]').forEach(function(el){
+      var v = t(el.getAttribute('data-i18n-aria'));
+      if (v !== '') el.setAttribute('aria-label', v);
+    });
+    document.querySelectorAll('.lang').forEach(function(b){
+      var on = b.getAttribute('data-lang') === lang;
+      b.classList.toggle('is-on', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    try { localStorage.setItem('aw_concept_lang', lang); } catch(e) {}
+  }
+  document.querySelectorAll('.lang').forEach(function(b){
+    b.addEventListener('click', function(){ apply(b.getAttribute('data-lang')); });
+  });
+  var saved = null;
+  try { saved = localStorage.getItem('aw_concept_lang'); } catch(e) {}
+  if (LANGS.indexOf(saved) < 0) saved = 'ko';
+  apply(saved);
+})();
+</script>
+</body>
+</html>

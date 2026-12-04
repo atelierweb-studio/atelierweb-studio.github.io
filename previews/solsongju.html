@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ko" data-lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>솔송주 — 함양 전통주 문화관·체험 (개념 시안)</title>
+<meta name="description" content="Concept preview for Solsongju in Hamyang: a traditional liquor culture hall with tastings, brewing classes and a distilling demonstration, in six languages.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#5C5340">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230F0E0B'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='13' fill='%23F5F1E8' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#F7F5EF; --bg2:#EFEBE1; --card:#FFFFFF; --ink:#15140F; --ink2:#43403A;
+    --muted:#787264; --line:rgba(21,20,15,.14); --accent:#8C5A2B; --accent2:#2E4038;
+    --tint:rgba(140,90,43,.08);
+    --serif:"New York",ui-serif,"Iowan Old Style","Palatino Linotype",Georgia,"Noto Serif KR",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Pretendard",Roboto,Arial,sans-serif;
+    --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+    --r:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+  h1,h2,h3{margin:0;font-family:var(--serif);font-weight:400;letter-spacing:-.01em}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 28px}
+  .eyebrow{font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
+  .topbar{position:fixed;inset:0 0 auto;z-index:50;background:var(--bg);background:color-mix(in srgb,var(--bg) 93%,transparent);
+    -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .topbar-in{max-width:1140px;margin:0 auto;padding:11px 28px;display:flex;align-items:center;gap:22px}
+  .brand{display:flex;flex-direction:column;line-height:1}
+  .brand strong{font-family:var(--serif);font-weight:400;font-size:20px;letter-spacing:.01em}
+  .brand i{font-style:normal;font-family:var(--mono);font-size:7.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+  .nav{display:flex;gap:18px}
+  .nav a{font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);
+    padding-bottom:3px;border-bottom:1px solid transparent}
+  .nav a:hover{color:var(--accent);border-color:var(--accent)}
+  .langs{display:flex;gap:5px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+  .langs::-webkit-scrollbar{display:none}
+  .lang{font-family:var(--mono);font-size:9.5px;border:1px solid var(--line);border-radius:99px;padding:6px 8px;
+    white-space:nowrap;color:var(--ink2);transition:.16s}
+  .lang:hover{border-color:var(--accent);color:var(--accent)}
+  .lang.is-on{background:var(--accent2);color:#fff;border-color:var(--accent2)}
+  .btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent2);color:#fff;border:1px solid var(--accent2);
+    font-family:var(--mono);font-size:9.5px;letter-spacing:.13em;text-transform:uppercase;padding:12px 18px;border-radius:99px;transition:.18s}
+  .btn:hover{background:var(--accent);border-color:var(--accent)}
+  .btn-sm{padding:9px 14px;font-size:8.5px;flex:0 0 auto}
+  .btn-ghost{background:transparent;color:var(--accent2);border-color:var(--line)}
+  .btn-ghost:hover{background:var(--accent2);color:#fff;border-color:var(--accent2)}
+
+  .hero{padding:132px 0 60px}
+  .hero-grid{display:grid;grid-template-columns:1.04fr .96fr;gap:48px;align-items:center}
+  .kicker{font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+  h1{margin-top:16px;font-size:clamp(36px,4.8vw,58px);line-height:1.05}
+  h1 em{font-style:italic;color:var(--accent)}
+  .hero p{margin:18px 0 0;font-size:15.5px;line-height:1.7;color:var(--ink2);max-width:46ch}
+  .hero-cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+  .art{position:relative;border-radius:20px;overflow:hidden;min-height:360px;border:1px solid var(--line);
+    background:linear-gradient(168deg,var(--bg2),var(--bg));
+    background-image:linear-gradient(168deg,var(--bg2),color-mix(in srgb,var(--accent) 12%,var(--bg2)))}
+  .art::before{content:"";position:absolute;width:280px;height:280px;border-radius:50%;left:-50px;top:-70px;
+    border:1px solid var(--line);border-color:color-mix(in srgb,var(--accent) 30%,transparent)}
+  .art::after{content:"";position:absolute;width:150px;height:150px;border-radius:50%;right:-30px;bottom:70px;
+    background:radial-gradient(circle at 35% 30%,#fff,transparent 70%)}
+  .art-note{position:absolute;left:22px;top:22px;font-family:var(--mono);font-size:8px;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--accent)}
+  .art-quote{position:absolute;left:22px;right:22px;top:46%;transform:translateY(-50%);font-family:var(--serif);
+    font-size:23px;line-height:1.28;color:var(--accent2);max-width:24ch}
+  .art-fact{position:absolute;left:22px;right:22px;bottom:20px;background:rgba(255,255,255,.86);border-radius:12px;
+    padding:12px 14px;font-family:var(--mono);font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);
+    box-shadow:0 12px 26px -20px rgba(21,20,15,.5)}
+  .concept{position:absolute;right:16px;top:16px;background:rgba(255,255,255,.9);border:1px solid var(--line);border-radius:99px;
+    padding:5px 10px;font-family:var(--mono);font-size:7.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+
+  .sec{padding:58px 0;border-top:1px solid var(--line)}
+  .sec-head{margin-bottom:26px;max-width:62ch}
+  h2{font-size:clamp(25px,3vw,36px);line-height:1.12;margin-top:10px}
+  .sec-head p{margin:10px 0 0;font-size:13px;line-height:1.65;color:var(--muted)}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .item{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;transition:.2s}
+  .item:hover{border-color:var(--accent);box-shadow:0 16px 30px -26px rgba(21,20,15,.5)}
+  .item .n{font-family:var(--mono);font-size:8.5px;letter-spacing:.16em;color:var(--accent)}
+  .item h3{font-size:18px;margin-top:8px;line-height:1.28}
+  .item p{margin:8px 0 0;font-size:12px;line-height:1.62;color:var(--muted)}
+
+  .visit{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+  .row{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--line);font-size:12px}
+  .row b{font-family:var(--mono);font-size:8.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:400}
+  .row span{font-family:var(--mono);font-size:10.5px;color:var(--ink2);text-align:right}
+  .blocks{margin-top:18px}
+  .block{margin-top:14px}
+  .block b{display:block;font-family:var(--mono);font-size:8px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+  .block span{display:block;margin-top:5px;font-size:12.5px;line-height:1.65;color:var(--ink2)}
+  .contact{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;align-self:start}
+  .contact h3{font-size:19px}
+  .cline{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:12px}
+  .cline:last-of-type{border-bottom:0}
+  .cline b{font-family:var(--mono);font-size:8px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:400}
+  .cline a{font-size:12px;color:var(--accent2);border-bottom:1px solid var(--line);border-bottom-color:color-mix(in srgb,var(--accent) 50%,transparent);
+    text-underline-offset:2px;word-break:break-all}
+  .contact .btn{margin-top:16px;width:100%;justify-content:center}
+
+  footer{background:var(--ink);color:#EEE9DF;padding:44px 0 26px;margin-top:14px}
+  .foot{display:grid;grid-template-columns:1.4fr .6fr;gap:26px}
+  .foot strong{font-family:var(--serif);font-weight:400;font-size:19px}
+  .foot p{margin:12px 0 0;font-size:10.5px;line-height:1.7;color:#B6AE9E;max-width:52ch}
+  .foot .credit{margin-top:14px;font-family:var(--mono);font-size:8.5px;letter-spacing:.08em;color:#D8D0C0}
+  .foot .credit a{border-bottom:1px solid rgba(216,208,192,.5)}
+  .foot-bottom{margin-top:24px;padding-top:14px;border-top:1px solid rgba(238,233,223,.16);display:flex;
+    justify-content:space-between;gap:12px;flex-wrap:wrap;font-family:var(--mono);font-size:8px;letter-spacing:.1em;
+    text-transform:uppercase;color:#9A9282}
+  .foot .concept-note{font-size:10px;line-height:1.6;color:#9A9282;max-width:60ch}
+
+  @media (max-width:960px){
+    .nav{display:none}
+    .hero{padding-top:112px}
+    .hero-grid,.visit,.grid{grid-template-columns:1fr;gap:26px}
+    .foot{grid-template-columns:1fr}
+    .topbar-in{flex-wrap:wrap;gap:10px}
+    .langs{order:3;width:100%;margin-left:0}
+    .btn-sm{margin-left:auto}
+    .art{min-height:320px}
+  }
+  @media (max-width:600px){
+    .wrap,.topbar-in{padding-left:18px;padding-right:18px}
+    .art-quote{font-size:20px}
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="#top"><strong>솔송주</strong><i data-i18n="brand_sub">함양 전통주</i></a>
+    <nav class="nav">
+      <a href="#offer" data-i18n="nav1">문화관</a>
+      <a href="#visit" data-i18n="nav2">체험</a>
+      <a href="mailto:solsongju@naver.com" data-i18n="nav3">문의</a>
+    </nav>
+    <div class="langs" role="group" data-i18n-aria="lang_aria" aria-label="Language">
+      <button type="button" class="lang" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" class="lang is-on" data-lang="ko" aria-pressed="true">KO</button>
+      <button type="button" class="lang" data-lang="ja" aria-pressed="false">JA</button>
+      <button type="button" class="lang" data-lang="zh" aria-pressed="false">ZH</button>
+      <button type="button" class="lang" data-lang="es" aria-pressed="false">ES</button>
+      <button type="button" class="lang" data-lang="vi" aria-pressed="false">VI</button>
+    </div>
+    <a class="btn btn-sm" href="#visit" data-i18n="nav_cta">체험 예약</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="kicker" data-i18n="hero_kick">경남 함양 · 일두 고택 맞은편</div>
+        <h1 data-i18n="hero_title">한옥 문화관에서 <em>따라 주는 한 잔.</em></h1>
+        <p data-i18n="hero_lede">솔송주는 지리산 자락 함양에서 빚어, 일두 고택 맞은편의 문화관에서 손님께 따릅니다. 시음은 연중무휴 무료이고, 빚기와 증류 체험은 철에 맞춰 단체 예약으로 운영합니다.</p>
+        <div class="hero-cta">
+          <a class="btn" href="#offer" data-i18n="cta1">문화관</a>
+          <a class="btn btn-ghost" href="#visit" data-i18n="cta2">체험 프로그램</a>
+        </div>
+      </div>
+      <div class="art" aria-hidden="true">
+        <div class="concept" data-i18n="concept_badge">Concept preview · Atelier Web</div>
+        <div class="art-note" data-i18n="art_note">맛보고, 빚고, 내리기</div>
+        <div class="art-quote" data-i18n="art_quote">“한옥 문화관, 서늘한 솔 향, 그리고 한 잔의 솔송주.”</div>
+        <div class="art-fact" data-i18n="art_fact">무료 시음 · 빚기 체험 · 증류 시연</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="offer">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow" data-i18n="sec1_kick">01 — 문화관과 체험</div>
+        <h2 data-i18n="sec1_title">30분의 시음, 또는 한 시간의 솥 앞.</h2>
+        <p data-i18n="sec1_lede">문화관에서는 솔송주와 담솔을 시음하고 내부를 둘러볼 수 있습니다. 매일 09:30–17:00, 무료입니다. 유료 체험은 20명 이상 사전 단체 예약으로 운영하며 간단한 다과가 포함됩니다.</p>
+      </div>
+      <div class="grid">
+        <article class="item"><div class="n">i1</div><h3 data-i18n="i1_n">시음 · 무료</h3><p data-i18n="i1_d">솔송주와 담솔 시음, 문화관 관람. 30분 이내, 연중무휴.</p></article>
+        <article class="item"><div class="n">i2</div><h3 data-i18n="i2_n">솔송주 빚기 · 5월</h3><p data-i18n="i2_d">1인 20,000원, 1시간. 약주를 직접 빚어 집으로 가져가 발효시킵니다.</p></article>
+        <article class="item"><div class="n">i3</div><h3 data-i18n="i3_n">증류주 내리기·칵테일 · 3–10월</h3><p data-i18n="i3_d">1인 35,000원, 1시간. 소줏고리로 증류하는 과정을 보고 담솔로 칵테일을 만듭니다.</p></article>
+        <article class="item"><div class="n">i4</div><h3 data-i18n="i4_n">고택과 한옥마을</h3><p data-i18n="i4_d">문화관 맞은편이 일두 고택입니다. 체험 뒤 한옥마을 산책으로 이어가기 좋습니다.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="visit">
+    <div class="wrap visit">
+      <div>
+        <div class="eyebrow" data-i18n="sec2_kick">02 — 방문과 예약</div>
+        <h2 data-i18n="sec2_title">함양 지곡, 지리산으로 가는 길.</h2>
+        <div style="margin-top:18px">
+          <div class="row"><b data-i18n="h1_l">문화관</b><span data-i18n="h1_v">09:30–17:00 · 매일</span></div>
+          <div class="row"><b data-i18n="h2_l">유료 체험</b><span data-i18n="h2_v">20명 이상 · 1주일 전</span></div>
+          <div class="row"><b data-i18n="h3_l">예약</b><span data-i18n="h3_v">055-963-8992</span></div>
+        </div>
+        <div class="blocks">
+          <div class="block"><b data-i18n="lbl_address">Address</b><span data-i18n="addr">경상남도 함양군 지곡면 개평길 50-6 (일두 고택 맞은편)</span></div>
+          <div class="block"><b data-i18n="lbl_getting">Getting here</b><span data-i18n="transit">문화관은 함양 지곡면, 일두 고택 맞은편에 있습니다. 유료 체험은 일주일 전에 전화로 예약해 주세요. 제조장 내부 투어는 운영하지 않습니다.</span></div>
+        </div>
+      </div>
+      <div class="contact">
+        <h3 data-i18n="contact_title" style="font-size:16px">Talk to us directly</h3>
+        <div style="margin-top:8px">
+          <div class="cline"><b data-i18n="lbl_email">Email</b><a href="mailto:solsongju@naver.com">solsongju@naver.com</a></div>
+          <div class="cline"><b data-i18n="lbl_phone">Phone</b><a href="tel:82559638992">055-963-8992</a></div>
+
+        </div>
+        <a class="btn" href="mailto:solsongju@naver.com" data-i18n="cta_email">Write an email</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <strong>솔송주</strong>
+        <p data-i18n="foot_tagline">함양의 전통주 — 문화관 무료 시음과 예약제 빚기·증류 체험.</p>
+        <p class="concept-note" data-i18n="concept_note">이 페이지는 Atelier Web이 제안용으로 만든 시안이며 솔송주의 공식 홈페이지가 아닙니다.</p>
+        <div class="credit">Concept preview prepared by Atelier Web (<a href="https://atelierweb-studio.github.io/" target="_blank" rel="noopener">atelierweb-studio.github.io</a>)</div>
+      </div>
+      <div>
+        <p style="font-family:var(--mono);font-size:8px;letter-spacing:.18em;text-transform:uppercase;color:#8E8677;margin:0" data-i18n="lbl_hours">Hours</p>
+        <p style="margin-top:8px;font-family:var(--mono);font-size:10px;line-height:1.9;color:#CBC3B3">전통주 문화관 · 시음 무료 · 빚기 체험</p>
+        <p style="margin-top:10px;font-family:var(--mono);font-size:9px;color:#8E8677" data-i18n="foot_lang">EN · KO · JA · ZH · ES · VI</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>솔송주 · Hamyang · Gyeongsangnam-do</span>
+      <span>© 2026 Atelier Web · concept</span>
+    </div>
+  </div>
+</footer>
+
+<noscript><div style="position:fixed;left:0;right:0;bottom:0;z-index:80;background:#15140F;color:#EEE9DF;font-family:monospace;font-size:9px;padding:9px 14px;text-align:center">JavaScript is off. Open this page in Safari or Chrome for the six-language switch.</div></noscript>
+
+<script>
+window.I18N = {"en":{"lang_aria":"Language","lbl_hours":"Hours","lbl_address":"Address","lbl_getting":"Getting here","lbl_email":"Email","lbl_phone":"Phone","lbl_messenger":"Message","concept_badge":"Concept preview · Atelier Web","concept_note":"This page is an unsolicited concept preview prepared by Atelier Web. It is not the official website of 솔송주.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"Talk to us directly","cta_email":"Write an email","brand_sub":"Traditional liquor · Hamyang","nav1":"The hall","nav2":"Programmes","nav3":"Contact","nav_cta":"Book a programme","hero_kick":"Hamyang, Gyeongsangnam-do · by Ildu's old house","hero_title":"A liquor poured <em>in a hanok hall.</em>","hero_lede":"Solsongju is made in Hamyang, at the foot of Jirisan, and poured in its own culture hall opposite the old house of Ildu. Tasting is free and open all year; brewing and distilling programmes run in season, by group booking.","cta1":"The hall","cta2":"The programmes","art_note":"Taste, brew, distil","art_quote":"“A hanok hall, a cool pine scent, and a cup of Solsongju.”","art_fact":"Free tasting · brewing class · distilling demo","sec1_kick":"01 — The hall and the programmes","sec1_title":"Thirty minutes of tasting, or an hour at the pot.","sec1_lede":"The culture hall pours Solsongju and Damsol and is open every day, 09:30–17:00, at no charge. Paid programmes are for groups of twenty or more, booked at least a week ahead, and include a simple snack.","i1_n":"Tasting · free","i1_d":"Solsongju and Damsol, with a look around the culture hall. Under 30 minutes, open all year.","i2_n":"Brewing Solsongju · May","i2_d":"KRW 20,000 per person, one hour. Brew a batch of yakju to take home and ferment.","i3_n":"Distilling and cocktails · Mar–Oct","i3_d":"KRW 35,000 per person, one hour. Watch a traditional still at work and mix cocktails with Damsol.","i4_n":"The old house","i4_d":"The hall faces Ildu's old house, and the hanok village walk can follow the programme.","sec2_kick":"02 — Visiting and booking","sec2_title":"In Jigok, Hamyang, on the road to Jirisan.","h1_l":"Culture hall","h1_v":"09:30–17:00 · daily","h2_l":"Paid programmes","h2_v":"20 people or more · 1 week ahead","h3_l":"Booking","h3_v":"055-963-8992","addr":"50-6 Gaepyeong-gil, Jigok-myeon, Hamyang, Gyeongsangnam-do (opposite Ildu's old house)","transit":"The culture hall is in Jigok-myeon, Hamyang, opposite the old house of Ildu. Call a week ahead for the paid programmes; the brewhouse itself is not open to tours.","foot_tagline":"A traditional liquor house in Hamyang with free tasting in its culture hall and brewing and distilling programmes by booking."},"ko":{"lang_aria":"언어 선택","lbl_hours":"영업시간","lbl_address":"주소","lbl_getting":"오시는 길","lbl_email":"이메일","lbl_phone":"전화","lbl_messenger":"메신저","concept_badge":"시안 미리보기 · Atelier Web","concept_note":"이 페이지는 Atelier Web이 제안용으로 만든 시안이며 솔송주의 공식 홈페이지가 아닙니다.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"바로 연락하기","cta_email":"이메일 보내기","brand_sub":"함양 전통주","nav1":"문화관","nav2":"체험","nav3":"문의","nav_cta":"체험 예약","hero_kick":"경남 함양 · 일두 고택 맞은편","hero_title":"한옥 문화관에서 <em>따라 주는 한 잔.</em>","hero_lede":"솔송주는 지리산 자락 함양에서 빚어, 일두 고택 맞은편의 문화관에서 손님께 따릅니다. 시음은 연중무휴 무료이고, 빚기와 증류 체험은 철에 맞춰 단체 예약으로 운영합니다.","cta1":"문화관","cta2":"체험 프로그램","art_note":"맛보고, 빚고, 내리기","art_quote":"“한옥 문화관, 서늘한 솔 향, 그리고 한 잔의 솔송주.”","art_fact":"무료 시음 · 빚기 체험 · 증류 시연","sec1_kick":"01 — 문화관과 체험","sec1_title":"30분의 시음, 또는 한 시간의 솥 앞.","sec1_lede":"문화관에서는 솔송주와 담솔을 시음하고 내부를 둘러볼 수 있습니다. 매일 09:30–17:00, 무료입니다. 유료 체험은 20명 이상 사전 단체 예약으로 운영하며 간단한 다과가 포함됩니다.","i1_n":"시음 · 무료","i1_d":"솔송주와 담솔 시음, 문화관 관람. 30분 이내, 연중무휴.","i2_n":"솔송주 빚기 · 5월","i2_d":"1인 20,000원, 1시간. 약주를 직접 빚어 집으로 가져가 발효시킵니다.","i3_n":"증류주 내리기·칵테일 · 3–10월","i3_d":"1인 35,000원, 1시간. 소줏고리로 증류하는 과정을 보고 담솔로 칵테일을 만듭니다.","i4_n":"고택과 한옥마을","i4_d":"문화관 맞은편이 일두 고택입니다. 체험 뒤 한옥마을 산책으로 이어가기 좋습니다.","sec2_kick":"02 — 방문과 예약","sec2_title":"함양 지곡, 지리산으로 가는 길.","h1_l":"문화관","h1_v":"09:30–17:00 · 매일","h2_l":"유료 체험","h2_v":"20명 이상 · 1주일 전","h3_l":"예약","h3_v":"055-963-8992","addr":"경상남도 함양군 지곡면 개평길 50-6 (일두 고택 맞은편)","transit":"문화관은 함양 지곡면, 일두 고택 맞은편에 있습니다. 유료 체험은 일주일 전에 전화로 예약해 주세요. 제조장 내부 투어는 운영하지 않습니다.","foot_tagline":"함양의 전통주 — 문화관 무료 시음과 예약제 빚기·증류 체험."},"ja":{"lang_aria":"言語","lbl_hours":"営業時間","lbl_address":"住所","lbl_getting":"アクセス","lbl_email":"メール","lbl_phone":"電話","lbl_messenger":"メッセージ","concept_badge":"コンセプトプレビュー · Atelier Web","concept_note":"このページは Atelier Web が提案用に制作したコンセプトで、솔송주 の公式サイトではありません。","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"直接のご連絡","cta_email":"メールを書く","brand_sub":"咸陽 伝統酒","nav1":"文化館","nav2":"体験","nav3":"お問い合わせ","nav_cta":"体験予約","hero_kick":"慶南咸陽 · イルドゥ古宅の向かい","hero_title":"韓屋の文化館で<em>注がれる一杯。</em>","hero_lede":"ソルソンジュは智異山の麓、咸陽で造られ、イルドゥ古宅の向かいの文化館で振る舞われます。試飲は年中無休で無料、仕込みと蒸留の体験は季節に合わせて団体予約で行われます。","cta1":"文化館","cta2":"体験プログラム","art_note":"味わい、仕込み、蒸留","art_quote":"「韓屋の文化館、涼しい松の香り、そして一杯のソルソンジュ。」","art_fact":"無料試飲 · 仕込み体験 · 蒸留実演","sec1_kick":"01 — 文化館と体験","sec1_title":"30分の試飲、あるいは一時間の釜の前。","sec1_lede":"文化館ではソルソンジュとタムソルを試飲し、館内を見学できます。毎日09:30〜17:00、無料です。有料体験は20名以上の事前団体予約で、簡単な茶菓が付きます。","i1_n":"試飲 · 無料","i1_d":"ソルソンジュとタムソルの試飲、文化館の見学。30分以内、年中無休。","i2_n":"ソルソンジュ仕込み · 5月","i2_d":"1人20,000ウォン、1時間。薬酒を仕込み、持ち帰って発酵させます。","i3_n":"蒸留とカクテル · 3〜10月","i3_d":"1人35,000ウォン、1時間。焼酎釜での蒸留を見学し、タムソルでカクテルを作ります。","i4_n":"古宅と韓屋村","i4_d":"文化館の向かいがイルドゥ古宅です。体験のあと韓屋村の散策へ続けられます。","sec2_kick":"02 — 訪問と予約","sec2_title":"咸陽チゴク、智異山へ向かう道。","h1_l":"文化館","h1_v":"09:30〜17:00 · 毎日","h2_l":"有料体験","h2_v":"20名以上 · 1週間前","h3_l":"予約","h3_v":"055-963-8992","addr":"慶尚南道咸陽郡チゴク面ケピョンギル50-6（イルドゥ古宅の向かい）","transit":"文化館は咸陽チゴク面、イルドゥ古宅の向かいにあります。有料体験は1週間前までにお電話でご予約ください。製造場内部の見学は行っていません。","foot_tagline":"咸陽の伝統酒 — 文化館での無料試飲と、予約制の仕込み・蒸留体験。"},"zh":{"lang_aria":"语言","lbl_hours":"营业时间","lbl_address":"地址","lbl_getting":"交通","lbl_email":"邮箱","lbl_phone":"电话","lbl_messenger":"消息","concept_badge":"方案预览 · Atelier Web","concept_note":"本页面是 Atelier Web 制作的概念方案，并非 솔송주 的官方网站。","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"直接联系","cta_email":"写邮件","brand_sub":"咸阳 传统酒","nav1":"文化馆","nav2":"体验","nav3":"联系","nav_cta":"预约体验","hero_kick":"庆南咸阳 · 一蠹古宅对面","hero_title":"在韩屋文化馆里<em>斟上的一杯。</em>","hero_lede":"松笋酒在智异山脚下的咸阳酿造，在一蠹古宅对面的文化馆中招待来客。品饮全年免费，酿造与蒸馏体验按季节以团体预约方式运营。","cta1":"文化馆","cta2":"体验项目","art_note":"品尝、酿造、蒸馏","art_quote":"“韩屋文化馆、清凉的松香，以及一杯松笋酒。”","art_fact":"免费品饮 · 酿造体验 · 蒸馏演示","sec1_kick":"01 — 文化馆与体验","sec1_title":"三十分钟的品饮，或一小时的酒锅前。","sec1_lede":"文化馆可品饮松笋酒与潭松，并参观馆内。每日09:30–17:00，免费。付费体验为20人以上提前团体预约，含简单茶点。","i1_n":"品饮 · 免费","i1_d":"品饮松笋酒与潭松，参观文化馆。30分钟以内，全年开放。","i2_n":"松笋酒酿造 · 5月","i2_d":"每人20,000韩元，1小时。亲手酿造药酒，带回家发酵。","i3_n":"蒸馏与鸡尾酒 · 3–10月","i3_d":"每人35,000韩元，1小时。观看传统酒锅蒸馏，并用潭松调制鸡尾酒。","i4_n":"古宅与韩屋村","i4_d":"文化馆对面即一蠹古宅，体验后可继续漫步韩屋村。","sec2_kick":"02 — 到访与预约","sec2_title":"咸阳池谷，通往智异山的路上。","h1_l":"文化馆","h1_v":"09:30–17:00 · 每日","h2_l":"付费体验","h2_v":"20人以上 · 提前一周","h3_l":"预约","h3_v":"055-963-8992","addr":"庆尚南道咸阳郡池谷面介坪街50-6（一蠹古宅对面）","transit":"文化馆位于咸阳池谷面、一蠹古宅对面。付费体验请提前一周电话预约；制造车间内部不开放参观。","foot_tagline":"咸阳的传统酒 — 文化馆免费品饮，以及预约制的酿造与蒸馏体验。"},"es":{"lang_aria":"Idioma","lbl_hours":"Horario","lbl_address":"Dirección","lbl_getting":"Cómo llegar","lbl_email":"Correo","lbl_phone":"Teléfono","lbl_messenger":"Mensaje","concept_badge":"Vista de concepto · Atelier Web","concept_note":"Esta página es una propuesta de concepto preparada por Atelier Web. No es el sitio oficial de 솔송주.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"Contacto directo","cta_email":"Escribir un correo","brand_sub":"Licor tradicional · Hamyang","nav1":"La sala","nav2":"Programas","nav3":"Contacto","nav_cta":"Reservar programa","hero_kick":"Hamyang, Gyeongsangnam-do · frente a la casa de Ildu","hero_title":"Un licor servido <em>en una sala hanok.</em>","hero_lede":"Solsongju se elabora en Hamyang, al pie del Jirisan, y se sirve en su propia sala cultural, frente a la antigua casa de Ildu. La cata es gratuita todo el año; los programas de elaboración y destilación se hacen por temporada y con reserva de grupo.","cta1":"La sala","cta2":"Los programas","art_note":"Probar, elaborar, destilar","art_quote":"“Una sala hanok, un aroma fresco de pino y una copa de Solsongju.”","art_fact":"Cata gratuita · clase de elaboración · destilación","sec1_kick":"01 — La sala y los programas","sec1_title":"Treinta minutos de cata, o una hora junto al alambique.","sec1_lede":"La sala cultural sirve Solsongju y Damsol y abre todos los días de 09:30 a 17:00, sin cargo. Los programas de pago son para grupos de veinte personas o más, con reserva de al menos una semana antes, e incluyen un aperitivo sencillo.","i1_n":"Cata · gratuita","i1_d":"Solsongju y Damsol, con un recorrido por la sala. Menos de 30 minutos, todo el año.","i2_n":"Elaborar Solsongju · mayo","i2_d":"20.000 wones por persona, una hora. Elabora un lote de yakju para llevarlo a fermentar a casa.","i3_n":"Destilación y cócteles · mar–oct","i3_d":"35.000 wones por persona, una hora. Ver un alambique tradicional en marcha y preparar cócteles con Damsol.","i4_n":"La casa antigua","i4_d":"La sala mira a la casa de Ildu, y el paseo por la aldea hanok puede seguir al programa.","sec2_kick":"02 — Visita y reserva","sec2_title":"En Jigok, Hamyang, camino del Jirisan.","h1_l":"Sala cultural","h1_v":"09:30–17:00 · diario","h2_l":"Programas de pago","h2_v":"20 personas o más · 1 semana antes","h3_l":"Reservas","h3_v":"055-963-8992","addr":"50-6 Gaepyeong-gil, Jigok-myeon, Hamyang, Gyeongsangnam-do (frente a la casa de Ildu)","transit":"La sala está en Jigok-myeon, Hamyang, frente a la antigua casa de Ildu. Llame una semana antes para los programas de pago; la sala de elaboración no se abre a visitas.","foot_tagline":"Una casa de licor tradicional en Hamyang con cata gratuita en su sala cultural y programas de elaboración y destilación con reserva."},"vi":{"lang_aria":"Ngôn ngữ","lbl_hours":"Giờ mở cửa","lbl_address":"Địa chỉ","lbl_getting":"Đường đi","lbl_email":"Email","lbl_phone":"Điện thoại","lbl_messenger":"Tin nhắn","concept_badge":"Bản xem trước ý tưởng · Atelier Web","concept_note":"Trang này là bản phác thảo ý tưởng do Atelier Web thực hiện, không phải website chính thức của 솔송주.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"Liên hệ trực tiếp","cta_email":"Gửi email","brand_sub":"Rượu truyền thống · Hamyang","nav1":"Nhà văn hóa","nav2":"Chương trình","nav3":"Liên hệ","nav_cta":"Đặt chương trình","hero_kick":"Hamyang, Gyeongsangnam · đối diện nhà cổ Ildu","hero_title":"Một chén rượu <em>trong nhà hanok.</em>","hero_lede":"Solsongju được nấu ở Hamyang, dưới chân Jirisan, và rót tại nhà văn hóa riêng đối diện nhà cổ Ildu. Nếm thử miễn phí quanh năm; chương trình nấu và chưng cất mở theo mùa, đặt theo nhóm.","cta1":"Nhà văn hóa","cta2":"Các chương trình","art_note":"Nếm, nấu, chưng cất","art_quote":"“Một nhà hanok, hương thông mát, và một chén Solsongju.”","art_fact":"Nếm miễn phí · lớp nấu · trình diễn chưng cất","sec1_kick":"01 — Nhà văn hóa và chương trình","sec1_title":"Ba mươi phút nếm, hay một giờ bên nồi.","sec1_lede":"Nhà văn hóa rót Solsongju và Damsol, mở hằng ngày 09:30–17:00, miễn phí. Chương trình có phí dành cho nhóm từ hai mươi người, đặt trước ít nhất một tuần, có kèm món nhẹ.","i1_n":"Nếm · miễn phí","i1_d":"Solsongju và Damsol, kèm thăm nhà văn hóa. Dưới 30 phút, mở cả năm.","i2_n":"Nấu Solsongju · tháng 5","i2_d":"20.000 won/người, một giờ. Nấu một mẻ yakju mang về ủ tiếp.","i3_n":"Chưng cất và cocktail · 3–10","i3_d":"35.000 won/người, một giờ. Xem nồi chưng truyền thống và pha cocktail với Damsol.","i4_n":"Nhà cổ","i4_d":"Đối diện nhà văn hóa là nhà cổ Ildu; sau chương trình có thể đi bộ trong làng hanok.","sec2_kick":"02 — Thăm và đặt chỗ","sec2_title":"Ở Jigok, Hamyang, trên đường tới Jirisan.","h1_l":"Nhà văn hóa","h1_v":"09:30–17:00 · hằng ngày","h2_l":"Chương trình có phí","h2_v":"Từ 20 người · trước 1 tuần","h3_l":"Đặt chỗ","h3_v":"055-963-8992","addr":"50-6 Gaepyeong-gil, Jigok-myeon, Hamyang, Gyeongsangnam-do (đối diện nhà cổ Ildu)","transit":"Nhà văn hóa ở Jigok-myeon, Hamyang, đối diện nhà cổ Ildu. Gọi trước một tuần cho chương trình có phí; xưởng nấu không mở cho khách tham quan.","foot_tagline":"Nhà rượu truyền thống ở Hamyang, nếm miễn phí tại nhà văn hóa và chương trình nấu, chưng cất theo đặt chỗ."}};
+</script>
+<script>
+(function(){
+  var dict = window.I18N || {}, LANGS = ['en','ko','ja','zh','es','vi'], current = 'ko';
+  function t(k){
+    var pack = dict[current] || dict.en || {};
+    if (pack[k] !== undefined) return pack[k];
+    return (dict.en && dict.en[k] !== undefined) ? dict.en[k] : '';
+  }
+  function apply(lang){
+    if (LANGS.indexOf(lang) < 0) lang = 'en';
+    current = lang;
+    document.documentElement.setAttribute('lang', lang === 'zh' ? 'zh-Hans' : lang);
+    document.documentElement.setAttribute('data-lang', lang);
+    document.querySelectorAll('[data-i18n]').forEach(function(el){
+      var v = t(el.getAttribute('data-i18n'));
+      if (v !== '') el.innerHTML = v;
+    });
+    document.querySelectorAll('[data-i18n-aria]').forEach(function(el){
+      var v = t(el.getAttribute('data-i18n-aria'));
+      if (v !== '') el.setAttribute('aria-label', v);
+    });
+    document.querySelectorAll('.lang').forEach(function(b){
+      var on = b.getAttribute('data-lang') === lang;
+      b.classList.toggle('is-on', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    try { localStorage.setItem('aw_concept_lang', lang); } catch(e) {}
+  }
+  document.querySelectorAll('.lang').forEach(function(b){
+    b.addEventListener('click', function(){ apply(b.getAttribute('data-lang')); });
+  });
+  var saved = null;
+  try { saved = localStorage.getItem('aw_concept_lang'); } catch(e) {}
+  if (LANGS.indexOf(saved) < 0) saved = 'ko';
+  apply(saved);
+})();
+</script>
+</body>
+</html>

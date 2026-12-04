@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ko" data-lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>제주레포츠랜드 — 카트·ATV 복합 레저 (개념 시안)</title>
+<meta name="description" content="Concept preview for Jeju Leports Land: go-karts, mountain ATV, zipline and survival games at Waheul, Jeju, in six languages.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#4A5340">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230F0E0B'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='13' fill='%23F5F1E8' text-anchor='middle'%3EL%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#F7F5EF; --bg2:#EFEBE1; --card:#FFFFFF; --ink:#15140F; --ink2:#43403A;
+    --muted:#787264; --line:rgba(21,20,15,.14); --accent:#8C5A2B; --accent2:#2E4038;
+    --tint:rgba(140,90,43,.08);
+    --serif:"New York",ui-serif,"Iowan Old Style","Palatino Linotype",Georgia,"Noto Serif KR",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Pretendard",Roboto,Arial,sans-serif;
+    --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+    --r:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+  h1,h2,h3{margin:0;font-family:var(--serif);font-weight:400;letter-spacing:-.01em}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 28px}
+  .eyebrow{font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
+  .topbar{position:fixed;inset:0 0 auto;z-index:50;background:var(--bg);background:color-mix(in srgb,var(--bg) 93%,transparent);
+    -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .topbar-in{max-width:1140px;margin:0 auto;padding:11px 28px;display:flex;align-items:center;gap:22px}
+  .brand{display:flex;flex-direction:column;line-height:1}
+  .brand strong{font-family:var(--serif);font-weight:400;font-size:20px;letter-spacing:.01em}
+  .brand i{font-style:normal;font-family:var(--mono);font-size:7.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+  .nav{display:flex;gap:18px}
+  .nav a{font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);
+    padding-bottom:3px;border-bottom:1px solid transparent}
+  .nav a:hover{color:var(--accent);border-color:var(--accent)}
+  .langs{display:flex;gap:5px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+  .langs::-webkit-scrollbar{display:none}
+  .lang{font-family:var(--mono);font-size:9.5px;border:1px solid var(--line);border-radius:99px;padding:6px 8px;
+    white-space:nowrap;color:var(--ink2);transition:.16s}
+  .lang:hover{border-color:var(--accent);color:var(--accent)}
+  .lang.is-on{background:var(--accent2);color:#fff;border-color:var(--accent2)}
+  .btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent2);color:#fff;border:1px solid var(--accent2);
+    font-family:var(--mono);font-size:9.5px;letter-spacing:.13em;text-transform:uppercase;padding:12px 18px;border-radius:99px;transition:.18s}
+  .btn:hover{background:var(--accent);border-color:var(--accent)}
+  .btn-sm{padding:9px 14px;font-size:8.5px;flex:0 0 auto}
+  .btn-ghost{background:transparent;color:var(--accent2);border-color:var(--line)}
+  .btn-ghost:hover{background:var(--accent2);color:#fff;border-color:var(--accent2)}
+
+  .hero{padding:132px 0 60px}
+  .hero-grid{display:grid;grid-template-columns:1.04fr .96fr;gap:48px;align-items:center}
+  .kicker{font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+  h1{margin-top:16px;font-size:clamp(36px,4.8vw,58px);line-height:1.05}
+  h1 em{font-style:italic;color:var(--accent)}
+  .hero p{margin:18px 0 0;font-size:15.5px;line-height:1.7;color:var(--ink2);max-width:46ch}
+  .hero-cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+  .art{position:relative;border-radius:20px;overflow:hidden;min-height:360px;border:1px solid var(--line);
+    background:linear-gradient(168deg,var(--bg2),var(--bg));
+    background-image:linear-gradient(168deg,var(--bg2),color-mix(in srgb,var(--accent) 12%,var(--bg2)))}
+  .art::before{content:"";position:absolute;width:280px;height:280px;border-radius:50%;left:-50px;top:-70px;
+    border:1px solid var(--line);border-color:color-mix(in srgb,var(--accent) 30%,transparent)}
+  .art::after{content:"";position:absolute;width:150px;height:150px;border-radius:50%;right:-30px;bottom:70px;
+    background:radial-gradient(circle at 35% 30%,#fff,transparent 70%)}
+  .art-note{position:absolute;left:22px;top:22px;font-family:var(--mono);font-size:8px;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--accent)}
+  .art-quote{position:absolute;left:22px;right:22px;top:46%;transform:translateY(-50%);font-family:var(--serif);
+    font-size:23px;line-height:1.28;color:var(--accent2);max-width:24ch}
+  .art-fact{position:absolute;left:22px;right:22px;bottom:20px;background:rgba(255,255,255,.86);border-radius:12px;
+    padding:12px 14px;font-family:var(--mono);font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);
+    box-shadow:0 12px 26px -20px rgba(21,20,15,.5)}
+  .concept{position:absolute;right:16px;top:16px;background:rgba(255,255,255,.9);border:1px solid var(--line);border-radius:99px;
+    padding:5px 10px;font-family:var(--mono);font-size:7.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+
+  .sec{padding:58px 0;border-top:1px solid var(--line)}
+  .sec-head{margin-bottom:26px;max-width:62ch}
+  h2{font-size:clamp(25px,3vw,36px);line-height:1.12;margin-top:10px}
+  .sec-head p{margin:10px 0 0;font-size:13px;line-height:1.65;color:var(--muted)}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .item{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;transition:.2s}
+  .item:hover{border-color:var(--accent);box-shadow:0 16px 30px -26px rgba(21,20,15,.5)}
+  .item .n{font-family:var(--mono);font-size:8.5px;letter-spacing:.16em;color:var(--accent)}
+  .item h3{font-size:18px;margin-top:8px;line-height:1.28}
+  .item p{margin:8px 0 0;font-size:12px;line-height:1.62;color:var(--muted)}
+
+  .visit{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+  .row{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--line);font-size:12px}
+  .row b{font-family:var(--mono);font-size:8.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:400}
+  .row span{font-family:var(--mono);font-size:10.5px;color:var(--ink2);text-align:right}
+  .blocks{margin-top:18px}
+  .block{margin-top:14px}
+  .block b{display:block;font-family:var(--mono);font-size:8px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+  .block span{display:block;margin-top:5px;font-size:12.5px;line-height:1.65;color:var(--ink2)}
+  .contact{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;align-self:start}
+  .contact h3{font-size:19px}
+  .cline{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:12px}
+  .cline:last-of-type{border-bottom:0}
+  .cline b{font-family:var(--mono);font-size:8px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:400}
+  .cline a{font-size:12px;color:var(--accent2);border-bottom:1px solid var(--line);border-bottom-color:color-mix(in srgb,var(--accent) 50%,transparent);
+    text-underline-offset:2px;word-break:break-all}
+  .contact .btn{margin-top:16px;width:100%;justify-content:center}
+
+  footer{background:var(--ink);color:#EEE9DF;padding:44px 0 26px;margin-top:14px}
+  .foot{display:grid;grid-template-columns:1.4fr .6fr;gap:26px}
+  .foot strong{font-family:var(--serif);font-weight:400;font-size:19px}
+  .foot p{margin:12px 0 0;font-size:10.5px;line-height:1.7;color:#B6AE9E;max-width:52ch}
+  .foot .credit{margin-top:14px;font-family:var(--mono);font-size:8.5px;letter-spacing:.08em;color:#D8D0C0}
+  .foot .credit a{border-bottom:1px solid rgba(216,208,192,.5)}
+  .foot-bottom{margin-top:24px;padding-top:14px;border-top:1px solid rgba(238,233,223,.16);display:flex;
+    justify-content:space-between;gap:12px;flex-wrap:wrap;font-family:var(--mono);font-size:8px;letter-spacing:.1em;
+    text-transform:uppercase;color:#9A9282}
+  .foot .concept-note{font-size:10px;line-height:1.6;color:#9A9282;max-width:60ch}
+
+  @media (max-width:960px){
+    .nav{display:none}
+    .hero{padding-top:112px}
+    .hero-grid,.visit,.grid{grid-template-columns:1fr;gap:26px}
+    .foot{grid-template-columns:1fr}
+    .topbar-in{flex-wrap:wrap;gap:10px}
+    .langs{order:3;width:100%;margin-left:0}
+    .btn-sm{margin-left:auto}
+    .art{min-height:320px}
+  }
+  @media (max-width:600px){
+    .wrap,.topbar-in{padding-left:18px;padding-right:18px}
+    .art-quote{font-size:20px}
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="#top"><strong>제주레포츠랜드</strong><i data-i18n="brand_sub">제주 카트·ATV</i></a>
+    <nav class="nav">
+      <a href="#offer" data-i18n="nav1">이용요금</a>
+      <a href="#visit" data-i18n="nav2">오시는 길</a>
+      <a href="mailto:zipkap2005@gmail.com" data-i18n="nav3">문의</a>
+    </nav>
+    <div class="langs" role="group" data-i18n-aria="lang_aria" aria-label="Language">
+      <button type="button" class="lang" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" class="lang is-on" data-lang="ko" aria-pressed="true">KO</button>
+      <button type="button" class="lang" data-lang="ja" aria-pressed="false">JA</button>
+      <button type="button" class="lang" data-lang="zh" aria-pressed="false">ZH</button>
+      <button type="button" class="lang" data-lang="es" aria-pressed="false">ES</button>
+      <button type="button" class="lang" data-lang="vi" aria-pressed="false">VI</button>
+    </div>
+    <a class="btn btn-sm" href="#visit" data-i18n="nav_cta">이용 문의</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="kicker" data-i18n="hero_kick">제주 조천 · 와흘</div>
+        <h1 data-i18n="hero_title">서킷과 산길, <em>그리고 반나절.</em></h1>
+        <p data-i18n="hero_lede">제주레포츠랜드는 제주 동쪽 조천 와흘의 복합 레저 시설입니다. 유럽에서 들여온 레이싱카트와 산악 ATV, 짚라인, 서바이벌, 사격을 한자리에서 즐길 수 있습니다.</p>
+        <div class="hero-cta">
+          <a class="btn" href="#offer" data-i18n="cta1">이용요금</a>
+          <a class="btn btn-ghost" href="#visit" data-i18n="cta2">오시는 길</a>
+        </div>
+      </div>
+      <div class="art" aria-hidden="true">
+        <div class="concept" data-i18n="concept_badge">Concept preview · Atelier Web</div>
+        <div class="art-note" data-i18n="art_note">카트, ATV, 짚라인</div>
+        <div class="art-quote" data-i18n="art_quote">“가족에게는 짧은 코스, 속도를 원하는 이에게는 긴 코스.”</div>
+        <div class="art-fact" data-i18n="art_fact">카트 · 산악ATV · 짚라인 250m</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="offer">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow" data-i18n="sec1_kick">01 — 무엇을 탈 수 있나</div>
+        <h2 data-i18n="sec1_title">1인승·2인승 카트, 그다음은 산길.</h2>
+        <p data-i18n="sec1_lede">카트는 1인승과 2인승, 단거리와 장거리로 나뉘고, F1 서킷을 축소한 코스에서 달립니다. 산악 ATV는 운전면허가 필요하고, 짚라인은 왕복 250m입니다.</p>
+      </div>
+      <div class="grid">
+        <article class="item"><div class="n">i1</div><h3 data-i18n="i1_n">카트 · 1인승</h3><p data-i18n="i1_d">단거리 25,000원, 장거리 34,000원. 키 145cm 이상 탑승 가능.</p></article>
+        <article class="item"><div class="n">i2</div><h3 data-i18n="i2_n">카트 · 2인승</h3><p data-i18n="i2_d">단거리 35,000원, 장거리 44,000원. 145cm 미만은 보호자와 함께 2인승으로.</p></article>
+        <article class="item"><div class="n">i3</div><h3 data-i18n="i3_n">산악 ATV</h3><p data-i18n="i3_d">3회전 65,000원, 4회전 75,000원, 5회전 85,000원. 운전면허 필수.</p></article>
+        <article class="item"><div class="n">i4</div><h3 data-i18n="i4_n">짚라인·서바이벌</h3><p data-i18n="i4_d">짚라인 왕복 250m 24,000원, 서바이벌 100발 38,000원부터, 사격 30발 13,000원.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="visit">
+    <div class="wrap visit">
+      <div>
+        <div class="eyebrow" data-i18n="sec2_kick">02 — 오시는 길</div>
+        <h2 data-i18n="sec2_title">제주 동쪽, 조천 근처.</h2>
+        <div style="margin-top:18px">
+          <div class="row"><b data-i18n="h1_l">운영</b><span data-i18n="h1_v">09:00부터 · 연중무휴</span></div>
+          <div class="row"><b data-i18n="h2_l">카트</b><span data-i18n="h2_v">마감 20분 전까지</span></div>
+          <div class="row"><b data-i18n="h3_l">할인</b><span data-i18n="h3_v">카트 첫 이용 후 50%</span></div>
+        </div>
+        <div class="blocks">
+          <div class="block"><b data-i18n="lbl_address">Address</b><span data-i18n="addr">제주특별자치도 제주시 조천읍 와흘상서2길 47 (와흘리 870)</span></div>
+          <div class="block"><b data-i18n="lbl_getting">Getting here</b><span data-i18n="transit">제주 동쪽 조천읍에 있어 보통 차로 옵니다. 계절에 따라 마감 시간이 달라지니 도착하실 때 그날 운영 시간을 확인하세요.</span></div>
+        </div>
+      </div>
+      <div class="contact">
+        <h3 data-i18n="contact_title" style="font-size:16px">Talk to us directly</h3>
+        <div style="margin-top:8px">
+          <div class="cline"><b data-i18n="lbl_email">Email</b><a href="mailto:zipkap2005@gmail.com">zipkap2005@gmail.com</a></div>
+          <div class="cline"><b data-i18n="lbl_phone">Phone</b><a href="tel:82647848800">064-784-8800</a></div>
+
+        </div>
+        <a class="btn" href="mailto:zipkap2005@gmail.com" data-i18n="cta_email">Write an email</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <strong>제주레포츠랜드</strong>
+        <p data-i18n="foot_tagline">제주 조천 와흘의 카트·산악ATV·짚라인 250m·서바이벌 복합 레저 시설.</p>
+        <p class="concept-note" data-i18n="concept_note">이 페이지는 Atelier Web이 제안용으로 만든 시안이며 제주레포츠랜드의 공식 홈페이지가 아닙니다.</p>
+        <div class="credit">Concept preview prepared by Atelier Web (<a href="https://atelierweb-studio.github.io/" target="_blank" rel="noopener">atelierweb-studio.github.io</a>)</div>
+      </div>
+      <div>
+        <p style="font-family:var(--mono);font-size:8px;letter-spacing:.18em;text-transform:uppercase;color:#8E8677;margin:0" data-i18n="lbl_hours">Hours</p>
+        <p style="margin-top:8px;font-family:var(--mono);font-size:10px;line-height:1.9;color:#CBC3B3">카트 · 산악ATV · 짚라인 · 서바이벌</p>
+        <p style="margin-top:10px;font-family:var(--mono);font-size:9px;color:#8E8677" data-i18n="foot_lang">EN · KO · JA · ZH · ES · VI</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>제주레포츠랜드 · Jeju · Jocheon</span>
+      <span>© 2026 Atelier Web · concept</span>
+    </div>
+  </div>
+</footer>
+
+<noscript><div style="position:fixed;left:0;right:0;bottom:0;z-index:80;background:#15140F;color:#EEE9DF;font-family:monospace;font-size:9px;padding:9px 14px;text-align:center">JavaScript is off. Open this page in Safari or Chrome for the six-language switch.</div></noscript>
+
+<script>
+window.I18N = {"en":{"lang_aria":"Language","lbl_hours":"Hours","lbl_address":"Address","lbl_getting":"Getting here","lbl_email":"Email","lbl_phone":"Phone","lbl_messenger":"Message","concept_badge":"Concept preview · Atelier Web","concept_note":"This page is an unsolicited concept preview prepared by Atelier Web. It is not the official website of 제주레포츠랜드.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"Talk to us directly","cta_email":"Write an email","brand_sub":"Karts and ATV · Jeju","nav1":"Prices","nav2":"Visit","nav3":"Contact","nav_cta":"Ask about a day","hero_kick":"Jeju · Waheul, Jocheon","hero_title":"A circuit, a hillside, <em>a whole afternoon.</em>","hero_lede":"Jeju Leports Land is a leisure park at Waheul in Jocheon, on the east of Jeju, with go-karts imported from Europe, a mountain ATV course, a zipline, survival games and a shooting range in one place.","cta1":"Prices","cta2":"Getting here","art_note":"Kart, ATV, zipline","art_quote":"“A short circuit for the family, a longer one for the ones who want speed.”","art_fact":"Karts · mountain ATV · zipline 250 m","sec1_kick":"01 — What you can ride","sec1_title":"Single-seat and two-seat karts, then the mountain.","sec1_lede":"Karts come in single- and two-seat versions, short and long courses, on a circuit built like a scaled-down race track. The mountain ATV needs a driving licence, and the zipline runs 250 metres out and back.","i1_n":"Kart · single seat","i1_d":"Short course KRW 25,000; long course KRW 34,000. Drivers must be 145 cm or taller.","i2_n":"Kart · two seats","i2_d":"Short course KRW 35,000; long course KRW 44,000. A child under 145 cm rides with a guardian.","i3_n":"Mountain ATV","i3_d":"Three laps KRW 65,000, four laps KRW 75,000, five laps KRW 85,000. A driving licence is required.","i4_n":"Zipline and survival","i4_d":"Zipline KRW 24,000 for the 250 m return; survival from KRW 38,000 for 100 rounds; shooting from KRW 13,000.","sec2_kick":"02 — Getting here","sec2_title":"On the east of Jeju, near Jocheon.","h1_l":"Opening","h1_v":"From 09:00 · daily","h2_l":"Karts","h2_v":"Last entry 20 min before closing","h3_l":"Discount","h3_v":"50% off karts after a first ride","addr":"47 Waheulsangseo 2-gil, Jocheon-eup, Jeju-si, Jeju","transit":"In Jocheon-eup on the east of Jeju, usually reached by car. Prices and closing times change with the season, so check the day's hours when you arrive.","foot_tagline":"Karts, mountain ATV, a 250 m zipline and survival games at Waheul, Jocheon, on the east of Jeju."},"ko":{"lang_aria":"언어 선택","lbl_hours":"영업시간","lbl_address":"주소","lbl_getting":"오시는 길","lbl_email":"이메일","lbl_phone":"전화","lbl_messenger":"메신저","concept_badge":"시안 미리보기 · Atelier Web","concept_note":"이 페이지는 Atelier Web이 제안용으로 만든 시안이며 제주레포츠랜드의 공식 홈페이지가 아닙니다.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"바로 연락하기","cta_email":"이메일 보내기","brand_sub":"제주 카트·ATV","nav1":"이용요금","nav2":"오시는 길","nav3":"문의","nav_cta":"이용 문의","hero_kick":"제주 조천 · 와흘","hero_title":"서킷과 산길, <em>그리고 반나절.</em>","hero_lede":"제주레포츠랜드는 제주 동쪽 조천 와흘의 복합 레저 시설입니다. 유럽에서 들여온 레이싱카트와 산악 ATV, 짚라인, 서바이벌, 사격을 한자리에서 즐길 수 있습니다.","cta1":"이용요금","cta2":"오시는 길","art_note":"카트, ATV, 짚라인","art_quote":"“가족에게는 짧은 코스, 속도를 원하는 이에게는 긴 코스.”","art_fact":"카트 · 산악ATV · 짚라인 250m","sec1_kick":"01 — 무엇을 탈 수 있나","sec1_title":"1인승·2인승 카트, 그다음은 산길.","sec1_lede":"카트는 1인승과 2인승, 단거리와 장거리로 나뉘고, F1 서킷을 축소한 코스에서 달립니다. 산악 ATV는 운전면허가 필요하고, 짚라인은 왕복 250m입니다.","i1_n":"카트 · 1인승","i1_d":"단거리 25,000원, 장거리 34,000원. 키 145cm 이상 탑승 가능.","i2_n":"카트 · 2인승","i2_d":"단거리 35,000원, 장거리 44,000원. 145cm 미만은 보호자와 함께 2인승으로.","i3_n":"산악 ATV","i3_d":"3회전 65,000원, 4회전 75,000원, 5회전 85,000원. 운전면허 필수.","i4_n":"짚라인·서바이벌","i4_d":"짚라인 왕복 250m 24,000원, 서바이벌 100발 38,000원부터, 사격 30발 13,000원.","sec2_kick":"02 — 오시는 길","sec2_title":"제주 동쪽, 조천 근처.","h1_l":"운영","h1_v":"09:00부터 · 연중무휴","h2_l":"카트","h2_v":"마감 20분 전까지","h3_l":"할인","h3_v":"카트 첫 이용 후 50%","addr":"제주특별자치도 제주시 조천읍 와흘상서2길 47 (와흘리 870)","transit":"제주 동쪽 조천읍에 있어 보통 차로 옵니다. 계절에 따라 마감 시간이 달라지니 도착하실 때 그날 운영 시간을 확인하세요.","foot_tagline":"제주 조천 와흘의 카트·산악ATV·짚라인 250m·서바이벌 복합 레저 시설."},"ja":{"lang_aria":"言語","lbl_hours":"営業時間","lbl_address":"住所","lbl_getting":"アクセス","lbl_email":"メール","lbl_phone":"電話","lbl_messenger":"メッセージ","concept_badge":"コンセプトプレビュー · Atelier Web","concept_note":"このページは Atelier Web が提案用に制作したコンセプトで、제주레포츠랜드 の公式サイトではありません。","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"直接のご連絡","cta_email":"メールを書く","brand_sub":"済州 カート・ATV","nav1":"料金","nav2":"アクセス","nav3":"お問い合わせ","nav_cta":"利用の相談","hero_kick":"済州 チョチョン · ワフル","hero_title":"サーキットと山道、<em>そして半日。</em>","hero_lede":"済州レポーツランドは済州東部チョチョン・ワフルの複合レジャー施設です。ヨーロッパから導入したレーシングカート、山岳ATV、ジップライン、サバイバル、射撃を一か所で楽しめます。","cta1":"料金","cta2":"アクセス","art_note":"カート、ATV、ジップライン","art_quote":"「家族には短いコース、速さを求める人には長いコース。」","art_fact":"カート · 山岳ATV · ジップライン250m","sec1_kick":"01 — 何に乗れるか","sec1_title":"1人乗り・2人乗りカート、その次は山道。","sec1_lede":"カートは1人乗りと2人乗り、短距離と長距離に分かれ、F1サーキットを縮小したコースを走ります。山岳ATVは運転免許が必要で、ジップラインは往復250mです。","i1_n":"カート · 1人乗り","i1_d":"短距離25,000ウォン、長距離34,000ウォン。身長145cm以上。","i2_n":"カート · 2人乗り","i2_d":"短距離35,000ウォン、長距離44,000ウォン。145cm未満は保護者と2人乗りで。","i3_n":"山岳ATV","i3_d":"3周65,000ウォン、4周75,000ウォン、5周85,000ウォン。運転免許必須。","i4_n":"ジップライン・サバイバル","i4_d":"ジップライン往復250m 24,000ウォン、サバイバル100発38,000ウォンから、射撃30発13,000ウォン。","sec2_kick":"02 — アクセス","sec2_title":"済州東部、チョチョン近く。","h1_l":"営業","h1_v":"09:00から · 年中無休","h2_l":"カート","h2_v":"受付終了20分前まで","h3_l":"割引","h3_v":"カート利用後50%","addr":"済州特別自治道済州市チョチョン邑ワフルサンソ2ギル47（ワフルリ870）","transit":"済州東部チョチョン邑にあり、通常はお車で来ます。季節で受付終了が変わるため、到着時にその日の営業時間をご確認ください。","foot_tagline":"済州チョチョン・ワフルのカート・山岳ATV・ジップライン250m・サバイバルの複合レジャー施設。"},"zh":{"lang_aria":"语言","lbl_hours":"营业时间","lbl_address":"地址","lbl_getting":"交通","lbl_email":"邮箱","lbl_phone":"电话","lbl_messenger":"消息","concept_badge":"方案预览 · Atelier Web","concept_note":"本页面是 Atelier Web 制作的概念方案，并非 제주레포츠랜드 的官方网站。","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"直接联系","cta_email":"写邮件","brand_sub":"济州 卡丁车·ATV","nav1":"价格","nav2":"交通","nav3":"联系","nav_cta":"咨询游玩","hero_kick":"济州 朝天 · 卧屹","hero_title":"赛道与山路，<em>还有半个下午。</em>","hero_lede":"济州Leports Land是济州东部朝天卧屹的综合休闲园区，从欧洲引进的赛车卡丁车、山地ATV、高空滑索、生存游戏与射击都集中在同一处。","cta1":"价格","cta2":"交通","art_note":"卡丁车、ATV、滑索","art_quote":"“家人走短赛道，想快的人走长赛道。”","art_fact":"卡丁车 · 山地ATV · 滑索250米","sec1_kick":"01 — 可以玩什么","sec1_title":"单人、双人卡丁车，然后是山路。","sec1_lede":"卡丁车分单人与双人、短程与长程，赛道按F1缩小设计。山地ATV需驾驶执照，滑索往返250米。","i1_n":"卡丁车 · 单人","i1_d":"短程25,000韩元，长程34,000韩元。身高145厘米以上。","i2_n":"卡丁车 · 双人","i2_d":"短程35,000韩元，长程44,000韩元。不足145厘米者须由监护人陪同乘坐双人车。","i3_n":"山地ATV","i3_d":"3圈65,000韩元，4圈75,000韩元，5圈85,000韩元。须持驾驶执照。","i4_n":"滑索·生存游戏","i4_d":"滑索往返250米24,000韩元，生存游戏100发38,000韩元起，射击30发13,000韩元。","sec2_kick":"02 — 交通","sec2_title":"济州东部，朝天附近。","h1_l":"营业","h1_v":"09:00起 · 全年无休","h2_l":"卡丁车","h2_v":"结束前20分钟截止","h3_l":"优惠","h3_v":"卡丁车首次后五折","addr":"济州特别自治道济州市朝天邑卧屹上西2街47（卧屹里870）","transit":"位于济州东部朝天邑，通常自驾前往。结束时间随季节调整，到达时请确认当日营业时间。","foot_tagline":"济州朝天卧屹的卡丁车、山地ATV、250米滑索与生存游戏综合休闲园区。"},"es":{"lang_aria":"Idioma","lbl_hours":"Horario","lbl_address":"Dirección","lbl_getting":"Cómo llegar","lbl_email":"Correo","lbl_phone":"Teléfono","lbl_messenger":"Mensaje","concept_badge":"Vista de concepto · Atelier Web","concept_note":"Esta página es una propuesta de concepto preparada por Atelier Web. No es el sitio oficial de 제주레포츠랜드.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"Contacto directo","cta_email":"Escribir un correo","brand_sub":"Karts y ATV · Jeju","nav1":"Precios","nav2":"Cómo llegar","nav3":"Contacto","nav_cta":"Consultar el día","hero_kick":"Jeju · Waheul, Jocheon","hero_title":"Un circuito, una ladera, <em>toda una tarde.</em>","hero_lede":"Jeju Leports Land es un parque de ocio en Waheul, Jocheon, al este de Jeju, con karts importados de Europa, circuito de ATV de montaña, tirolina, juegos de supervivencia y galería de tiro en un mismo lugar.","cta1":"Precios","cta2":"Cómo llegar","art_note":"Kart, ATV, tirolina","art_quote":"“Un circuito corto para la familia y uno largo para quien busca velocidad.”","art_fact":"Karts · ATV de montaña · tirolina de 250 m","sec1_kick":"01 — Qué se puede conducir","sec1_title":"Karts de uno y dos asientos, y después la montaña.","sec1_lede":"Los karts son de uno y dos asientos, en circuito corto y largo, sobre una pista construida como un trazado de carreras a escala. El ATV de montaña exige carné de conducir, y la tirolina recorre 250 metros de ida y vuelta.","i1_n":"Kart · un asiento","i1_d":"Circuito corto 25.000 wones; largo 34.000. Conductores de 145 cm o más.","i2_n":"Kart · dos asientos","i2_d":"Corto 35.000 wones; largo 44.000. Un niño de menos de 145 cm va con un adulto.","i3_n":"ATV de montaña","i3_d":"Tres vueltas 65.000 wones, cuatro 75.000, cinco 85.000. Se exige carné de conducir.","i4_n":"Tirolina y supervivencia","i4_d":"Tirolina 24.000 wones por los 250 m de ida y vuelta; supervivencia desde 38.000 por 100 disparos; tiro desde 13.000.","sec2_kick":"02 — Cómo llegar","sec2_title":"Al este de Jeju, cerca de Jocheon.","h1_l":"Apertura","h1_v":"Desde 09:00 · diario","h2_l":"Karts","h2_v":"Última entrada 20 min antes","h3_l":"Descuento","h3_v":"50% en karts tras la primera vuelta","addr":"47 Waheulsangseo 2-gil, Jocheon-eup, Jeju-si, Jeju","transit":"En Jocheon-eup, al este de Jeju, normalmente en coche. Los precios y la hora de cierre cambian con la temporada: confirme el horario del día al llegar.","foot_tagline":"Karts, ATV de montaña, tirolina de 250 m y juegos de supervivencia en Waheul, Jocheon, al este de Jeju."},"vi":{"lang_aria":"Ngôn ngữ","lbl_hours":"Giờ mở cửa","lbl_address":"Địa chỉ","lbl_getting":"Đường đi","lbl_email":"Email","lbl_phone":"Điện thoại","lbl_messenger":"Tin nhắn","concept_badge":"Bản xem trước ý tưởng · Atelier Web","concept_note":"Trang này là bản phác thảo ý tưởng do Atelier Web thực hiện, không phải website chính thức của 제주레포츠랜드.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"Liên hệ trực tiếp","cta_email":"Gửi email","brand_sub":"Xe kart và ATV · Jeju","nav1":"Giá","nav2":"Đường đến","nav3":"Liên hệ","nav_cta":"Hỏi trải nghiệm","hero_kick":"Jeju · Waheul, Jocheon","hero_title":"Một đường đua, một sườn núi, <em>cả một buổi chiều.</em>","hero_lede":"Jeju Leports Land là khu giải trí ở Waheul, Jocheon, phía đông Jeju, có xe kart nhập từ châu Âu, đường ATV núi, cáp trượt, trò chơi sinh tồn và trường bắn trong cùng một nơi.","cta1":"Giá","cta2":"Đường đến","art_note":"Kart, ATV, cáp trượt","art_quote":"“Đường ngắn cho gia đình, đường dài cho người thích tốc độ.”","art_fact":"Kart · ATV núi · cáp trượt 250 m","sec1_kick":"01 — Có thể chơi gì","sec1_title":"Kart một chỗ và hai chỗ, rồi đến đường núi.","sec1_lede":"Kart có loại một chỗ và hai chỗ, đường ngắn và đường dài, chạy trên đường đua thu nhỏ theo kiểu F1. ATV núi cần giấy phép lái xe, cáp trượt dài 250 m cả đi và về.","i1_n":"Kart · một chỗ","i1_d":"Đường ngắn 25.000 won; đường dài 34.000 won. Người lái cao từ 145 cm.","i2_n":"Kart · hai chỗ","i2_d":"Đường ngắn 35.000 won; đường dài 44.000 won. Trẻ dưới 145 cm đi cùng người lớn.","i3_n":"ATV núi","i3_d":"Ba vòng 65.000 won, bốn vòng 75.000, năm vòng 85.000. Bắt buộc có giấy phép lái xe.","i4_n":"Cáp trượt và sinh tồn","i4_d":"Cáp trượt 250 m khứ hồi 24.000 won; sinh tồn từ 38.000 won cho 100 viên; bắn súng từ 13.000 won.","sec2_kick":"02 — Đường đến","sec2_title":"Phía đông Jeju, gần Jocheon.","h1_l":"Mở cửa","h1_v":"Từ 09:00 · hằng ngày","h2_l":"Kart","h2_v":"Nhận khách trước đóng 20 phút","h3_l":"Giảm giá","h3_v":"Kart giảm 50% sau lượt đầu","addr":"47 Waheulsangseo 2-gil, Jocheon-eup, Jeju-si, Jeju","transit":"Ở Jocheon-eup, phía đông Jeju, thường đi ô tô. Giá và giờ đóng cửa thay đổi theo mùa, hãy xem giờ trong ngày khi đến.","foot_tagline":"Kart, ATV núi, cáp trượt 250 m và trò chơi sinh tồn tại Waheul, Jocheon, phía đông Jeju."}};
+</script>
+<script>
+(function(){
+  var dict = window.I18N || {}, LANGS = ['en','ko','ja','zh','es','vi'], current = 'ko';
+  function t(k){
+    var pack = dict[current] || dict.en || {};
+    if (pack[k] !== undefined) return pack[k];
+    return (dict.en && dict.en[k] !== undefined) ? dict.en[k] : '';
+  }
+  function apply(lang){
+    if (LANGS.indexOf(lang) < 0) lang = 'en';
+    current = lang;
+    document.documentElement.setAttribute('lang', lang === 'zh' ? 'zh-Hans' : lang);
+    document.documentElement.setAttribute('data-lang', lang);
+    document.querySelectorAll('[data-i18n]').forEach(function(el){
+      var v = t(el.getAttribute('data-i18n'));
+      if (v !== '') el.innerHTML = v;
+    });
+    document.querySelectorAll('[data-i18n-aria]').forEach(function(el){
+      var v = t(el.getAttribute('data-i18n-aria'));
+      if (v !== '') el.setAttribute('aria-label', v);
+    });
+    document.querySelectorAll('.lang').forEach(function(b){
+      var on = b.getAttribute('data-lang') === lang;
+      b.classList.toggle('is-on', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    try { localStorage.setItem('aw_concept_lang', lang); } catch(e) {}
+  }
+  document.querySelectorAll('.lang').forEach(function(b){
+    b.addEventListener('click', function(){ apply(b.getAttribute('data-lang')); });
+  });
+  var saved = null;
+  try { saved = localStorage.getItem('aw_concept_lang'); } catch(e) {}
+  if (LANGS.indexOf(saved) < 0) saved = 'ko';
+  apply(saved);
+})();
+</script>
+</body>
+</html>

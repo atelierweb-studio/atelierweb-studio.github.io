@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ko" data-lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>윈드1947 — 서귀포 카트 체험장 (개념 시안)</title>
+<meta name="description" content="Concept preview for Wind 1947, a go-kart track in Topyeong, Seogwipo, Jeju, with course prices and riding rules, in six languages.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#3F4C55">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230F0E0B'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='13' fill='%23F5F1E8' text-anchor='middle'%3EW%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#F7F5EF; --bg2:#EFEBE1; --card:#FFFFFF; --ink:#15140F; --ink2:#43403A;
+    --muted:#787264; --line:rgba(21,20,15,.14); --accent:#8C5A2B; --accent2:#2E4038;
+    --tint:rgba(140,90,43,.08);
+    --serif:"New York",ui-serif,"Iowan Old Style","Palatino Linotype",Georgia,"Noto Serif KR",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Pretendard",Roboto,Arial,sans-serif;
+    --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+    --r:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+  h1,h2,h3{margin:0;font-family:var(--serif);font-weight:400;letter-spacing:-.01em}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 28px}
+  .eyebrow{font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
+  .topbar{position:fixed;inset:0 0 auto;z-index:50;background:var(--bg);background:color-mix(in srgb,var(--bg) 93%,transparent);
+    -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .topbar-in{max-width:1140px;margin:0 auto;padding:11px 28px;display:flex;align-items:center;gap:22px}
+  .brand{display:flex;flex-direction:column;line-height:1}
+  .brand strong{font-family:var(--serif);font-weight:400;font-size:20px;letter-spacing:.01em}
+  .brand i{font-style:normal;font-family:var(--mono);font-size:7.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+  .nav{display:flex;gap:18px}
+  .nav a{font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);
+    padding-bottom:3px;border-bottom:1px solid transparent}
+  .nav a:hover{color:var(--accent);border-color:var(--accent)}
+  .langs{display:flex;gap:5px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+  .langs::-webkit-scrollbar{display:none}
+  .lang{font-family:var(--mono);font-size:9.5px;border:1px solid var(--line);border-radius:99px;padding:6px 8px;
+    white-space:nowrap;color:var(--ink2);transition:.16s}
+  .lang:hover{border-color:var(--accent);color:var(--accent)}
+  .lang.is-on{background:var(--accent2);color:#fff;border-color:var(--accent2)}
+  .btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent2);color:#fff;border:1px solid var(--accent2);
+    font-family:var(--mono);font-size:9.5px;letter-spacing:.13em;text-transform:uppercase;padding:12px 18px;border-radius:99px;transition:.18s}
+  .btn:hover{background:var(--accent);border-color:var(--accent)}
+  .btn-sm{padding:9px 14px;font-size:8.5px;flex:0 0 auto}
+  .btn-ghost{background:transparent;color:var(--accent2);border-color:var(--line)}
+  .btn-ghost:hover{background:var(--accent2);color:#fff;border-color:var(--accent2)}
+
+  .hero{padding:132px 0 60px}
+  .hero-grid{display:grid;grid-template-columns:1.04fr .96fr;gap:48px;align-items:center}
+  .kicker{font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+  h1{margin-top:16px;font-size:clamp(36px,4.8vw,58px);line-height:1.05}
+  h1 em{font-style:italic;color:var(--accent)}
+  .hero p{margin:18px 0 0;font-size:15.5px;line-height:1.7;color:var(--ink2);max-width:46ch}
+  .hero-cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+  .art{position:relative;border-radius:20px;overflow:hidden;min-height:360px;border:1px solid var(--line);
+    background:linear-gradient(168deg,var(--bg2),var(--bg));
+    background-image:linear-gradient(168deg,var(--bg2),color-mix(in srgb,var(--accent) 12%,var(--bg2)))}
+  .art::before{content:"";position:absolute;width:280px;height:280px;border-radius:50%;left:-50px;top:-70px;
+    border:1px solid var(--line);border-color:color-mix(in srgb,var(--accent) 30%,transparent)}
+  .art::after{content:"";position:absolute;width:150px;height:150px;border-radius:50%;right:-30px;bottom:70px;
+    background:radial-gradient(circle at 35% 30%,#fff,transparent 70%)}
+  .art-note{position:absolute;left:22px;top:22px;font-family:var(--mono);font-size:8px;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--accent)}
+  .art-quote{position:absolute;left:22px;right:22px;top:46%;transform:translateY(-50%);font-family:var(--serif);
+    font-size:23px;line-height:1.28;color:var(--accent2);max-width:24ch}
+  .art-fact{position:absolute;left:22px;right:22px;bottom:20px;background:rgba(255,255,255,.86);border-radius:12px;
+    padding:12px 14px;font-family:var(--mono);font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);
+    box-shadow:0 12px 26px -20px rgba(21,20,15,.5)}
+  .concept{position:absolute;right:16px;top:16px;background:rgba(255,255,255,.9);border:1px solid var(--line);border-radius:99px;
+    padding:5px 10px;font-family:var(--mono);font-size:7.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+
+  .sec{padding:58px 0;border-top:1px solid var(--line)}
+  .sec-head{margin-bottom:26px;max-width:62ch}
+  h2{font-size:clamp(25px,3vw,36px);line-height:1.12;margin-top:10px}
+  .sec-head p{margin:10px 0 0;font-size:13px;line-height:1.65;color:var(--muted)}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .item{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;transition:.2s}
+  .item:hover{border-color:var(--accent);box-shadow:0 16px 30px -26px rgba(21,20,15,.5)}
+  .item .n{font-family:var(--mono);font-size:8.5px;letter-spacing:.16em;color:var(--accent)}
+  .item h3{font-size:18px;margin-top:8px;line-height:1.28}
+  .item p{margin:8px 0 0;font-size:12px;line-height:1.62;color:var(--muted)}
+
+  .visit{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+  .row{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--line);font-size:12px}
+  .row b{font-family:var(--mono);font-size:8.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:400}
+  .row span{font-family:var(--mono);font-size:10.5px;color:var(--ink2);text-align:right}
+  .blocks{margin-top:18px}
+  .block{margin-top:14px}
+  .block b{display:block;font-family:var(--mono);font-size:8px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+  .block span{display:block;margin-top:5px;font-size:12.5px;line-height:1.65;color:var(--ink2)}
+  .contact{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;align-self:start}
+  .contact h3{font-size:19px}
+  .cline{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:12px}
+  .cline:last-of-type{border-bottom:0}
+  .cline b{font-family:var(--mono);font-size:8px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:400}
+  .cline a{font-size:12px;color:var(--accent2);border-bottom:1px solid var(--line);border-bottom-color:color-mix(in srgb,var(--accent) 50%,transparent);
+    text-underline-offset:2px;word-break:break-all}
+  .contact .btn{margin-top:16px;width:100%;justify-content:center}
+
+  footer{background:var(--ink);color:#EEE9DF;padding:44px 0 26px;margin-top:14px}
+  .foot{display:grid;grid-template-columns:1.4fr .6fr;gap:26px}
+  .foot strong{font-family:var(--serif);font-weight:400;font-size:19px}
+  .foot p{margin:12px 0 0;font-size:10.5px;line-height:1.7;color:#B6AE9E;max-width:52ch}
+  .foot .credit{margin-top:14px;font-family:var(--mono);font-size:8.5px;letter-spacing:.08em;color:#D8D0C0}
+  .foot .credit a{border-bottom:1px solid rgba(216,208,192,.5)}
+  .foot-bottom{margin-top:24px;padding-top:14px;border-top:1px solid rgba(238,233,223,.16);display:flex;
+    justify-content:space-between;gap:12px;flex-wrap:wrap;font-family:var(--mono);font-size:8px;letter-spacing:.1em;
+    text-transform:uppercase;color:#9A9282}
+  .foot .concept-note{font-size:10px;line-height:1.6;color:#9A9282;max-width:60ch}
+
+  @media (max-width:960px){
+    .nav{display:none}
+    .hero{padding-top:112px}
+    .hero-grid,.visit,.grid{grid-template-columns:1fr;gap:26px}
+    .foot{grid-template-columns:1fr}
+    .topbar-in{flex-wrap:wrap;gap:10px}
+    .langs{order:3;width:100%;margin-left:0}
+    .btn-sm{margin-left:auto}
+    .art{min-height:320px}
+  }
+  @media (max-width:600px){
+    .wrap,.topbar-in{padding-left:18px;padding-right:18px}
+    .art-quote{font-size:20px}
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="#top"><strong>윈드1947</strong><i data-i18n="brand_sub">서귀포 카트</i></a>
+    <nav class="nav">
+      <a href="#offer" data-i18n="nav1">코스</a>
+      <a href="#visit" data-i18n="nav2">탑승 안내</a>
+      <a href="mailto:wind1947@sklec.com" data-i18n="nav3">문의</a>
+    </nav>
+    <div class="langs" role="group" data-i18n-aria="lang_aria" aria-label="Language">
+      <button type="button" class="lang" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" class="lang is-on" data-lang="ko" aria-pressed="true">KO</button>
+      <button type="button" class="lang" data-lang="ja" aria-pressed="false">JA</button>
+      <button type="button" class="lang" data-lang="zh" aria-pressed="false">ZH</button>
+      <button type="button" class="lang" data-lang="es" aria-pressed="false">ES</button>
+      <button type="button" class="lang" data-lang="vi" aria-pressed="false">VI</button>
+    </div>
+    <a class="btn btn-sm" href="#visit" data-i18n="nav_cta">이용 문의</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="kicker" data-i18n="hero_kick">제주 서귀포 · 토평</div>
+        <h1 data-i18n="hero_title">4킬로미터, <em>혹은 8킬로미터.</em></h1>
+        <p data-i18n="hero_lede">윈드1947은 제주 남쪽 서귀포 토평의 카트 체험장입니다. 4km·6km·8km 세 코스를 1인승과 2인승 카트로 달리며, 연중무휴로 운영합니다.</p>
+        <div class="hero-cta">
+          <a class="btn" href="#offer" data-i18n="cta1">코스 안내</a>
+          <a class="btn btn-ghost" href="#visit" data-i18n="cta2">탑승 안내</a>
+        </div>
+      </div>
+      <div class="art" aria-hidden="true">
+        <div class="concept" data-i18n="concept_badge">Concept preview · Atelier Web</div>
+        <div class="art-note" data-i18n="art_note">두 바퀴, 혹은 네 바퀴</div>
+        <div class="art-quote" data-i18n="art_quote">“20~30분의 주행, 무릎 높이로 지나가는 섬.”</div>
+        <div class="art-fact" data-i18n="art_fact">4 / 6 / 8km · 1인승·2인승</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="offer">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow" data-i18n="sec1_kick">01 — 코스</div>
+        <h2 data-i18n="sec1_title">짧은 코스, 중간 코스, 그리고 돌아오는 긴 코스.</h2>
+        <p data-i18n="sec1_lede">세 코스는 회전 수로 나뉩니다. 2회전 4km, 3회전 6km, 4회전 8km이고, 체험 시간은 20~30분입니다. 20대 이상 단체는 단체 요금을 문의하시면 됩니다.</p>
+      </div>
+      <div class="grid">
+        <article class="item"><div class="n">i1</div><h3 data-i18n="i1_n">슬림형 · 2회전</h3><p data-i18n="i1_d">4km. 1인승 25,000원, 2인승 35,000원.</p></article>
+        <article class="item"><div class="n">i2</div><h3 data-i18n="i2_n">기본형 · 3회전</h3><p data-i18n="i2_d">6km. 1인승 30,000원, 2인승 40,000원.</p></article>
+        <article class="item"><div class="n">i3</div><h3 data-i18n="i3_n">실속형 · 4회전</h3><p data-i18n="i3_d">8km. 1인승 35,000원, 2인승 45,000원.</p></article>
+        <article class="item"><div class="n">i4</div><h3 data-i18n="i4_n">단체·도민 할인</h3><p data-i18n="i4_d">20대 이상 단체와 제주 도민은 현장에서 별도로 문의합니다.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="visit">
+    <div class="wrap visit">
+      <div>
+        <div class="eyebrow" data-i18n="sec2_kick">02 — 탑승 안내</div>
+        <h2 data-i18n="sec2_title">누가 탈 수 있고, 언제까지 타는지.</h2>
+        <div style="margin-top:18px">
+          <div class="row"><b data-i18n="h1_l">운영</b><span data-i18n="h1_v">10:00–18:00 · 성수기 19:00</span></div>
+          <div class="row"><b data-i18n="h2_l">마지막 탑승</b><span data-i18n="h2_v">17:30 · 5–9월 18:30</span></div>
+          <div class="row"><b data-i18n="h3_l">1인승</b><span data-i18n="h3_v">12세 이상 · 150cm 이상</span></div>
+        </div>
+        <div class="blocks">
+          <div class="block"><b data-i18n="lbl_address">Address</b><span data-i18n="addr">제주특별자치도 서귀포시 토평공단로 78-27 (토평동)</span></div>
+          <div class="block"><b data-i18n="lbl_getting">Getting here</b><span data-i18n="transit">제주 남쪽 서귀포 토평동에 있습니다. 차로 오시거나 택시를 이용하시면 되고, 마지막 탑승은 마감 30분 전에 출발합니다.</span></div>
+        </div>
+      </div>
+      <div class="contact">
+        <h3 data-i18n="contact_title" style="font-size:16px">Talk to us directly</h3>
+        <div style="margin-top:8px">
+          <div class="cline"><b data-i18n="lbl_email">Email</b><a href="mailto:wind1947@sklec.com">wind1947@sklec.com</a></div>
+          <div class="cline"><b data-i18n="lbl_phone">Phone</b><a href="tel:82647333500">064-733-3500</a></div>
+
+        </div>
+        <a class="btn" href="mailto:wind1947@sklec.com" data-i18n="cta_email">Write an email</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <strong>윈드1947</strong>
+        <p data-i18n="foot_tagline">서귀포의 카트 체험장 — 4·6·8km 세 코스, 연중무휴.</p>
+        <p class="concept-note" data-i18n="concept_note">이 페이지는 Atelier Web이 제안용으로 만든 시안이며 윈드1947의 공식 홈페이지가 아닙니다.</p>
+        <div class="credit">Concept preview prepared by Atelier Web (<a href="https://atelierweb-studio.github.io/" target="_blank" rel="noopener">atelierweb-studio.github.io</a>)</div>
+      </div>
+      <div>
+        <p style="font-family:var(--mono);font-size:8px;letter-spacing:.18em;text-transform:uppercase;color:#8E8677;margin:0" data-i18n="lbl_hours">Hours</p>
+        <p style="margin-top:8px;font-family:var(--mono);font-size:10px;line-height:1.9;color:#CBC3B3">카트 2·3·4회전 · 1인승·2인승 · 연중무휴</p>
+        <p style="margin-top:10px;font-family:var(--mono);font-size:9px;color:#8E8677" data-i18n="foot_lang">EN · KO · JA · ZH · ES · VI</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>윈드1947 · Seogwipo · Jeju</span>
+      <span>© 2026 Atelier Web · concept</span>
+    </div>
+  </div>
+</footer>
+
+<noscript><div style="position:fixed;left:0;right:0;bottom:0;z-index:80;background:#15140F;color:#EEE9DF;font-family:monospace;font-size:9px;padding:9px 14px;text-align:center">JavaScript is off. Open this page in Safari or Chrome for the six-language switch.</div></noscript>
+
+<script>
+window.I18N = {"en":{"lang_aria":"Language","lbl_hours":"Hours","lbl_address":"Address","lbl_getting":"Getting here","lbl_email":"Email","lbl_phone":"Phone","lbl_messenger":"Message","concept_badge":"Concept preview · Atelier Web","concept_note":"This page is an unsolicited concept preview prepared by Atelier Web. It is not the official website of 윈드1947.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"Talk to us directly","cta_email":"Write an email","brand_sub":"Kart track · Seogwipo","nav1":"Courses","nav2":"Riding","nav3":"Contact","nav_cta":"Plan a ride","hero_kick":"Seogwipo, Jeju · Topyeong","hero_title":"Four kilometres, <em>or eight.</em>","hero_lede":"Wind 1947 is a kart track in Topyeong, Seogwipo, on the south of Jeju. Three courses run 4, 6 and 8 kilometres, on single and two-seat karts, and the track is open every day of the year.","cta1":"The courses","cta2":"Before you ride","art_note":"Two laps or four","art_quote":"“A 20 to 30 minute ride, and the island going past at knee height.”","art_fact":"4 / 6 / 8 km · single or two-seat","sec1_kick":"01 — The courses","sec1_title":"A short course, a middle one, and one for the long way round.","sec1_lede":"The three courses are priced by laps: two laps cover 4 km, three laps 6 km, four laps 8 km. Each ride takes 20 to 30 minutes, and groups of twenty karts or more ask about a group rate.","i1_n":"Slim · 2 laps","i1_d":"4 km. KRW 25,000 for a single-seat kart, KRW 35,000 for two seats.","i2_n":"Basic · 3 laps","i2_d":"6 km. KRW 30,000 for a single-seat kart, KRW 40,000 for two seats.","i3_n":"Value · 4 laps","i3_d":"8 km. KRW 35,000 for a single-seat kart, KRW 45,000 for two seats.","i4_n":"Group and resident rates","i4_d":"Groups of twenty karts or more, and Jeju residents, ask separately at the desk.","sec2_kick":"02 — Before you ride","sec2_title":"Who can drive, and when the track closes.","h1_l":"Opening","h1_v":"10:00–18:00 · 19:00 in season","h2_l":"Last ride","h2_v":"17:30 · 18:30 May–Sep","h3_l":"Single-seat","h3_v":"Age 12+ · 150 cm+","addr":"78-27 Topyeonggongdan-ro, Seogwipo, Jeju","transit":"In Topyeong-dong, Seogwipo, on the south of Jeju. Drive or take a taxi; the track sits by the Topyeong industrial road, and the last ride goes out half an hour before closing.","foot_tagline":"A go-kart track in Seogwipo with 4, 6 and 8 km courses, open every day of the year."},"ko":{"lang_aria":"언어 선택","lbl_hours":"영업시간","lbl_address":"주소","lbl_getting":"오시는 길","lbl_email":"이메일","lbl_phone":"전화","lbl_messenger":"메신저","concept_badge":"시안 미리보기 · Atelier Web","concept_note":"이 페이지는 Atelier Web이 제안용으로 만든 시안이며 윈드1947의 공식 홈페이지가 아닙니다.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"바로 연락하기","cta_email":"이메일 보내기","brand_sub":"서귀포 카트","nav1":"코스","nav2":"탑승 안내","nav3":"문의","nav_cta":"이용 문의","hero_kick":"제주 서귀포 · 토평","hero_title":"4킬로미터, <em>혹은 8킬로미터.</em>","hero_lede":"윈드1947은 제주 남쪽 서귀포 토평의 카트 체험장입니다. 4km·6km·8km 세 코스를 1인승과 2인승 카트로 달리며, 연중무휴로 운영합니다.","cta1":"코스 안내","cta2":"탑승 안내","art_note":"두 바퀴, 혹은 네 바퀴","art_quote":"“20~30분의 주행, 무릎 높이로 지나가는 섬.”","art_fact":"4 / 6 / 8km · 1인승·2인승","sec1_kick":"01 — 코스","sec1_title":"짧은 코스, 중간 코스, 그리고 돌아오는 긴 코스.","sec1_lede":"세 코스는 회전 수로 나뉩니다. 2회전 4km, 3회전 6km, 4회전 8km이고, 체험 시간은 20~30분입니다. 20대 이상 단체는 단체 요금을 문의하시면 됩니다.","i1_n":"슬림형 · 2회전","i1_d":"4km. 1인승 25,000원, 2인승 35,000원.","i2_n":"기본형 · 3회전","i2_d":"6km. 1인승 30,000원, 2인승 40,000원.","i3_n":"실속형 · 4회전","i3_d":"8km. 1인승 35,000원, 2인승 45,000원.","i4_n":"단체·도민 할인","i4_d":"20대 이상 단체와 제주 도민은 현장에서 별도로 문의합니다.","sec2_kick":"02 — 탑승 안내","sec2_title":"누가 탈 수 있고, 언제까지 타는지.","h1_l":"운영","h1_v":"10:00–18:00 · 성수기 19:00","h2_l":"마지막 탑승","h2_v":"17:30 · 5–9월 18:30","h3_l":"1인승","h3_v":"12세 이상 · 150cm 이상","addr":"제주특별자치도 서귀포시 토평공단로 78-27 (토평동)","transit":"제주 남쪽 서귀포 토평동에 있습니다. 차로 오시거나 택시를 이용하시면 되고, 마지막 탑승은 마감 30분 전에 출발합니다.","foot_tagline":"서귀포의 카트 체험장 — 4·6·8km 세 코스, 연중무휴."},"ja":{"lang_aria":"言語","lbl_hours":"営業時間","lbl_address":"住所","lbl_getting":"アクセス","lbl_email":"メール","lbl_phone":"電話","lbl_messenger":"メッセージ","concept_badge":"コンセプトプレビュー · Atelier Web","concept_note":"このページは Atelier Web が提案用に制作したコンセプトで、윈드1947 の公式サイトではありません。","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"直接のご連絡","cta_email":"メールを書く","brand_sub":"ソグィポ カート","nav1":"コース","nav2":"乗車案内","nav3":"お問い合わせ","nav_cta":"利用の相談","hero_kick":"済州ソグィポ · トピョン","hero_title":"4キロ、<em>あるいは8キロ。</em>","hero_lede":"ウィンド1947は済州南部ソグィポ・トピョンのカート場です。4km・6km・8kmの3コースを1人乗りと2人乗りのカートで走り、年中無休で営業しています。","cta1":"コース案内","cta2":"乗車案内","art_note":"2周、あるいは4周","art_quote":"「20〜30分の走行、膝の高さを通り過ぎる島。」","art_fact":"4 / 6 / 8km · 1人乗り・2人乗り","sec1_kick":"01 — コース","sec1_title":"短いコース、中間、そして遠回りの長いコース。","sec1_lede":"3コースは周回数で分かれます。2周4km、3周6km、4周8km、所要20〜30分です。20台以上の団体は団体料金をお問い合わせください。","i1_n":"スリム · 2周","i1_d":"4km。1人乗り25,000ウォン、2人乗り35,000ウォン。","i2_n":"ベーシック · 3周","i2_d":"6km。1人乗り30,000ウォン、2人乗り40,000ウォン。","i3_n":"バリュー · 4周","i3_d":"8km。1人乗り35,000ウォン、2人乗り45,000ウォン。","i4_n":"団体・道民割引","i4_d":"20台以上の団体と済州道民は現地で別途お問い合わせください。","sec2_kick":"02 — 乗車案内","sec2_title":"誰が乗れるか、いつまで乗れるか。","h1_l":"営業","h1_v":"10:00〜18:00 · 繁忙期19:00","h2_l":"最終乗車","h2_v":"17:30 · 5〜9月18:30","h3_l":"1人乗り","h3_v":"12歳以上 · 150cm以上","addr":"済州特別自治道ソグィポ市トピョンゴンダン路78-27（トピョン洞）","transit":"済州南部ソグィポ・トピョン洞にあります。お車かタクシーでお越しください。最終乗車は受付終了30分前に出発します。","foot_tagline":"ソグィポのカート場 — 4・6・8kmの3コース、年中無休。"},"zh":{"lang_aria":"语言","lbl_hours":"营业时间","lbl_address":"地址","lbl_getting":"交通","lbl_email":"邮箱","lbl_phone":"电话","lbl_messenger":"消息","concept_badge":"方案预览 · Atelier Web","concept_note":"本页面是 Atelier Web 制作的概念方案，并非 윈드1947 的官方网站。","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"直接联系","cta_email":"写邮件","brand_sub":"西归浦 卡丁车","nav1":"赛道","nav2":"乘坐指南","nav3":"联系","nav_cta":"咨询游玩","hero_kick":"济州西归浦 · 土坪","hero_title":"四公里，<em>或者八公里。</em>","hero_lede":"Wind 1947是济州南部西归浦土坪的卡丁车场。4公里、6公里、8公里三条赛道，提供单人车与双人车，全年无休。","cta1":"赛道介绍","cta2":"乘坐指南","art_note":"两圈，或者四圈","art_quote":"“二三十分钟的车程，岛屿在膝盖高度掠过。”","art_fact":"4 / 6 / 8公里 · 单人·双人","sec1_kick":"01 — 赛道","sec1_title":"短赛道、中等赛道，以及绕远的长赛道。","sec1_lede":"三条赛道按圈数划分：2圈4公里，3圈6公里，4圈8公里，体验时间20–30分钟。20辆以上团体可询问团体价。","i1_n":"轻量 · 2圈","i1_d":"4公里。单人25,000韩元，双人35,000韩元。","i2_n":"基本 · 3圈","i2_d":"6公里。单人30,000韩元，双人40,000韩元。","i3_n":"实惠 · 4圈","i3_d":"8公里。单人35,000韩元，双人45,000韩元。","i4_n":"团体·道民优惠","i4_d":"20辆以上团体与济州道民请在现场另行咨询。","sec2_kick":"02 — 乘坐指南","sec2_title":"谁可以驾驶，跑到几点。","h1_l":"营业","h1_v":"10:00–18:00 · 旺季19:00","h2_l":"末班","h2_v":"17:30 · 5–9月18:30","h3_l":"单人车","h3_v":"12岁以上 · 150厘米以上","addr":"济州特别自治道西归浦市土坪工团路78-27（土坪洞）","transit":"位于济州南部西归浦土坪洞。可自驾或乘出租车，末班车在结束前30分钟出发。","foot_tagline":"西归浦的卡丁车场 — 4、6、8公里三条赛道，全年无休。"},"es":{"lang_aria":"Idioma","lbl_hours":"Horario","lbl_address":"Dirección","lbl_getting":"Cómo llegar","lbl_email":"Correo","lbl_phone":"Teléfono","lbl_messenger":"Mensaje","concept_badge":"Vista de concepto · Atelier Web","concept_note":"Esta página es una propuesta de concepto preparada por Atelier Web. No es el sitio oficial de 윈드1947.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"Contacto directo","cta_email":"Escribir un correo","brand_sub":"Circuito de karts · Seogwipo","nav1":"Circuitos","nav2":"Antes de subir","nav3":"Contacto","nav_cta":"Consultar la visita","hero_kick":"Seogwipo, Jeju · Topyeong","hero_title":"Cuatro kilómetros, <em>u ocho.</em>","hero_lede":"Wind 1947 es un circuito de karts en Topyeong, Seogwipo, al sur de Jeju. Tres recorridos de 4, 6 y 8 kilómetros, en karts de uno y dos asientos, y abre todos los días del año.","cta1":"Los recorridos","cta2":"Antes de subir","art_note":"Dos vueltas o cuatro","art_quote":"“De 20 a 30 minutos, y la isla pasando a la altura de las rodillas.”","art_fact":"4 / 6 / 8 km · uno o dos asientos","sec1_kick":"01 — Los recorridos","sec1_title":"Uno corto, uno intermedio y otro para dar la vuelta larga.","sec1_lede":"Los tres recorridos se cobran por vueltas: dos vueltas cubren 4 km, tres vueltas 6 km y cuatro vueltas 8 km. Cada salida dura de 20 a 30 minutos; los grupos de veinte karts o más consultan tarifa de grupo.","i1_n":"Slim · 2 vueltas","i1_d":"4 km. 25.000 wones en kart de un asiento, 35.000 en dos asientos.","i2_n":"Básico · 3 vueltas","i2_d":"6 km. 30.000 wones de un asiento, 40.000 en dos asientos.","i3_n":"Valor · 4 vueltas","i3_d":"8 km. 35.000 wones de un asiento, 45.000 en dos asientos.","i4_n":"Grupos y residentes","i4_d":"Grupos de veinte karts o más y residentes de Jeju consultan en taquilla.","sec2_kick":"02 — Antes de subir","sec2_title":"Quién puede conducir y hasta cuándo.","h1_l":"Apertura","h1_v":"10:00–18:00 · 19:00 en temporada","h2_l":"Última salida","h2_v":"17:30 · 18:30 de mayo a septiembre","h3_l":"Un asiento","h3_v":"Desde 12 años · 150 cm","addr":"78-27 Topyeonggongdan-ro, Seogwipo, Jeju","transit":"En Topyeong-dong, Seogwipo, al sur de Jeju. Se llega en coche o en taxi; la última salida parte media hora antes del cierre.","foot_tagline":"Un circuito de karts en Seogwipo con recorridos de 4, 6 y 8 km, abierto todo el año."},"vi":{"lang_aria":"Ngôn ngữ","lbl_hours":"Giờ mở cửa","lbl_address":"Địa chỉ","lbl_getting":"Đường đi","lbl_email":"Email","lbl_phone":"Điện thoại","lbl_messenger":"Tin nhắn","concept_badge":"Bản xem trước ý tưởng · Atelier Web","concept_note":"Trang này là bản phác thảo ý tưởng do Atelier Web thực hiện, không phải website chính thức của 윈드1947.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"Liên hệ trực tiếp","cta_email":"Gửi email","brand_sub":"Đường đua kart · Seogwipo","nav1":"Đường đua","nav2":"Trước khi chạy","nav3":"Liên hệ","nav_cta":"Hỏi chuyến đi","hero_kick":"Seogwipo, Jeju · Topyeong","hero_title":"Bốn ki-lô-mét, <em>hoặc tám.</em>","hero_lede":"Wind 1947 là đường đua kart ở Topyeong, Seogwipo, phía nam Jeju. Ba đường đua 4, 6 và 8 km với kart một chỗ và hai chỗ, mở cả năm.","cta1":"Các đường đua","cta2":"Trước khi chạy","art_note":"Hai vòng, hoặc bốn","art_quote":"“Chạy 20–30 phút, hòn đảo trôi qua ngang tầm đầu gối.”","art_fact":"4 / 6 / 8 km · một hoặc hai chỗ","sec1_kick":"01 — Các đường đua","sec1_title":"Đường ngắn, đường vừa, và đường vòng xa.","sec1_lede":"Ba đường tính theo số vòng: hai vòng 4 km, ba vòng 6 km, bốn vòng 8 km. Mỗi lượt chạy 20–30 phút; nhóm từ hai mươi xe trở lên hỏi giá nhóm.","i1_n":"Slim · 2 vòng","i1_d":"4 km. 25.000 won xe một chỗ, 35.000 won xe hai chỗ.","i2_n":"Cơ bản · 3 vòng","i2_d":"6 km. 30.000 won xe một chỗ, 40.000 won xe hai chỗ.","i3_n":"Tiết kiệm · 4 vòng","i3_d":"8 km. 35.000 won xe một chỗ, 45.000 won xe hai chỗ.","i4_n":"Nhóm và cư dân","i4_d":"Nhóm từ hai mươi xe và cư dân Jeju hỏi riêng tại quầy.","sec2_kick":"02 — Trước khi chạy","sec2_title":"Ai được lái, và chạy đến khi nào.","h1_l":"Mở cửa","h1_v":"10:00–18:00 · mùa cao 19:00","h2_l":"Lượt cuối","h2_v":"17:30 · 18:30 tháng 5–9","h3_l":"Xe một chỗ","h3_v":"Từ 12 tuổi · từ 150 cm","addr":"78-27 Topyeonggongdan-ro, Seogwipo, Jeju","transit":"Ở Topyeong-dong, Seogwipo, phía nam Jeju. Đi ô tô hoặc taxi; lượt cuối khởi hành trước giờ đóng 30 phút.","foot_tagline":"Đường đua kart ở Seogwipo với ba đường 4, 6, 8 km, mở cả năm."}};
+</script>
+<script>
+(function(){
+  var dict = window.I18N || {}, LANGS = ['en','ko','ja','zh','es','vi'], current = 'ko';
+  function t(k){
+    var pack = dict[current] || dict.en || {};
+    if (pack[k] !== undefined) return pack[k];
+    return (dict.en && dict.en[k] !== undefined) ? dict.en[k] : '';
+  }
+  function apply(lang){
+    if (LANGS.indexOf(lang) < 0) lang = 'en';
+    current = lang;
+    document.documentElement.setAttribute('lang', lang === 'zh' ? 'zh-Hans' : lang);
+    document.documentElement.setAttribute('data-lang', lang);
+    document.querySelectorAll('[data-i18n]').forEach(function(el){
+      var v = t(el.getAttribute('data-i18n'));
+      if (v !== '') el.innerHTML = v;
+    });
+    document.querySelectorAll('[data-i18n-aria]').forEach(function(el){
+      var v = t(el.getAttribute('data-i18n-aria'));
+      if (v !== '') el.setAttribute('aria-label', v);
+    });
+    document.querySelectorAll('.lang').forEach(function(b){
+      var on = b.getAttribute('data-lang') === lang;
+      b.classList.toggle('is-on', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    try { localStorage.setItem('aw_concept_lang', lang); } catch(e) {}
+  }
+  document.querySelectorAll('.lang').forEach(function(b){
+    b.addEventListener('click', function(){ apply(b.getAttribute('data-lang')); });
+  });
+  var saved = null;
+  try { saved = localStorage.getItem('aw_concept_lang'); } catch(e) {}
+  if (LANGS.indexOf(saved) < 0) saved = 'ko';
+  apply(saved);
+})();
+</script>
+</body>
+</html>

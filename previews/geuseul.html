@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ko" data-lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>그슬 — 제주 구좌 프라이빗 스테이 (개념 시안)</title>
+<meta name="description" content="Concept preview for Geuseul, a two-room private stay in Gujwa, Jeju, with an outdoor spa, in six languages.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#5B5647">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230F0E0B'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='13' fill='%23F5F1E8' text-anchor='middle'%3EG%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#F7F5EF; --bg2:#EFEBE1; --card:#FFFFFF; --ink:#15140F; --ink2:#43403A;
+    --muted:#787264; --line:rgba(21,20,15,.14); --accent:#8C5A2B; --accent2:#2E4038;
+    --tint:rgba(140,90,43,.08);
+    --serif:"New York",ui-serif,"Iowan Old Style","Palatino Linotype",Georgia,"Noto Serif KR",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Pretendard",Roboto,Arial,sans-serif;
+    --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+    --r:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+  h1,h2,h3{margin:0;font-family:var(--serif);font-weight:400;letter-spacing:-.01em}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 28px}
+  .eyebrow{font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
+  .topbar{position:fixed;inset:0 0 auto;z-index:50;background:var(--bg);background:color-mix(in srgb,var(--bg) 93%,transparent);
+    -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .topbar-in{max-width:1140px;margin:0 auto;padding:11px 28px;display:flex;align-items:center;gap:22px}
+  .brand{display:flex;flex-direction:column;line-height:1}
+  .brand strong{font-family:var(--serif);font-weight:400;font-size:20px;letter-spacing:.01em}
+  .brand i{font-style:normal;font-family:var(--mono);font-size:7.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+  .nav{display:flex;gap:18px}
+  .nav a{font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);
+    padding-bottom:3px;border-bottom:1px solid transparent}
+  .nav a:hover{color:var(--accent);border-color:var(--accent)}
+  .langs{display:flex;gap:5px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+  .langs::-webkit-scrollbar{display:none}
+  .lang{font-family:var(--mono);font-size:9.5px;border:1px solid var(--line);border-radius:99px;padding:6px 8px;
+    white-space:nowrap;color:var(--ink2);transition:.16s}
+  .lang:hover{border-color:var(--accent);color:var(--accent)}
+  .lang.is-on{background:var(--accent2);color:#fff;border-color:var(--accent2)}
+  .btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent2);color:#fff;border:1px solid var(--accent2);
+    font-family:var(--mono);font-size:9.5px;letter-spacing:.13em;text-transform:uppercase;padding:12px 18px;border-radius:99px;transition:.18s}
+  .btn:hover{background:var(--accent);border-color:var(--accent)}
+  .btn-sm{padding:9px 14px;font-size:8.5px;flex:0 0 auto}
+  .btn-ghost{background:transparent;color:var(--accent2);border-color:var(--line)}
+  .btn-ghost:hover{background:var(--accent2);color:#fff;border-color:var(--accent2)}
+
+  .hero{padding:132px 0 60px}
+  .hero-grid{display:grid;grid-template-columns:1.04fr .96fr;gap:48px;align-items:center}
+  .kicker{font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+  h1{margin-top:16px;font-size:clamp(36px,4.8vw,58px);line-height:1.05}
+  h1 em{font-style:italic;color:var(--accent)}
+  .hero p{margin:18px 0 0;font-size:15.5px;line-height:1.7;color:var(--ink2);max-width:46ch}
+  .hero-cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+  .art{position:relative;border-radius:20px;overflow:hidden;min-height:360px;border:1px solid var(--line);
+    background:linear-gradient(168deg,var(--bg2),var(--bg));
+    background-image:linear-gradient(168deg,var(--bg2),color-mix(in srgb,var(--accent) 12%,var(--bg2)))}
+  .art::before{content:"";position:absolute;width:280px;height:280px;border-radius:50%;left:-50px;top:-70px;
+    border:1px solid var(--line);border-color:color-mix(in srgb,var(--accent) 30%,transparent)}
+  .art::after{content:"";position:absolute;width:150px;height:150px;border-radius:50%;right:-30px;bottom:70px;
+    background:radial-gradient(circle at 35% 30%,#fff,transparent 70%)}
+  .art-note{position:absolute;left:22px;top:22px;font-family:var(--mono);font-size:8px;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--accent)}
+  .art-quote{position:absolute;left:22px;right:22px;top:46%;transform:translateY(-50%);font-family:var(--serif);
+    font-size:23px;line-height:1.28;color:var(--accent2);max-width:24ch}
+  .art-fact{position:absolute;left:22px;right:22px;bottom:20px;background:rgba(255,255,255,.86);border-radius:12px;
+    padding:12px 14px;font-family:var(--mono);font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);
+    box-shadow:0 12px 26px -20px rgba(21,20,15,.5)}
+  .concept{position:absolute;right:16px;top:16px;background:rgba(255,255,255,.9);border:1px solid var(--line);border-radius:99px;
+    padding:5px 10px;font-family:var(--mono);font-size:7.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+
+  .sec{padding:58px 0;border-top:1px solid var(--line)}
+  .sec-head{margin-bottom:26px;max-width:62ch}
+  h2{font-size:clamp(25px,3vw,36px);line-height:1.12;margin-top:10px}
+  .sec-head p{margin:10px 0 0;font-size:13px;line-height:1.65;color:var(--muted)}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .item{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;transition:.2s}
+  .item:hover{border-color:var(--accent);box-shadow:0 16px 30px -26px rgba(21,20,15,.5)}
+  .item .n{font-family:var(--mono);font-size:8.5px;letter-spacing:.16em;color:var(--accent)}
+  .item h3{font-size:18px;margin-top:8px;line-height:1.28}
+  .item p{margin:8px 0 0;font-size:12px;line-height:1.62;color:var(--muted)}
+
+  .visit{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+  .row{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--line);font-size:12px}
+  .row b{font-family:var(--mono);font-size:8.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:400}
+  .row span{font-family:var(--mono);font-size:10.5px;color:var(--ink2);text-align:right}
+  .blocks{margin-top:18px}
+  .block{margin-top:14px}
+  .block b{display:block;font-family:var(--mono);font-size:8px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+  .block span{display:block;margin-top:5px;font-size:12.5px;line-height:1.65;color:var(--ink2)}
+  .contact{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;align-self:start}
+  .contact h3{font-size:19px}
+  .cline{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:12px}
+  .cline:last-of-type{border-bottom:0}
+  .cline b{font-family:var(--mono);font-size:8px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:400}
+  .cline a{font-size:12px;color:var(--accent2);border-bottom:1px solid var(--line);border-bottom-color:color-mix(in srgb,var(--accent) 50%,transparent);
+    text-underline-offset:2px;word-break:break-all}
+  .contact .btn{margin-top:16px;width:100%;justify-content:center}
+
+  footer{background:var(--ink);color:#EEE9DF;padding:44px 0 26px;margin-top:14px}
+  .foot{display:grid;grid-template-columns:1.4fr .6fr;gap:26px}
+  .foot strong{font-family:var(--serif);font-weight:400;font-size:19px}
+  .foot p{margin:12px 0 0;font-size:10.5px;line-height:1.7;color:#B6AE9E;max-width:52ch}
+  .foot .credit{margin-top:14px;font-family:var(--mono);font-size:8.5px;letter-spacing:.08em;color:#D8D0C0}
+  .foot .credit a{border-bottom:1px solid rgba(216,208,192,.5)}
+  .foot-bottom{margin-top:24px;padding-top:14px;border-top:1px solid rgba(238,233,223,.16);display:flex;
+    justify-content:space-between;gap:12px;flex-wrap:wrap;font-family:var(--mono);font-size:8px;letter-spacing:.1em;
+    text-transform:uppercase;color:#9A9282}
+  .foot .concept-note{font-size:10px;line-height:1.6;color:#9A9282;max-width:60ch}
+
+  @media (max-width:960px){
+    .nav{display:none}
+    .hero{padding-top:112px}
+    .hero-grid,.visit,.grid{grid-template-columns:1fr;gap:26px}
+    .foot{grid-template-columns:1fr}
+    .topbar-in{flex-wrap:wrap;gap:10px}
+    .langs{order:3;width:100%;margin-left:0}
+    .btn-sm{margin-left:auto}
+    .art{min-height:320px}
+  }
+  @media (max-width:600px){
+    .wrap,.topbar-in{padding-left:18px;padding-right:18px}
+    .art-quote{font-size:20px}
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="#top"><strong>그슬</strong><i data-i18n="brand_sub">제주 구좌 프라이빗 스테이</i></a>
+    <nav class="nav">
+      <a href="#offer" data-i18n="nav1">객실</a>
+      <a href="#visit" data-i18n="nav2">스테이 안내</a>
+      <a href="mailto:geuseul@naver.com" data-i18n="nav3">문의</a>
+    </nav>
+    <div class="langs" role="group" data-i18n-aria="lang_aria" aria-label="Language">
+      <button type="button" class="lang" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" class="lang is-on" data-lang="ko" aria-pressed="true">KO</button>
+      <button type="button" class="lang" data-lang="ja" aria-pressed="false">JA</button>
+      <button type="button" class="lang" data-lang="zh" aria-pressed="false">ZH</button>
+      <button type="button" class="lang" data-lang="es" aria-pressed="false">ES</button>
+      <button type="button" class="lang" data-lang="vi" aria-pressed="false">VI</button>
+    </div>
+    <a class="btn btn-sm" href="#visit" data-i18n="nav_cta">예약 문의</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="kicker" data-i18n="hero_kick">제주 구좌 · 습지 곁</div>
+        <h1 data-i18n="hero_title">두 개의 방, <em>두 가지 빛.</em></h1>
+        <p data-i18n="hero_lede">그슬은 제주 동쪽 구좌의 프라이빗 스테이입니다. 밤과 볕, 서로 다른 두 객실이 있습니다. 볕은 마당을 사이에 두고 라운지와 침실이 나뉘고, 깊은 처마 아래 야외 스파가 있습니다.</p>
+        <div class="hero-cta">
+          <a class="btn" href="#offer" data-i18n="cta1">객실 보기</a>
+          <a class="btn btn-ghost" href="#visit" data-i18n="cta2">스테이 안내</a>
+        </div>
+      </div>
+      <div class="art" aria-hidden="true">
+        <div class="concept" data-i18n="concept_badge">Concept preview · Atelier Web</div>
+        <div class="art-note" data-i18n="art_note">밤과 볕</div>
+        <div class="art-quote" data-i18n="art_quote">“습지를 따라 흐르는 창, 처마 아래의 스파.”</div>
+        <div class="art-fact" data-i18n="art_fact">객실 2 · 볕 2–3인 · 야외 스파</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="offer">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow" data-i18n="sec1_kick">01 — 객실</div>
+        <h2 data-i18n="sec1_title">라운지와 침실, 그 사이의 마당.</h2>
+        <p data-i18n="sec1_lede">볕은 라운지 겸 주방과 침실이 마당을 사이에 두고 나뉜 구조입니다. 65㎡에 기준 2인, 최대 3인까지 머뭅니다. 밤은 또 다른 빛깔을 가진 두 번째 객실입니다.</p>
+      </div>
+      <div class="grid">
+        <article class="item"><div class="n">i1</div><h3 data-i18n="i1_n">볕 · 65㎡</h3><p data-i18n="i1_d">기준 2인, 최대 3인. 라운지 겸 주방, 퀸 베드가 있는 침실, 화장실 두 곳.</p></article>
+        <article class="item"><div class="n">i2</div><h3 data-i18n="i2_n">야외 스파</h3><p data-i18n="i2_d">깊은 처마 아래 데크의 스파. 목욕 후 툇마루에 앉아 쉬어 갑니다.</p></article>
+        <article class="item"><div class="n">i3</div><h3 data-i18n="i3_n">겨울 화로</h3><p data-i18n="i3_d">동절기에는 야외 화로를 운영합니다. 차가운 저녁을 위한 자리입니다.</p></article>
+        <article class="item"><div class="n">i4</div><h3 data-i18n="i4_n">침구</h3><p data-i18n="i4_d">시몬스 매트리스와 프리미엄 구스 이불을 준비했습니다.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="visit">
+    <div class="wrap visit">
+      <div>
+        <div class="eyebrow" data-i18n="sec2_kick">02 — 스테이 안내</div>
+        <h2 data-i18n="sec2_title">제주 동쪽, 구좌.</h2>
+        <div style="margin-top:18px">
+          <div class="row"><b data-i18n="h1_l">객실</b><span data-i18n="h1_v">밤 · 볕</span></div>
+          <div class="row"><b data-i18n="h2_l">볕</b><span data-i18n="h2_v">기준 2인 · 최대 3인</span></div>
+          <div class="row"><b data-i18n="h3_l">문의</b><span data-i18n="h3_v">010-3753-0037</span></div>
+        </div>
+        <div class="blocks">
+          <div class="block"><b data-i18n="lbl_address">Address</b><span data-i18n="addr">제주특별자치도 제주시 구좌읍 행원동길 23</span></div>
+          <div class="block"><b data-i18n="lbl_getting">Getting here</b><span data-i18n="transit">제주 동쪽 구좌읍에 있습니다. 보통 차로 오시며, 예약하실 때 주차와 도착 안내를 함께 문의하시면 됩니다.</span></div>
+        </div>
+      </div>
+      <div class="contact">
+        <h3 data-i18n="contact_title" style="font-size:16px">Talk to us directly</h3>
+        <div style="margin-top:8px">
+          <div class="cline"><b data-i18n="lbl_email">Email</b><a href="mailto:geuseul@naver.com">geuseul@naver.com</a></div>
+          <div class="cline"><b data-i18n="lbl_phone">Phone</b><a href="tel:01037530037">010-3753-0037</a></div>
+
+        </div>
+        <a class="btn" href="mailto:geuseul@naver.com" data-i18n="cta_email">Write an email</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <strong>그슬</strong>
+        <p data-i18n="foot_tagline">제주 구좌의 두 객실 프라이빗 스테이 — 야외 스파와 겨울 화로.</p>
+        <p class="concept-note" data-i18n="concept_note">이 페이지는 Atelier Web이 제안용으로 만든 시안이며 그슬의 공식 홈페이지가 아닙니다.</p>
+        <div class="credit">Concept preview prepared by Atelier Web (<a href="https://atelierweb-studio.github.io/" target="_blank" rel="noopener">atelierweb-studio.github.io</a>)</div>
+      </div>
+      <div>
+        <p style="font-family:var(--mono);font-size:8px;letter-spacing:.18em;text-transform:uppercase;color:#8E8677;margin:0" data-i18n="lbl_hours">Hours</p>
+        <p style="margin-top:8px;font-family:var(--mono);font-size:10px;line-height:1.9;color:#CBC3B3">객실 2 · 볕 2–3인 · 야외 스파</p>
+        <p style="margin-top:10px;font-family:var(--mono);font-size:9px;color:#8E8677" data-i18n="foot_lang">EN · KO · JA · ZH · ES · VI</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>그슬 · Jeju · Gujwa</span>
+      <span>© 2026 Atelier Web · concept</span>
+    </div>
+  </div>
+</footer>
+
+<noscript><div style="position:fixed;left:0;right:0;bottom:0;z-index:80;background:#15140F;color:#EEE9DF;font-family:monospace;font-size:9px;padding:9px 14px;text-align:center">JavaScript is off. Open this page in Safari or Chrome for the six-language switch.</div></noscript>
+
+<script>
+window.I18N = {"en":{"lang_aria":"Language","lbl_hours":"Hours","lbl_address":"Address","lbl_getting":"Getting here","lbl_email":"Email","lbl_phone":"Phone","lbl_messenger":"Message","concept_badge":"Concept preview · Atelier Web","concept_note":"This page is an unsolicited concept preview prepared by Atelier Web. It is not the official website of 그슬.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"Talk to us directly","cta_email":"Write an email","brand_sub":"Private stay · Jeju Gujwa","nav1":"The rooms","nav2":"The stay","nav3":"Contact","nav_cta":"Ask about dates","hero_kick":"Jeju · Gujwa, by the wetland","hero_title":"Two rooms, <em>two colours of light.</em>","hero_lede":"Geuseul is a private stay in Gujwa on the east of Jeju, with two rooms, Bam and Byeot. Byeot opens onto a yard, with a lounge, a bedroom and an outdoor spa under deep eaves.","cta1":"The rooms","cta2":"The stay","art_note":"Bam and Byeot","art_quote":"“A window that follows the line of the wetland, and a spa under the eaves.”","art_fact":"2 rooms · Byeot 2–3 guests · outdoor spa","sec1_kick":"01 — The rooms","sec1_title":"A lounge, a bedroom and a yard between them.","sec1_lede":"Byeot is arranged so that the lounge and the kitchen sit apart from the bedroom, with the yard between them. Byeot takes two guests, up to three, on 65 square metres; Bam is the second room, in a different tone.","i1_n":"Byeot · 65 m²","i1_d":"Two guests, up to three. A lounge and kitchen, a bedroom with a queen bed, and two bathrooms.","i2_n":"Outdoor spa","i2_d":"A spa on the deck under deep eaves, with a wooden floor to sit on afterwards.","i3_n":"Winter fire","i3_d":"An outdoor fire pit is run through the winter months, for the cold evenings.","i4_n":"Bedding","i4_d":"Simmons mattresses and goose-down duvets in the bedrooms.","sec2_kick":"02 — The stay","sec2_title":"Gujwa, on the east of Jeju.","h1_l":"Rooms","h1_v":"Bam · Byeot","h2_l":"Byeot","h2_v":"2 guests · up to 3","h3_l":"Enquiries","h3_v":"010-3753-0037","addr":"23 Haengwon-dong-gil, Gujwa-eup, Jeju-si, Jeju","transit":"In Gujwa-eup, on the eastern side of Jeju. A car is the usual way to get here; ask the host for the parking and arrival details when you book.","foot_tagline":"A two-room private stay in Gujwa, Jeju, with an outdoor spa and a fire pit in winter."},"ko":{"lang_aria":"언어 선택","lbl_hours":"영업시간","lbl_address":"주소","lbl_getting":"오시는 길","lbl_email":"이메일","lbl_phone":"전화","lbl_messenger":"메신저","concept_badge":"시안 미리보기 · Atelier Web","concept_note":"이 페이지는 Atelier Web이 제안용으로 만든 시안이며 그슬의 공식 홈페이지가 아닙니다.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"바로 연락하기","cta_email":"이메일 보내기","brand_sub":"제주 구좌 프라이빗 스테이","nav1":"객실","nav2":"스테이 안내","nav3":"문의","nav_cta":"예약 문의","hero_kick":"제주 구좌 · 습지 곁","hero_title":"두 개의 방, <em>두 가지 빛.</em>","hero_lede":"그슬은 제주 동쪽 구좌의 프라이빗 스테이입니다. 밤과 볕, 서로 다른 두 객실이 있습니다. 볕은 마당을 사이에 두고 라운지와 침실이 나뉘고, 깊은 처마 아래 야외 스파가 있습니다.","cta1":"객실 보기","cta2":"스테이 안내","art_note":"밤과 볕","art_quote":"“습지를 따라 흐르는 창, 처마 아래의 스파.”","art_fact":"객실 2 · 볕 2–3인 · 야외 스파","sec1_kick":"01 — 객실","sec1_title":"라운지와 침실, 그 사이의 마당.","sec1_lede":"볕은 라운지 겸 주방과 침실이 마당을 사이에 두고 나뉜 구조입니다. 65㎡에 기준 2인, 최대 3인까지 머뭅니다. 밤은 또 다른 빛깔을 가진 두 번째 객실입니다.","i1_n":"볕 · 65㎡","i1_d":"기준 2인, 최대 3인. 라운지 겸 주방, 퀸 베드가 있는 침실, 화장실 두 곳.","i2_n":"야외 스파","i2_d":"깊은 처마 아래 데크의 스파. 목욕 후 툇마루에 앉아 쉬어 갑니다.","i3_n":"겨울 화로","i3_d":"동절기에는 야외 화로를 운영합니다. 차가운 저녁을 위한 자리입니다.","i4_n":"침구","i4_d":"시몬스 매트리스와 프리미엄 구스 이불을 준비했습니다.","sec2_kick":"02 — 스테이 안내","sec2_title":"제주 동쪽, 구좌.","h1_l":"객실","h1_v":"밤 · 볕","h2_l":"볕","h2_v":"기준 2인 · 최대 3인","h3_l":"문의","h3_v":"010-3753-0037","addr":"제주특별자치도 제주시 구좌읍 행원동길 23","transit":"제주 동쪽 구좌읍에 있습니다. 보통 차로 오시며, 예약하실 때 주차와 도착 안내를 함께 문의하시면 됩니다.","foot_tagline":"제주 구좌의 두 객실 프라이빗 스테이 — 야외 스파와 겨울 화로."},"ja":{"lang_aria":"言語","lbl_hours":"営業時間","lbl_address":"住所","lbl_getting":"アクセス","lbl_email":"メール","lbl_phone":"電話","lbl_messenger":"メッセージ","concept_badge":"コンセプトプレビュー · Atelier Web","concept_note":"このページは Atelier Web が提案用に制作したコンセプトで、그슬 の公式サイトではありません。","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"直接のご連絡","cta_email":"メールを書く","brand_sub":"済州クジャ プライベートステイ","nav1":"客室","nav2":"ステイ案内","nav3":"お問い合わせ","nav_cta":"空室を問い合わせる","hero_kick":"済州クジャ · 湿地のそば","hero_title":"ふたつの部屋、<em>ふたつの光。</em>","hero_lede":"クスルは済州東部クジャのプライベートステイです。パムとピョッ、色の異なる2つの客室があります。ピョッは庭を挟んでラウンジと寝室が分かれ、深い軒下に屋外スパがあります。","cta1":"客室を見る","cta2":"ステイ案内","art_note":"パムとピョッ","art_quote":"「湿地をなぞる窓、軒下のスパ。」","art_fact":"客室2 · ピョッ2〜3名 · 屋外スパ","sec1_kick":"01 — 客室","sec1_title":"ラウンジと寝室、その間の庭。","sec1_lede":"ピョッはラウンジ兼キッチンと寝室が庭を挟んで分かれた造りです。65㎡で定員2名、最大3名まで。パムはまた別の色を持つ2つ目の客室です。","i1_n":"ピョッ · 65㎡","i1_d":"定員2名、最大3名。ラウンジ兼キッチン、クイーンベッドの寝室、トイレ2か所。","i2_n":"屋外スパ","i2_d":"深い軒下のデッキにあるスパ。湯上がりは縁側でひと休みできます。","i3_n":"冬の火炉","i3_d":"冬季は屋外の火炉を用意します。冷える夜のための場所です。","i4_n":"寝具","i4_d":"シモンズのマットレスとプレミアムグース羽毛布団をご用意しています。","sec2_kick":"02 — ステイ案内","sec2_title":"済州東部、クジャ。","h1_l":"客室","h1_v":"パム · ピョッ","h2_l":"ピョッ","h2_v":"定員2名 · 最大3名","h3_l":"お問い合わせ","h3_v":"010-3753-0037","addr":"済州特別自治道済州市クジャ邑ヘンウォンドンギル23","transit":"済州東部クジャ邑にあります。通常はお車でのご来訪で、ご予約の際に駐車と到着のご案内をお尋ねください。","foot_tagline":"済州クジャの2室プライベートステイ — 屋外スパと冬の火炉。"},"zh":{"lang_aria":"语言","lbl_hours":"营业时间","lbl_address":"地址","lbl_getting":"交通","lbl_email":"邮箱","lbl_phone":"电话","lbl_messenger":"消息","concept_badge":"方案预览 · Atelier Web","concept_note":"本页面是 Atelier Web 制作的概念方案，并非 그슬 的官方网站。","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"直接联系","cta_email":"写邮件","brand_sub":"济州旧左 私享民宿","nav1":"客房","nav2":"住宿指南","nav3":"联系","nav_cta":"咨询空房","hero_kick":"济州 旧左 · 湿地旁","hero_title":"两个房间，<em>两种光。</em>","hero_lede":"巨瑟是济州东部旧左的私享民宿，有夜（Bam）与光（Byeot）两间色调不同的客房。光房以院子分隔客厅与卧室，深檐下设有户外水疗池。","cta1":"查看客房","cta2":"住宿指南","art_note":"夜与光","art_quote":"“顺着湿地延伸的窗，屋檐下的水疗池。”","art_fact":"2间客房 · 光房2–3人 · 户外水疗","sec1_kick":"01 — 客房","sec1_title":"客厅、卧室，以及它们之间的院子。","sec1_lede":"光房把客厅兼厨房与卧室分在院子两侧，面积65平方米，可住2人，最多3人。夜房是另一种色调的第二间客房。","i1_n":"光房 · 65㎡","i1_d":"2人，最多3人。客厅兼厨房、带大床的卧室、两间卫生间。","i2_n":"户外水疗池","i2_d":"深檐下露台上的水疗池，泡完后可在木廊上小坐。","i3_n":"冬季火盆","i3_d":"冬季开放户外火盆，为寒冷的夜晚准备。","i4_n":"床品","i4_d":"卧室配有Simmons床垫与高级鹅绒被。","sec2_kick":"02 — 住宿指南","sec2_title":"济州东部，旧左。","h1_l":"客房","h1_v":"夜 · 光","h2_l":"光房","h2_v":"2人 · 最多3人","h3_l":"联系","h3_v":"010-3753-0037","addr":"济州特别自治道济州市旧左邑杏源洞街23","transit":"位于济州东部旧左邑，通常自驾前往。预订时请一并询问停车与到达方式。","foot_tagline":"济州旧左的两房私享民宿 — 户外水疗池与冬季火盆。"},"es":{"lang_aria":"Idioma","lbl_hours":"Horario","lbl_address":"Dirección","lbl_getting":"Cómo llegar","lbl_email":"Correo","lbl_phone":"Teléfono","lbl_messenger":"Mensaje","concept_badge":"Vista de concepto · Atelier Web","concept_note":"Esta página es una propuesta de concepto preparada por Atelier Web. No es el sitio oficial de 그슬.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"Contacto directo","cta_email":"Escribir un correo","brand_sub":"Estancia privada · Jeju, Gujwa","nav1":"Las habitaciones","nav2":"La estancia","nav3":"Contacto","nav_cta":"Consultar fechas","hero_kick":"Jeju · Gujwa, junto al humedal","hero_title":"Dos habitaciones, <em>dos colores de luz.</em>","hero_lede":"Geuseul es una estancia privada en Gujwa, al este de Jeju, con dos habitaciones: Bam y Byeot. Byeot se abre a un patio, con salón, dormitorio y un spa exterior bajo aleros profundos.","cta1":"Las habitaciones","cta2":"La estancia","art_note":"Bam y Byeot","art_quote":"“Una ventana que sigue la línea del humedal y un spa bajo el alero.”","art_fact":"2 habitaciones · Byeot 2–3 personas · spa exterior","sec1_kick":"01 — Las habitaciones","sec1_title":"Un salón, un dormitorio y un patio entre ellos.","sec1_lede":"En Byeot el salón y la cocina quedan separados del dormitorio por el patio. Ocupa 65 metros cuadrados y recibe a dos huéspedes, hasta tres; Bam es la segunda habitación, de otro tono.","i1_n":"Byeot · 65 m²","i1_d":"Dos huéspedes, hasta tres. Salón y cocina, dormitorio con cama queen y dos baños.","i2_n":"Spa exterior","i2_d":"Un spa en la terraza bajo aleros profundos, con suelo de madera para descansar después.","i3_n":"Fuego de invierno","i3_d":"En invierno se enciende un brasero exterior para las noches frías.","i4_n":"Ropa de cama","i4_d":"Colchones Simmons y edredones de pluma de ganso en los dormitorios.","sec2_kick":"02 — La estancia","sec2_title":"Gujwa, al este de Jeju.","h1_l":"Habitaciones","h1_v":"Bam · Byeot","h2_l":"Byeot","h2_v":"2 personas · hasta 3","h3_l":"Consultas","h3_v":"010-3753-0037","addr":"23 Haengwon-dong-gil, Gujwa-eup, Jeju-si, Jeju","transit":"En Gujwa-eup, al este de Jeju. Lo habitual es llegar en coche; al reservar, pregunte al anfitrión por el aparcamiento y la llegada.","foot_tagline":"Una estancia privada de dos habitaciones en Gujwa, Jeju, con spa exterior y brasero en invierno."},"vi":{"lang_aria":"Ngôn ngữ","lbl_hours":"Giờ mở cửa","lbl_address":"Địa chỉ","lbl_getting":"Đường đi","lbl_email":"Email","lbl_phone":"Điện thoại","lbl_messenger":"Tin nhắn","concept_badge":"Bản xem trước ý tưởng · Atelier Web","concept_note":"Trang này là bản phác thảo ý tưởng do Atelier Web thực hiện, không phải website chính thức của 그슬.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"Liên hệ trực tiếp","cta_email":"Gửi email","brand_sub":"Nơi ở riêng · Jeju Gujwa","nav1":"Phòng","nav2":"Nơi ở","nav3":"Liên hệ","nav_cta":"Hỏi ngày trống","hero_kick":"Jeju · Gujwa, bên vùng đầm lầy","hero_title":"Hai phòng, <em>hai sắc ánh sáng.</em>","hero_lede":"Geuseul là nơi ở riêng tại Gujwa, phía đông Jeju, với hai phòng Bam và Byeot. Byeot mở ra sân, gồm phòng khách, phòng ngủ và bồn spa ngoài trời dưới mái hiên sâu.","cta1":"Xem phòng","cta2":"Nơi ở","art_note":"Bam và Byeot","art_quote":"“Khung cửa chạy theo vùng đầm lầy, và bồn spa dưới mái hiên.”","art_fact":"2 phòng · Byeot 2–3 khách · spa ngoài trời","sec1_kick":"01 — Các phòng","sec1_title":"Phòng khách, phòng ngủ và khoảng sân ở giữa.","sec1_lede":"Byeot bố trí phòng khách kiêm bếp tách khỏi phòng ngủ bởi khoảng sân. Diện tích 65 m², nhận hai khách, tối đa ba; Bam là phòng thứ hai với tông màu khác.","i1_n":"Byeot · 65 m²","i1_d":"Hai khách, tối đa ba. Phòng khách và bếp, phòng ngủ giường queen, hai nhà vệ sinh.","i2_n":"Spa ngoài trời","i2_d":"Bồn spa trên sàn gỗ dưới mái hiên sâu, có chỗ ngồi nghỉ sau khi ngâm.","i3_n":"Lửa mùa đông","i3_d":"Mùa đông có bếp lửa ngoài trời cho những đêm lạnh.","i4_n":"Chăn đệm","i4_d":"Đệm Simmons và chăn lông ngỗng cao cấp trong phòng ngủ.","sec2_kick":"02 — Nơi ở","sec2_title":"Gujwa, phía đông Jeju.","h1_l":"Phòng","h1_v":"Bam · Byeot","h2_l":"Byeot","h2_v":"2 khách · tối đa 3","h3_l":"Liên hệ","h3_v":"010-3753-0037","addr":"23 Haengwon-dong-gil, Gujwa-eup, Jeju-si, Jeju","transit":"Ở Gujwa-eup, phía đông Jeju. Thường đi ô tô; khi đặt phòng hãy hỏi chủ nhà về chỗ đỗ xe và cách đến.","foot_tagline":"Nơi ở riêng hai phòng tại Gujwa, Jeju, có spa ngoài trời và bếp lửa mùa đông."}};
+</script>
+<script>
+(function(){
+  var dict = window.I18N || {}, LANGS = ['en','ko','ja','zh','es','vi'], current = 'ko';
+  function t(k){
+    var pack = dict[current] || dict.en || {};
+    if (pack[k] !== undefined) return pack[k];
+    return (dict.en && dict.en[k] !== undefined) ? dict.en[k] : '';
+  }
+  function apply(lang){
+    if (LANGS.indexOf(lang) < 0) lang = 'en';
+    current = lang;
+    document.documentElement.setAttribute('lang', lang === 'zh' ? 'zh-Hans' : lang);
+    document.documentElement.setAttribute('data-lang', lang);
+    document.querySelectorAll('[data-i18n]').forEach(function(el){
+      var v = t(el.getAttribute('data-i18n'));
+      if (v !== '') el.innerHTML = v;
+    });
+    document.querySelectorAll('[data-i18n-aria]').forEach(function(el){
+      var v = t(el.getAttribute('data-i18n-aria'));
+      if (v !== '') el.setAttribute('aria-label', v);
+    });
+    document.querySelectorAll('.lang').forEach(function(b){
+      var on = b.getAttribute('data-lang') === lang;
+      b.classList.toggle('is-on', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    try { localStorage.setItem('aw_concept_lang', lang); } catch(e) {}
+  }
+  document.querySelectorAll('.lang').forEach(function(b){
+    b.addEventListener('click', function(){ apply(b.getAttribute('data-lang')); });
+  });
+  var saved = null;
+  try { saved = localStorage.getItem('aw_concept_lang'); } catch(e) {}
+  if (LANGS.indexOf(saved) < 0) saved = 'ko';
+  apply(saved);
+})();
+</script>
+</body>
+</html>

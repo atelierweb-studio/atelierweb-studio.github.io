@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ko" data-lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>경주엔한옥펜션 — 경주 한옥 펜션 (개념 시안)</title>
+<meta name="description" content="Concept preview for Gyeongju N Hanok Pension: hanok rooms, an outdoor pool in summer and an indoor barbecue hall, in six languages.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#4E5E46">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230F0E0B'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='13' fill='%23F5F1E8' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#F7F5EF; --bg2:#EFEBE1; --card:#FFFFFF; --ink:#15140F; --ink2:#43403A;
+    --muted:#787264; --line:rgba(21,20,15,.14); --accent:#8C5A2B; --accent2:#2E4038;
+    --tint:rgba(140,90,43,.08);
+    --serif:"New York",ui-serif,"Iowan Old Style","Palatino Linotype",Georgia,"Noto Serif KR",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Pretendard",Roboto,Arial,sans-serif;
+    --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+    --r:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+  h1,h2,h3{margin:0;font-family:var(--serif);font-weight:400;letter-spacing:-.01em}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 28px}
+  .eyebrow{font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
+  .topbar{position:fixed;inset:0 0 auto;z-index:50;background:var(--bg);background:color-mix(in srgb,var(--bg) 93%,transparent);
+    -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .topbar-in{max-width:1140px;margin:0 auto;padding:11px 28px;display:flex;align-items:center;gap:22px}
+  .brand{display:flex;flex-direction:column;line-height:1}
+  .brand strong{font-family:var(--serif);font-weight:400;font-size:20px;letter-spacing:.01em}
+  .brand i{font-style:normal;font-family:var(--mono);font-size:7.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+  .nav{display:flex;gap:18px}
+  .nav a{font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);
+    padding-bottom:3px;border-bottom:1px solid transparent}
+  .nav a:hover{color:var(--accent);border-color:var(--accent)}
+  .langs{display:flex;gap:5px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+  .langs::-webkit-scrollbar{display:none}
+  .lang{font-family:var(--mono);font-size:9.5px;border:1px solid var(--line);border-radius:99px;padding:6px 8px;
+    white-space:nowrap;color:var(--ink2);transition:.16s}
+  .lang:hover{border-color:var(--accent);color:var(--accent)}
+  .lang.is-on{background:var(--accent2);color:#fff;border-color:var(--accent2)}
+  .btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent2);color:#fff;border:1px solid var(--accent2);
+    font-family:var(--mono);font-size:9.5px;letter-spacing:.13em;text-transform:uppercase;padding:12px 18px;border-radius:99px;transition:.18s}
+  .btn:hover{background:var(--accent);border-color:var(--accent)}
+  .btn-sm{padding:9px 14px;font-size:8.5px;flex:0 0 auto}
+  .btn-ghost{background:transparent;color:var(--accent2);border-color:var(--line)}
+  .btn-ghost:hover{background:var(--accent2);color:#fff;border-color:var(--accent2)}
+
+  .hero{padding:132px 0 60px}
+  .hero-grid{display:grid;grid-template-columns:1.04fr .96fr;gap:48px;align-items:center}
+  .kicker{font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+  h1{margin-top:16px;font-size:clamp(36px,4.8vw,58px);line-height:1.05}
+  h1 em{font-style:italic;color:var(--accent)}
+  .hero p{margin:18px 0 0;font-size:15.5px;line-height:1.7;color:var(--ink2);max-width:46ch}
+  .hero-cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+  .art{position:relative;border-radius:20px;overflow:hidden;min-height:360px;border:1px solid var(--line);
+    background:linear-gradient(168deg,var(--bg2),var(--bg));
+    background-image:linear-gradient(168deg,var(--bg2),color-mix(in srgb,var(--accent) 12%,var(--bg2)))}
+  .art::before{content:"";position:absolute;width:280px;height:280px;border-radius:50%;left:-50px;top:-70px;
+    border:1px solid var(--line);border-color:color-mix(in srgb,var(--accent) 30%,transparent)}
+  .art::after{content:"";position:absolute;width:150px;height:150px;border-radius:50%;right:-30px;bottom:70px;
+    background:radial-gradient(circle at 35% 30%,#fff,transparent 70%)}
+  .art-note{position:absolute;left:22px;top:22px;font-family:var(--mono);font-size:8px;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--accent)}
+  .art-quote{position:absolute;left:22px;right:22px;top:46%;transform:translateY(-50%);font-family:var(--serif);
+    font-size:23px;line-height:1.28;color:var(--accent2);max-width:24ch}
+  .art-fact{position:absolute;left:22px;right:22px;bottom:20px;background:rgba(255,255,255,.86);border-radius:12px;
+    padding:12px 14px;font-family:var(--mono);font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);
+    box-shadow:0 12px 26px -20px rgba(21,20,15,.5)}
+  .concept{position:absolute;right:16px;top:16px;background:rgba(255,255,255,.9);border:1px solid var(--line);border-radius:99px;
+    padding:5px 10px;font-family:var(--mono);font-size:7.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+
+  .sec{padding:58px 0;border-top:1px solid var(--line)}
+  .sec-head{margin-bottom:26px;max-width:62ch}
+  h2{font-size:clamp(25px,3vw,36px);line-height:1.12;margin-top:10px}
+  .sec-head p{margin:10px 0 0;font-size:13px;line-height:1.65;color:var(--muted)}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .item{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;transition:.2s}
+  .item:hover{border-color:var(--accent);box-shadow:0 16px 30px -26px rgba(21,20,15,.5)}
+  .item .n{font-family:var(--mono);font-size:8.5px;letter-spacing:.16em;color:var(--accent)}
+  .item h3{font-size:18px;margin-top:8px;line-height:1.28}
+  .item p{margin:8px 0 0;font-size:12px;line-height:1.62;color:var(--muted)}
+
+  .visit{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+  .row{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--line);font-size:12px}
+  .row b{font-family:var(--mono);font-size:8.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:400}
+  .row span{font-family:var(--mono);font-size:10.5px;color:var(--ink2);text-align:right}
+  .blocks{margin-top:18px}
+  .block{margin-top:14px}
+  .block b{display:block;font-family:var(--mono);font-size:8px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+  .block span{display:block;margin-top:5px;font-size:12.5px;line-height:1.65;color:var(--ink2)}
+  .contact{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;align-self:start}
+  .contact h3{font-size:19px}
+  .cline{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:12px}
+  .cline:last-of-type{border-bottom:0}
+  .cline b{font-family:var(--mono);font-size:8px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:400}
+  .cline a{font-size:12px;color:var(--accent2);border-bottom:1px solid var(--line);border-bottom-color:color-mix(in srgb,var(--accent) 50%,transparent);
+    text-underline-offset:2px;word-break:break-all}
+  .contact .btn{margin-top:16px;width:100%;justify-content:center}
+
+  footer{background:var(--ink);color:#EEE9DF;padding:44px 0 26px;margin-top:14px}
+  .foot{display:grid;grid-template-columns:1.4fr .6fr;gap:26px}
+  .foot strong{font-family:var(--serif);font-weight:400;font-size:19px}
+  .foot p{margin:12px 0 0;font-size:10.5px;line-height:1.7;color:#B6AE9E;max-width:52ch}
+  .foot .credit{margin-top:14px;font-family:var(--mono);font-size:8.5px;letter-spacing:.08em;color:#D8D0C0}
+  .foot .credit a{border-bottom:1px solid rgba(216,208,192,.5)}
+  .foot-bottom{margin-top:24px;padding-top:14px;border-top:1px solid rgba(238,233,223,.16);display:flex;
+    justify-content:space-between;gap:12px;flex-wrap:wrap;font-family:var(--mono);font-size:8px;letter-spacing:.1em;
+    text-transform:uppercase;color:#9A9282}
+  .foot .concept-note{font-size:10px;line-height:1.6;color:#9A9282;max-width:60ch}
+
+  @media (max-width:960px){
+    .nav{display:none}
+    .hero{padding-top:112px}
+    .hero-grid,.visit,.grid{grid-template-columns:1fr;gap:26px}
+    .foot{grid-template-columns:1fr}
+    .topbar-in{flex-wrap:wrap;gap:10px}
+    .langs{order:3;width:100%;margin-left:0}
+    .btn-sm{margin-left:auto}
+    .art{min-height:320px}
+  }
+  @media (max-width:600px){
+    .wrap,.topbar-in{padding-left:18px;padding-right:18px}
+    .art-quote{font-size:20px}
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="#top"><strong>경주엔한옥펜션</strong><i data-i18n="brand_sub">경주 한옥 펜션</i></a>
+    <nav class="nav">
+      <a href="#offer" data-i18n="nav1">객실</a>
+      <a href="#visit" data-i18n="nav2">부대시설</a>
+      <a href="mailto:susiadw@naver.com" data-i18n="nav3">문의</a>
+    </nav>
+    <div class="langs" role="group" data-i18n-aria="lang_aria" aria-label="Language">
+      <button type="button" class="lang" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" class="lang is-on" data-lang="ko" aria-pressed="true">KO</button>
+      <button type="button" class="lang" data-lang="ja" aria-pressed="false">JA</button>
+      <button type="button" class="lang" data-lang="zh" aria-pressed="false">ZH</button>
+      <button type="button" class="lang" data-lang="es" aria-pressed="false">ES</button>
+      <button type="button" class="lang" data-lang="vi" aria-pressed="false">VI</button>
+    </div>
+    <a class="btn btn-sm" href="#visit" data-i18n="nav_cta">전화 예약</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="kicker" data-i18n="hero_kick">경주 충효서악</div>
+        <h1 data-i18n="hero_title">머무는 한옥, <em>돌아와 쉬는 물.</em></h1>
+        <p data-i18n="hero_lede">경주엔한옥펜션은 경주 충효동의 한옥 펜션입니다. 여러 형태의 객실과 여름에 여는 야외 수영장이 있고, 예약은 전화로 받습니다. 미리 전화로 예약하시면 10% 할인이 적용됩니다.</p>
+        <div class="hero-cta">
+          <a class="btn" href="#offer" data-i18n="cta1">객실과 시설</a>
+          <a class="btn btn-ghost" href="#visit" data-i18n="cta2">예약 방법</a>
+        </div>
+      </div>
+      <div class="art" aria-hidden="true">
+        <div class="concept" data-i18n="concept_badge">Concept preview · Atelier Web</div>
+        <div class="art-note" data-i18n="art_note">한옥과 물</div>
+        <div class="art-quote" data-i18n="art_quote">“처마와 마루, 그리고 더운 달을 위한 마당의 물.”</div>
+        <div class="art-fact" data-i18n="art_fact">객실 여러 형태 · 계절 수영장 · 실내 바비큐</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="offer">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow" data-i18n="sec1_kick">01 — 객실과 시설</div>
+        <h2 data-i18n="sec1_title">투룸부터 넓은 한옥방까지.</h2>
+        <p data-i18n="sec1_lede">4·5·8·9호방, 미니투룸 1·6·7호방, 2·3호방으로 객실을 나눠 운영합니다. 야외 수영장은 2026년 5월 30일부터 10월 10일까지 14:00–20:00에 열고, 성인풀과 아동풀이 따로 있습니다.</p>
+      </div>
+      <div class="grid">
+        <article class="item"><div class="n">i1</div><h3 data-i18n="i1_n">4·5·8·9호방</h3><p data-i18n="i1_d">넓은 한옥 객실로, 가족이나 여럿이 오는 모임이 주로 이용합니다.</p></article>
+        <article class="item"><div class="n">i2</div><h3 data-i18n="i2_n">미니투룸 1·6·7호방</h3><p data-i18n="i2_d">방을 따로 쓰고 싶은 작은 일행을 위한 1.5룸 형태의 객실입니다.</p></article>
+        <article class="item"><div class="n">i3</div><h3 data-i18n="i3_n">야외 수영장</h3><p data-i18n="i3_d">2026년 5월 30일–10월 10일, 14:00–20:00, 냉수 운영. 성인풀 10 × 8m, 아동풀은 7–8월에 엽니다.</p></article>
+        <article class="item"><div class="n">i4</div><h3 data-i18n="i4_n">실내 바비큐장</h3><p data-i18n="i4_d">14:00–23:00, 고등학생 이상 1인 5,000원, 숯그릴·전기그릴 사용. 8인당 1개소입니다.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="visit">
+    <div class="wrap visit">
+      <div>
+        <div class="eyebrow" data-i18n="sec2_kick">02 — 시설과 예약</div>
+        <h2 data-i18n="sec2_title">경주 서쪽, 차로 오시는 길.</h2>
+        <div style="margin-top:18px">
+          <div class="row"><b data-i18n="h1_l">수영장</b><span data-i18n="h1_v">2026.5.30–10.10</span></div>
+          <div class="row"><b data-i18n="h2_l">바비큐</b><span data-i18n="h2_v">14:00–23:00 · 5,000원</span></div>
+          <div class="row"><b data-i18n="h3_l">인원 추가</b><span data-i18n="h3_v">20,000원 · 미취학 10,000원</span></div>
+        </div>
+        <div class="blocks">
+          <div class="block"><b data-i18n="lbl_address">Address</b><span data-i18n="addr">경상북도 경주시 충효서악길 81</span></div>
+          <div class="block"><b data-i18n="lbl_getting">Getting here</b><span data-i18n="transit">경주 서쪽 외곽에 있어 차로 오시는 편이 편합니다. 전화 예약 시 도착 시간을 알려주시면 주차 위치를 안내해 드립니다.</span></div>
+        </div>
+      </div>
+      <div class="contact">
+        <h3 data-i18n="contact_title" style="font-size:16px">Talk to us directly</h3>
+        <div style="margin-top:8px">
+          <div class="cline"><b data-i18n="lbl_email">Email</b><a href="mailto:susiadw@naver.com">susiadw@naver.com</a></div>
+          <div class="cline"><b data-i18n="lbl_phone">Phone</b><a href="tel:01067780391">010-6778-0391</a></div>
+
+        </div>
+        <a class="btn" href="mailto:susiadw@naver.com" data-i18n="cta_email">Write an email</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <strong>경주엔한옥펜션</strong>
+        <p data-i18n="foot_tagline">여러 형태의 객실과 여름 야외 수영장, 실내 바비큐장을 갖춘 경주 한옥 펜션.</p>
+        <p class="concept-note" data-i18n="concept_note">이 페이지는 Atelier Web이 제안용으로 만든 시안이며 경주엔한옥펜션의 공식 홈페이지가 아닙니다.</p>
+        <div class="credit">Concept preview prepared by Atelier Web (<a href="https://atelierweb-studio.github.io/" target="_blank" rel="noopener">atelierweb-studio.github.io</a>)</div>
+      </div>
+      <div>
+        <p style="font-family:var(--mono);font-size:8px;letter-spacing:.18em;text-transform:uppercase;color:#8E8677;margin:0" data-i18n="lbl_hours">Hours</p>
+        <p style="margin-top:8px;font-family:var(--mono);font-size:10px;line-height:1.9;color:#CBC3B3">한옥 객실 · 여름 야외 수영장 · 실내 바비큐장</p>
+        <p style="margin-top:10px;font-family:var(--mono);font-size:9px;color:#8E8677" data-i18n="foot_lang">EN · KO · JA · ZH · ES · VI</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>경주엔한옥펜션 · Gyeongju · Chunghyo</span>
+      <span>© 2026 Atelier Web · concept</span>
+    </div>
+  </div>
+</footer>
+
+<noscript><div style="position:fixed;left:0;right:0;bottom:0;z-index:80;background:#15140F;color:#EEE9DF;font-family:monospace;font-size:9px;padding:9px 14px;text-align:center">JavaScript is off. Open this page in Safari or Chrome for the six-language switch.</div></noscript>
+
+<script>
+window.I18N = {"en":{"lang_aria":"Language","lbl_hours":"Hours","lbl_address":"Address","lbl_getting":"Getting here","lbl_email":"Email","lbl_phone":"Phone","lbl_messenger":"Message","concept_badge":"Concept preview · Atelier Web","concept_note":"This page is an unsolicited concept preview prepared by Atelier Web. It is not the official website of 경주엔한옥펜션.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"Talk to us directly","cta_email":"Write an email","brand_sub":"Hanok pension · Gyeongju","nav1":"Rooms","nav2":"Facilities","nav3":"Contact","nav_cta":"Call to book","hero_kick":"Gyeongju · Chunghyo-seoak","hero_title":"A hanok to stay in, <em>and a pool to come home to.</em>","hero_lede":"Gyeongju N Hanok Pension is a hanok pension in Chunghyo, Gyeongju, with several room types and an outdoor pool that opens for the summer season. Bookings are taken by phone, and calling in advance takes 10% off the rate.","cta1":"Rooms and facilities","cta2":"How to book","art_note":"Hanok and water","art_quote":"“Eaves, a wooden floor, and a pool in the yard for the hot months.”","art_fact":"Several room types · seasonal pool · indoor barbecue","sec1_kick":"01 — Rooms and facilities","sec1_title":"Rooms from a two-room family unit to a four-room block.","sec1_lede":"The house keeps rooms in different sizes: the 4, 5, 8 and 9 rooms, a mini two-room unit in rooms 1, 6 and 7, and rooms 2 and 3. The outdoor pool runs from 30 May to 10 October 2026, 14:00–20:00, with an adult pool and a children's pool.","i1_n":"Rooms 4 · 5 · 8 · 9","i1_d":"The larger hanok rooms, used by families and groups of friends.","i2_n":"Mini two-room · 1 · 6 · 7","i2_d":"A compact two-room unit for a smaller group that still wants its own room.","i3_n":"Outdoor pool","i3_d":"Open 30 May – 10 October 2026, 14:00–20:00, cool water. Adult pool 10 × 8 m; the children's pool runs in July and August.","i4_n":"Indoor barbecue hall","i4_d":"14:00–23:00, KRW 5,000 per person from high-school age, charcoal or electric grill. One grill per eight guests.","sec2_kick":"02 — Facilities and booking","sec2_title":"On the western side of Gyeongju, by car.","h1_l":"Pool season","h1_v":"30 May – 10 Oct 2026","h2_l":"Barbecue","h2_v":"14:00–23:00 · KRW 5,000","h3_l":"Extra guest","h3_v":"KRW 20,000 · child KRW 10,000","addr":"81 Chunghyo-seoak-gil, Gyeongju, Gyeongsangbuk-do","transit":"A car is the easiest way here; the pension sits on the western edge of Gyeongju. Tell the host your arrival time when you book by phone and they will guide you to the parking area.","foot_tagline":"A hanok pension in Gyeongju with several room types, a summer pool and an indoor barbecue hall."},"ko":{"lang_aria":"언어 선택","lbl_hours":"영업시간","lbl_address":"주소","lbl_getting":"오시는 길","lbl_email":"이메일","lbl_phone":"전화","lbl_messenger":"메신저","concept_badge":"시안 미리보기 · Atelier Web","concept_note":"이 페이지는 Atelier Web이 제안용으로 만든 시안이며 경주엔한옥펜션의 공식 홈페이지가 아닙니다.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"바로 연락하기","cta_email":"이메일 보내기","brand_sub":"경주 한옥 펜션","nav1":"객실","nav2":"부대시설","nav3":"문의","nav_cta":"전화 예약","hero_kick":"경주 충효서악","hero_title":"머무는 한옥, <em>돌아와 쉬는 물.</em>","hero_lede":"경주엔한옥펜션은 경주 충효동의 한옥 펜션입니다. 여러 형태의 객실과 여름에 여는 야외 수영장이 있고, 예약은 전화로 받습니다. 미리 전화로 예약하시면 10% 할인이 적용됩니다.","cta1":"객실과 시설","cta2":"예약 방법","art_note":"한옥과 물","art_quote":"“처마와 마루, 그리고 더운 달을 위한 마당의 물.”","art_fact":"객실 여러 형태 · 계절 수영장 · 실내 바비큐","sec1_kick":"01 — 객실과 시설","sec1_title":"투룸부터 넓은 한옥방까지.","sec1_lede":"4·5·8·9호방, 미니투룸 1·6·7호방, 2·3호방으로 객실을 나눠 운영합니다. 야외 수영장은 2026년 5월 30일부터 10월 10일까지 14:00–20:00에 열고, 성인풀과 아동풀이 따로 있습니다.","i1_n":"4·5·8·9호방","i1_d":"넓은 한옥 객실로, 가족이나 여럿이 오는 모임이 주로 이용합니다.","i2_n":"미니투룸 1·6·7호방","i2_d":"방을 따로 쓰고 싶은 작은 일행을 위한 1.5룸 형태의 객실입니다.","i3_n":"야외 수영장","i3_d":"2026년 5월 30일–10월 10일, 14:00–20:00, 냉수 운영. 성인풀 10 × 8m, 아동풀은 7–8월에 엽니다.","i4_n":"실내 바비큐장","i4_d":"14:00–23:00, 고등학생 이상 1인 5,000원, 숯그릴·전기그릴 사용. 8인당 1개소입니다.","sec2_kick":"02 — 시설과 예약","sec2_title":"경주 서쪽, 차로 오시는 길.","h1_l":"수영장","h1_v":"2026.5.30–10.10","h2_l":"바비큐","h2_v":"14:00–23:00 · 5,000원","h3_l":"인원 추가","h3_v":"20,000원 · 미취학 10,000원","addr":"경상북도 경주시 충효서악길 81","transit":"경주 서쪽 외곽에 있어 차로 오시는 편이 편합니다. 전화 예약 시 도착 시간을 알려주시면 주차 위치를 안내해 드립니다.","foot_tagline":"여러 형태의 객실과 여름 야외 수영장, 실내 바비큐장을 갖춘 경주 한옥 펜션."},"ja":{"lang_aria":"言語","lbl_hours":"営業時間","lbl_address":"住所","lbl_getting":"アクセス","lbl_email":"メール","lbl_phone":"電話","lbl_messenger":"メッセージ","concept_badge":"コンセプトプレビュー · Atelier Web","concept_note":"このページは Atelier Web が提案用に制作したコンセプトで、경주엔한옥펜션 の公式サイトではありません。","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"直接のご連絡","cta_email":"メールを書く","brand_sub":"慶州 韓屋ペンション","nav1":"客室","nav2":"施設","nav3":"お問い合わせ","nav_cta":"電話で予約","hero_kick":"慶州 チュンヒョソアク","hero_title":"泊まる韓屋、<em>帰ってくる水。</em>","hero_lede":"慶州エン韓屋ペンションは慶州チュンヒョ洞の韓屋ペンションです。さまざまなタイプの客室と夏に開く屋外プールがあり、予約は電話で承ります。事前に電話で予約すると10%割引になります。","cta1":"客室と施設","cta2":"予約方法","art_note":"韓屋と水","art_quote":"「軒と縁側、そして暑い月のための庭の水。」","art_fact":"複数の客室タイプ · 季節プール · 屋内バーベキュー","sec1_kick":"01 — 客室と施設","sec1_title":"2室タイプから広い韓屋の間まで。","sec1_lede":"4・5・8・9号室、ミニ2室の1・6・7号室、2・3号室に分けて運営しています。屋外プールは2026年5月30日から10月10日まで14:00〜20:00、大人用と子ども用があります。","i1_n":"4・5・8・9号室","i1_d":"広めの韓屋の客室。家族や友人同士のグループが多く利用します。","i2_n":"ミニ2室 1・6・7号室","i2_d":"部屋を分けたい少人数のための1.5室タイプの客室です。","i3_n":"屋外プール","i3_d":"2026年5月30日〜10月10日、14:00〜20:00、冷水。大人用10×8m、子ども用は7〜8月に開きます。","i4_n":"屋内バーベキュー場","i4_d":"14:00〜23:00、高校生以上1人5,000ウォン、炭火または電気グリル。8人につき1台です。","sec2_kick":"02 — 施設と予約","sec2_title":"慶州の西側、お車でのアクセス。","h1_l":"プール","h1_v":"2026.5.30〜10.10","h2_l":"バーベキュー","h2_v":"14:00〜23:00 · 5,000ウォン","h3_l":"人数追加","h3_v":"20,000ウォン · 未就学10,000ウォン","addr":"慶尚北道慶州市チュンヒョソアクギル81","transit":"慶州の西の外れにあり、お車が便利です。電話予約の際に到着時間をお知らせいただければ、駐車場所をご案内します。","foot_tagline":"多彩な客室と夏の屋外プール、屋内バーベキュー場を備えた慶州の韓屋ペンション。"},"zh":{"lang_aria":"语言","lbl_hours":"营业时间","lbl_address":"地址","lbl_getting":"交通","lbl_email":"邮箱","lbl_phone":"电话","lbl_messenger":"消息","concept_badge":"方案预览 · Atelier Web","concept_note":"本页面是 Atelier Web 制作的概念方案，并非 경주엔한옥펜션 的官方网站。","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"直接联系","cta_email":"写邮件","brand_sub":"庆州 韩屋民宿","nav1":"客房","nav2":"设施","nav3":"联系","nav_cta":"电话预订","hero_kick":"庆州 忠孝西岳","hero_title":"住进韩屋，<em>回到一池清水。</em>","hero_lede":"庆州N韩屋民宿位于庆州忠孝洞，是带多种房型与夏季开放户外泳池的韩屋民宿。预订以电话受理，提前电话预订可享10%折扣。","cta1":"客房与设施","cta2":"预订方式","art_note":"韩屋与水","art_quote":"“屋檐与木廊，还有为炎热月份准备的院中水池。”","art_fact":"多种房型 · 季节泳池 · 室内烧烤","sec1_kick":"01 — 客房与设施","sec1_title":"从两室房到宽敞的韩屋客房。","sec1_lede":"客房分为4·5·8·9号房、迷你两室1·6·7号房，以及2·3号房。户外泳池于2026年5月30日至10月10日14:00–20:00开放，分成人池与儿童池。","i1_n":"4·5·8·9号房","i1_d":"较宽敞的韩屋客房，多由家庭和朋友团体使用。","i2_n":"迷你两室 1·6·7号房","i2_d":"适合希望分房入住的小团体的1.5室房型。","i3_n":"户外泳池","i3_d":"2026年5月30日–10月10日，14:00–20:00，冷水。成人池10×8米，儿童池7–8月开放。","i4_n":"室内烧烤场","i4_d":"14:00–23:00，高中生以上每人5,000韩元，炭火或电烤炉。每8人一台。","sec2_kick":"02 — 设施与预订","sec2_title":"位于庆州西侧，适合自驾。","h1_l":"泳池","h1_v":"2026.5.30–10.10","h2_l":"烧烤","h2_v":"14:00–23:00 · 5,000韩元","h3_l":"加人费用","h3_v":"20,000韩元 · 学龄前10,000韩元","addr":"庆尚北道庆州市忠孝西岳街81","transit":"位于庆州西侧外围，自驾最方便。电话预订时告知到达时间，主人会指引停车位置。","foot_tagline":"拥有多种房型、夏季户外泳池与室内烧烤场的庆州韩屋民宿。"},"es":{"lang_aria":"Idioma","lbl_hours":"Horario","lbl_address":"Dirección","lbl_getting":"Cómo llegar","lbl_email":"Correo","lbl_phone":"Teléfono","lbl_messenger":"Mensaje","concept_badge":"Vista de concepto · Atelier Web","concept_note":"Esta página es una propuesta de concepto preparada por Atelier Web. No es el sitio oficial de 경주엔한옥펜션.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"Contacto directo","cta_email":"Escribir un correo","brand_sub":"Pensión hanok · Gyeongju","nav1":"Habitaciones","nav2":"Instalaciones","nav3":"Contacto","nav_cta":"Reservar por teléfono","hero_kick":"Gyeongju · Chunghyo-seoak","hero_title":"Un hanok donde dormir, <em>y una piscina donde volver.</em>","hero_lede":"Gyeongju N Hanok Pension es una pensión hanok en Chunghyo, Gyeongju, con varios tipos de habitación y una piscina exterior que abre en verano. Las reservas se hacen por teléfono, y llamar con antelación aplica un 10% de descuento.","cta1":"Habitaciones e instalaciones","cta2":"Cómo reservar","art_note":"Hanok y agua","art_quote":"“Aleros, suelo de madera y una piscina en el patio para los meses de calor.”","art_fact":"Varios tipos de habitación · piscina de temporada · barbacoa cubierta","sec1_kick":"01 — Habitaciones e instalaciones","sec1_title":"Desde un dúplex pequeño hasta una habitación hanok amplia.","sec1_lede":"La casa reparte sus habitaciones en varios tamaños: las 4, 5, 8 y 9; un mini dúplex en las 1, 6 y 7; y las habitaciones 2 y 3. La piscina exterior abre del 30 de mayo al 10 de octubre de 2026, de 14:00 a 20:00, con piscina de adultos y piscina infantil.","i1_n":"Habitaciones 4 · 5 · 8 · 9","i1_d":"Las habitaciones hanok más amplias, usadas por familias y grupos de amigos.","i2_n":"Mini dúplex · 1 · 6 · 7","i2_d":"Una unidad compacta de dos ambientes para grupos pequeños que quieren cuartos separados.","i3_n":"Piscina exterior","i3_d":"Del 30 de mayo al 10 de octubre de 2026, 14:00–20:00, agua fría. Piscina de adultos de 10 × 8 m; la infantil abre en julio y agosto.","i4_n":"Barbacoa cubierta","i4_d":"14:00–23:00, 5.000 wones por persona desde secundaria, parrilla de carbón o eléctrica. Una parrilla por cada ocho huéspedes.","sec2_kick":"02 — Instalaciones y reserva","sec2_title":"En el oeste de Gyeongju, en coche.","h1_l":"Piscina","h1_v":"30 may – 10 oct 2026","h2_l":"Barbacoa","h2_v":"14:00–23:00 · 5.000 wones","h3_l":"Huésped extra","h3_v":"20.000 · niño 10.000 wones","addr":"81 Chunghyo-seoak-gil, Gyeongju, Gyeongsangbuk-do","transit":"Lo más cómodo es llegar en coche; la pensión está en el borde occidental de Gyeongju. Al reservar por teléfono, indique su hora de llegada y le indicarán dónde aparcar.","foot_tagline":"Una pensión hanok en Gyeongju con varios tipos de habitación, piscina de verano y barbacoa cubierta."},"vi":{"lang_aria":"Ngôn ngữ","lbl_hours":"Giờ mở cửa","lbl_address":"Địa chỉ","lbl_getting":"Đường đi","lbl_email":"Email","lbl_phone":"Điện thoại","lbl_messenger":"Tin nhắn","concept_badge":"Bản xem trước ý tưởng · Atelier Web","concept_note":"Trang này là bản phác thảo ý tưởng do Atelier Web thực hiện, không phải website chính thức của 경주엔한옥펜션.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"Liên hệ trực tiếp","cta_email":"Gửi email","brand_sub":"Nhà hanok · Gyeongju","nav1":"Phòng","nav2":"Tiện ích","nav3":"Liên hệ","nav_cta":"Gọi đặt phòng","hero_kick":"Gyeongju · Chunghyo-seoak","hero_title":"Một căn hanok để ở, <em>một bể bơi để trở về.</em>","hero_lede":"Gyeongju N Hanok Pension là nhà hanok ở Chunghyo, Gyeongju, với nhiều loại phòng và bể bơi ngoài trời mở vào mùa hè. Nhận đặt phòng qua điện thoại, và gọi trước được giảm 10%.","cta1":"Phòng và tiện ích","cta2":"Cách đặt phòng","art_note":"Hanok và nước","art_quote":"“Mái hiên, sàn gỗ, và một bể nước trong sân cho những tháng nóng.”","art_fact":"Nhiều loại phòng · bể bơi theo mùa · BBQ trong nhà","sec1_kick":"01 — Phòng và tiện ích","sec1_title":"Từ phòng hai gian đến phòng hanok rộng.","sec1_lede":"Nhà chia phòng theo nhiều cỡ: phòng 4, 5, 8 và 9; một căn mini hai gian ở phòng 1, 6, 7; và phòng 2, 3. Bể bơi ngoài trời mở từ 30/5 đến 10/10/2026, 14:00–20:00, có bể người lớn và bể trẻ em.","i1_n":"Phòng 4 · 5 · 8 · 9","i1_d":"Phòng hanok rộng hơn, thường dành cho gia đình và nhóm bạn.","i2_n":"Mini hai gian · 1 · 6 · 7","i2_d":"Căn gọn hai gian cho nhóm nhỏ muốn tách phòng riêng.","i3_n":"Bể bơi ngoài trời","i3_d":"30/5 – 10/10/2026, 14:00–20:00, nước lạnh. Bể người lớn 10 × 8 m; bể trẻ em mở tháng 7 và 8.","i4_n":"Khu BBQ trong nhà","i4_d":"14:00–23:00, 5.000 won/người từ cấp 3, bếp than hoặc điện. Mỗi tám khách một bếp.","sec2_kick":"02 — Tiện ích và đặt phòng","sec2_title":"Phía tây Gyeongju, đi bằng ô tô.","h1_l":"Bể bơi","h1_v":"30/5 – 10/10/2026","h2_l":"BBQ","h2_v":"14:00–23:00 · 5.000 won","h3_l":"Thêm khách","h3_v":"20.000 · trẻ nhỏ 10.000 won","addr":"81 Chunghyo-seoak-gil, Gyeongju, Gyeongsangbuk-do","transit":"Đi ô tô là thuận tiện nhất; nhà nằm ở rìa phía tây Gyeongju. Khi gọi đặt phòng, cho biết giờ đến để được hướng dẫn chỗ đỗ xe.","foot_tagline":"Nhà hanok ở Gyeongju với nhiều loại phòng, bể bơi mùa hè và khu BBQ trong nhà."}};
+</script>
+<script>
+(function(){
+  var dict = window.I18N || {}, LANGS = ['en','ko','ja','zh','es','vi'], current = 'ko';
+  function t(k){
+    var pack = dict[current] || dict.en || {};
+    if (pack[k] !== undefined) return pack[k];
+    return (dict.en && dict.en[k] !== undefined) ? dict.en[k] : '';
+  }
+  function apply(lang){
+    if (LANGS.indexOf(lang) < 0) lang = 'en';
+    current = lang;
+    document.documentElement.setAttribute('lang', lang === 'zh' ? 'zh-Hans' : lang);
+    document.documentElement.setAttribute('data-lang', lang);
+    document.querySelectorAll('[data-i18n]').forEach(function(el){
+      var v = t(el.getAttribute('data-i18n'));
+      if (v !== '') el.innerHTML = v;
+    });
+    document.querySelectorAll('[data-i18n-aria]').forEach(function(el){
+      var v = t(el.getAttribute('data-i18n-aria'));
+      if (v !== '') el.setAttribute('aria-label', v);
+    });
+    document.querySelectorAll('.lang').forEach(function(b){
+      var on = b.getAttribute('data-lang') === lang;
+      b.classList.toggle('is-on', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    try { localStorage.setItem('aw_concept_lang', lang); } catch(e) {}
+  }
+  document.querySelectorAll('.lang').forEach(function(b){
+    b.addEventListener('click', function(){ apply(b.getAttribute('data-lang')); });
+  });
+  var saved = null;
+  try { saved = localStorage.getItem('aw_concept_lang'); } catch(e) {}
+  if (LANGS.indexOf(saved) < 0) saved = 'ko';
+  apply(saved);
+})();
+</script>
+</body>
+</html>

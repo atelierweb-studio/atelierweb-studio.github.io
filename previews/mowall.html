@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ko" data-lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>모월 양조장 — 원주 전통주 증류·체험 (개념 시안)</title>
+<meta name="description" content="Concept preview for Mowall, a traditional liquor brewery in Wonju, Gangwon-do, with distillery tours and tastings, in six languages.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#43503F">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230F0E0B'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='13' fill='%23F5F1E8' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#F7F5EF; --bg2:#EFEBE1; --card:#FFFFFF; --ink:#15140F; --ink2:#43403A;
+    --muted:#787264; --line:rgba(21,20,15,.14); --accent:#8C5A2B; --accent2:#2E4038;
+    --tint:rgba(140,90,43,.08);
+    --serif:"New York",ui-serif,"Iowan Old Style","Palatino Linotype",Georgia,"Noto Serif KR",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Pretendard",Roboto,Arial,sans-serif;
+    --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+    --r:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+  h1,h2,h3{margin:0;font-family:var(--serif);font-weight:400;letter-spacing:-.01em}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 28px}
+  .eyebrow{font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
+  .topbar{position:fixed;inset:0 0 auto;z-index:50;background:var(--bg);background:color-mix(in srgb,var(--bg) 93%,transparent);
+    -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .topbar-in{max-width:1140px;margin:0 auto;padding:11px 28px;display:flex;align-items:center;gap:22px}
+  .brand{display:flex;flex-direction:column;line-height:1}
+  .brand strong{font-family:var(--serif);font-weight:400;font-size:20px;letter-spacing:.01em}
+  .brand i{font-style:normal;font-family:var(--mono);font-size:7.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+  .nav{display:flex;gap:18px}
+  .nav a{font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);
+    padding-bottom:3px;border-bottom:1px solid transparent}
+  .nav a:hover{color:var(--accent);border-color:var(--accent)}
+  .langs{display:flex;gap:5px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+  .langs::-webkit-scrollbar{display:none}
+  .lang{font-family:var(--mono);font-size:9.5px;border:1px solid var(--line);border-radius:99px;padding:6px 8px;
+    white-space:nowrap;color:var(--ink2);transition:.16s}
+  .lang:hover{border-color:var(--accent);color:var(--accent)}
+  .lang.is-on{background:var(--accent2);color:#fff;border-color:var(--accent2)}
+  .btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent2);color:#fff;border:1px solid var(--accent2);
+    font-family:var(--mono);font-size:9.5px;letter-spacing:.13em;text-transform:uppercase;padding:12px 18px;border-radius:99px;transition:.18s}
+  .btn:hover{background:var(--accent);border-color:var(--accent)}
+  .btn-sm{padding:9px 14px;font-size:8.5px;flex:0 0 auto}
+  .btn-ghost{background:transparent;color:var(--accent2);border-color:var(--line)}
+  .btn-ghost:hover{background:var(--accent2);color:#fff;border-color:var(--accent2)}
+
+  .hero{padding:132px 0 60px}
+  .hero-grid{display:grid;grid-template-columns:1.04fr .96fr;gap:48px;align-items:center}
+  .kicker{font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+  h1{margin-top:16px;font-size:clamp(36px,4.8vw,58px);line-height:1.05}
+  h1 em{font-style:italic;color:var(--accent)}
+  .hero p{margin:18px 0 0;font-size:15.5px;line-height:1.7;color:var(--ink2);max-width:46ch}
+  .hero-cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+  .art{position:relative;border-radius:20px;overflow:hidden;min-height:360px;border:1px solid var(--line);
+    background:linear-gradient(168deg,var(--bg2),var(--bg));
+    background-image:linear-gradient(168deg,var(--bg2),color-mix(in srgb,var(--accent) 12%,var(--bg2)))}
+  .art::before{content:"";position:absolute;width:280px;height:280px;border-radius:50%;left:-50px;top:-70px;
+    border:1px solid var(--line);border-color:color-mix(in srgb,var(--accent) 30%,transparent)}
+  .art::after{content:"";position:absolute;width:150px;height:150px;border-radius:50%;right:-30px;bottom:70px;
+    background:radial-gradient(circle at 35% 30%,#fff,transparent 70%)}
+  .art-note{position:absolute;left:22px;top:22px;font-family:var(--mono);font-size:8px;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--accent)}
+  .art-quote{position:absolute;left:22px;right:22px;top:46%;transform:translateY(-50%);font-family:var(--serif);
+    font-size:23px;line-height:1.28;color:var(--accent2);max-width:24ch}
+  .art-fact{position:absolute;left:22px;right:22px;bottom:20px;background:rgba(255,255,255,.86);border-radius:12px;
+    padding:12px 14px;font-family:var(--mono);font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);
+    box-shadow:0 12px 26px -20px rgba(21,20,15,.5)}
+  .concept{position:absolute;right:16px;top:16px;background:rgba(255,255,255,.9);border:1px solid var(--line);border-radius:99px;
+    padding:5px 10px;font-family:var(--mono);font-size:7.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+
+  .sec{padding:58px 0;border-top:1px solid var(--line)}
+  .sec-head{margin-bottom:26px;max-width:62ch}
+  h2{font-size:clamp(25px,3vw,36px);line-height:1.12;margin-top:10px}
+  .sec-head p{margin:10px 0 0;font-size:13px;line-height:1.65;color:var(--muted)}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .item{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;transition:.2s}
+  .item:hover{border-color:var(--accent);box-shadow:0 16px 30px -26px rgba(21,20,15,.5)}
+  .item .n{font-family:var(--mono);font-size:8.5px;letter-spacing:.16em;color:var(--accent)}
+  .item h3{font-size:18px;margin-top:8px;line-height:1.28}
+  .item p{margin:8px 0 0;font-size:12px;line-height:1.62;color:var(--muted)}
+
+  .visit{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+  .row{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--line);font-size:12px}
+  .row b{font-family:var(--mono);font-size:8.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:400}
+  .row span{font-family:var(--mono);font-size:10.5px;color:var(--ink2);text-align:right}
+  .blocks{margin-top:18px}
+  .block{margin-top:14px}
+  .block b{display:block;font-family:var(--mono);font-size:8px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+  .block span{display:block;margin-top:5px;font-size:12.5px;line-height:1.65;color:var(--ink2)}
+  .contact{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;align-self:start}
+  .contact h3{font-size:19px}
+  .cline{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:12px}
+  .cline:last-of-type{border-bottom:0}
+  .cline b{font-family:var(--mono);font-size:8px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:400}
+  .cline a{font-size:12px;color:var(--accent2);border-bottom:1px solid var(--line);border-bottom-color:color-mix(in srgb,var(--accent) 50%,transparent);
+    text-underline-offset:2px;word-break:break-all}
+  .contact .btn{margin-top:16px;width:100%;justify-content:center}
+
+  footer{background:var(--ink);color:#EEE9DF;padding:44px 0 26px;margin-top:14px}
+  .foot{display:grid;grid-template-columns:1.4fr .6fr;gap:26px}
+  .foot strong{font-family:var(--serif);font-weight:400;font-size:19px}
+  .foot p{margin:12px 0 0;font-size:10.5px;line-height:1.7;color:#B6AE9E;max-width:52ch}
+  .foot .credit{margin-top:14px;font-family:var(--mono);font-size:8.5px;letter-spacing:.08em;color:#D8D0C0}
+  .foot .credit a{border-bottom:1px solid rgba(216,208,192,.5)}
+  .foot-bottom{margin-top:24px;padding-top:14px;border-top:1px solid rgba(238,233,223,.16);display:flex;
+    justify-content:space-between;gap:12px;flex-wrap:wrap;font-family:var(--mono);font-size:8px;letter-spacing:.1em;
+    text-transform:uppercase;color:#9A9282}
+  .foot .concept-note{font-size:10px;line-height:1.6;color:#9A9282;max-width:60ch}
+
+  @media (max-width:960px){
+    .nav{display:none}
+    .hero{padding-top:112px}
+    .hero-grid,.visit,.grid{grid-template-columns:1fr;gap:26px}
+    .foot{grid-template-columns:1fr}
+    .topbar-in{flex-wrap:wrap;gap:10px}
+    .langs{order:3;width:100%;margin-left:0}
+    .btn-sm{margin-left:auto}
+    .art{min-height:320px}
+  }
+  @media (max-width:600px){
+    .wrap,.topbar-in{padding-left:18px;padding-right:18px}
+    .art-quote{font-size:20px}
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="#top"><strong>모월</strong><i data-i18n="brand_sub">원주 전통주 양조장</i></a>
+    <nav class="nav">
+      <a href="#offer" data-i18n="nav1">양조장</a>
+      <a href="#visit" data-i18n="nav2">방문 안내</a>
+      <a href="mailto:dreamer7651@naver.com" data-i18n="nav3">문의</a>
+    </nav>
+    <div class="langs" role="group" data-i18n-aria="lang_aria" aria-label="Language">
+      <button type="button" class="lang" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" class="lang is-on" data-lang="ko" aria-pressed="true">KO</button>
+      <button type="button" class="lang" data-lang="ja" aria-pressed="false">JA</button>
+      <button type="button" class="lang" data-lang="zh" aria-pressed="false">ZH</button>
+      <button type="button" class="lang" data-lang="es" aria-pressed="false">ES</button>
+      <button type="button" class="lang" data-lang="vi" aria-pressed="false">VI</button>
+    </div>
+    <a class="btn btn-sm" href="#visit" data-i18n="nav_cta">견학 문의</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="kicker" data-i18n="hero_kick">강원 원주 · 치악산 자락</div>
+        <h1 data-i18n="hero_title">쌀과 물, <em>그리고 시간뿐.</em></h1>
+        <p data-i18n="hero_lede">모월은 강원도 원주 판부의 전통주 양조장입니다. 원주에서 키운 쌀 '토토미'와 맑은 물, 누룩으로 빚어 상압으로 증류하고, 술은 전용 옹기에서 숙성합니다. 증류기가 술을 내리는 모습을 직접 볼 수 있습니다.</p>
+        <div class="hero-cta">
+          <a class="btn" href="#offer" data-i18n="cta1">양조장 소개</a>
+          <a class="btn btn-ghost" href="#visit" data-i18n="cta2">방문 안내</a>
+        </div>
+      </div>
+      <div class="art" aria-hidden="true">
+        <div class="concept" data-i18n="concept_badge">Concept preview · Atelier Web</div>
+        <div class="art-note" data-i18n="art_note">쌀에서 단지까지</div>
+        <div class="art-quote" data-i18n="art_quote">“60리터와 100리터의 증류기, 그리고 옹기에서의 시간.”</div>
+        <div class="art-fact" data-i18n="art_fact">양조장 견학 · 시음 · OEM/ODM</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="offer">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow" data-i18n="sec1_kick">01 — 양조장</div>
+        <h2 data-i18n="sec1_title">상압으로 증류하고, 옹기에서 숙성합니다.</h2>
+        <p data-i18n="sec1_lede">쌀과 누룩, 물만으로 담금해 상압방식으로 증류하고, 술 숙성 전용 옹기에서 익힙니다. 41도 증류식 소주부터 25도 증류주, 13도·16도 프리미엄 약주, 19도 나랑까지 이어집니다.</p>
+      </div>
+      <div class="grid">
+        <article class="item"><div class="n">i1</div><h3 data-i18n="i1_n">모월 인 · 41도</h3><p data-i18n="i1_d">500ml 증류식 소주. 제품 중 가장 도수가 높습니다.</p></article>
+        <article class="item"><div class="n">i2</div><h3 data-i18n="i2_n">모월 로 · 25도</h3><p data-i18n="i2_d">500ml 증류식 소주. 목 넘김이 부드러운 쪽입니다.</p></article>
+        <article class="item"><div class="n">i3</div><h3 data-i18n="i3_n">약주 · 13도·16도</h3><p data-i18n="i3_d">모월 연 13도, 모월 청 16도. 각 500ml 프리미엄 약주.</p></article>
+        <article class="item"><div class="n">i4</div><h3 data-i18n="i4_n">나랑 · 19도</h3><p data-i18n="i4_d">300ml, 19도의 쌀 술.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="visit">
+    <div class="wrap visit">
+      <div>
+        <div class="eyebrow" data-i18n="sec2_kick">02 — 방문 안내</div>
+        <h2 data-i18n="sec2_title">원주 판부, 둘레길 산책과 함께.</h2>
+        <div style="margin-top:18px">
+          <div class="row"><b data-i18n="h1_l">견학</b><span data-i18n="h1_v">예약제 · 단체</span></div>
+          <div class="row"><b data-i18n="h2_l">제품</b><span data-i18n="h2_v">소주 · 약주 · 쌀술</span></div>
+          <div class="row"><b data-i18n="h3_l">도매</b><span data-i18n="h3_v">OEM/ODM 문의</span></div>
+        </div>
+        <div class="blocks">
+          <div class="block"><b data-i18n="lbl_address">Address</b><span data-i18n="addr">강원도 원주시 판부면 판부신촌길 84</span></div>
+          <div class="block"><b data-i18n="lbl_getting">Getting here</b><span data-i18n="transit">원주 외곽 판부면에 있고 주변에 둘레길이 있습니다. 견학은 그날의 방문 인원에 따라 시간이 달라지므로 미리 전화로 문의해 주세요.</span></div>
+        </div>
+      </div>
+      <div class="contact">
+        <h3 data-i18n="contact_title" style="font-size:16px">Talk to us directly</h3>
+        <div style="margin-top:8px">
+          <div class="cline"><b data-i18n="lbl_email">Email</b><a href="mailto:dreamer7651@naver.com">dreamer7651@naver.com</a></div>
+          <div class="cline"><b data-i18n="lbl_phone">Phone</b><a href="tel:82337488008">033-748-8008</a></div>
+
+        </div>
+        <a class="btn" href="mailto:dreamer7651@naver.com" data-i18n="cta_email">Write an email</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <strong>모월</strong>
+        <p data-i18n="foot_tagline">원주에서 지역 쌀로 증류식 소주와 약주, 쌀술을 빚는 전통주 양조장.</p>
+        <p class="concept-note" data-i18n="concept_note">이 페이지는 Atelier Web이 제안용으로 만든 시안이며 모월의 공식 홈페이지가 아닙니다.</p>
+        <div class="credit">Concept preview prepared by Atelier Web (<a href="https://atelierweb-studio.github.io/" target="_blank" rel="noopener">atelierweb-studio.github.io</a>)</div>
+      </div>
+      <div>
+        <p style="font-family:var(--mono);font-size:8px;letter-spacing:.18em;text-transform:uppercase;color:#8E8677;margin:0" data-i18n="lbl_hours">Hours</p>
+        <p style="margin-top:8px;font-family:var(--mono);font-size:10px;line-height:1.9;color:#CBC3B3">전통주 양조장 · 견학·시음 · OEM/ODM</p>
+        <p style="margin-top:10px;font-family:var(--mono);font-size:9px;color:#8E8677" data-i18n="foot_lang">EN · KO · JA · ZH · ES · VI</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>모월 · Wonju · Gangwon-do</span>
+      <span>© 2026 Atelier Web · concept</span>
+    </div>
+  </div>
+</footer>
+
+<noscript><div style="position:fixed;left:0;right:0;bottom:0;z-index:80;background:#15140F;color:#EEE9DF;font-family:monospace;font-size:9px;padding:9px 14px;text-align:center">JavaScript is off. Open this page in Safari or Chrome for the six-language switch.</div></noscript>
+
+<script>
+window.I18N = {"en":{"lang_aria":"Language","lbl_hours":"Hours","lbl_address":"Address","lbl_getting":"Getting here","lbl_email":"Email","lbl_phone":"Phone","lbl_messenger":"Message","concept_badge":"Concept preview · Atelier Web","concept_note":"This page is an unsolicited concept preview prepared by Atelier Web. It is not the official website of 모월.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"Talk to us directly","cta_email":"Write an email","brand_sub":"Traditional liquor · Wonju","nav1":"The brewery","nav2":"Visit","nav3":"Contact","nav_cta":"Arrange a tour","hero_kick":"Wonju, Gangwon-do","hero_title":"Rice, mountain water, <em>and nothing else.</em>","hero_lede":"Mowall is a traditional liquor brewery in the hills of Wonju, Gangwon-do. Its spirits are distilled from locally grown Totomi rice, clear water and nuruk, then rested in onggi jars — and visitors can watch the stills at work.","cta1":"The brewery","cta2":"Plan a visit","art_note":"From rice to jar","art_quote":"“A 60- and a 100-litre still, and time in onggi.”","art_fact":"Distillery tour · tasting · OEM/ODM","sec1_kick":"01 — The brewery","sec1_title":"Distilled at low pressure, rested in onggi.","sec1_lede":"Mowall ferments with rice, nuruk and water only, distils under atmospheric pressure, and ages the spirit in jars made for the purpose. The range runs from a 41% soju to a 25% spirit, two premium yakju and a 19% rice liquor.","i1_n":"MoWol In · 41%","i1_d":"A 500 ml distilled soju, the strongest of the range.","i2_n":"MoWol Ro · 25%","i2_d":"A 500 ml distilled spirit, softer on the palate.","i3_n":"Yakju · 13% and 16%","i3_d":"MoWol Yeon at 13% and MoWol Cheong at 16%, both 500 ml premium yakju.","i4_n":"Narang · 19%","i4_d":"A 300 ml rice liquor at 19%.","sec2_kick":"02 — Plan a visit","sec2_title":"In Panbu, Wonju, with a trail to walk afterwards.","h1_l":"Tours","h1_v":"On request · by group","h2_l":"Products","h2_v":"Soju · yakju · rice liquor","h3_l":"Wholesale","h3_v":"OEM / ODM enquiries","addr":"84 Panbusinchon-gil, Panbu-myeon, Wonju, Gangwon-do","transit":"In Panbu-myeon on the edge of Wonju, with walking trails nearby. Call ahead to arrange a brewery tour, as the schedule follows the day's visitors.","foot_tagline":"A traditional liquor brewery in Wonju making distilled soju, yakju and rice liquor from local Totomi rice."},"ko":{"lang_aria":"언어 선택","lbl_hours":"영업시간","lbl_address":"주소","lbl_getting":"오시는 길","lbl_email":"이메일","lbl_phone":"전화","lbl_messenger":"메신저","concept_badge":"시안 미리보기 · Atelier Web","concept_note":"이 페이지는 Atelier Web이 제안용으로 만든 시안이며 모월의 공식 홈페이지가 아닙니다.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"바로 연락하기","cta_email":"이메일 보내기","brand_sub":"원주 전통주 양조장","nav1":"양조장","nav2":"방문 안내","nav3":"문의","nav_cta":"견학 문의","hero_kick":"강원 원주 · 치악산 자락","hero_title":"쌀과 물, <em>그리고 시간뿐.</em>","hero_lede":"모월은 강원도 원주 판부의 전통주 양조장입니다. 원주에서 키운 쌀 '토토미'와 맑은 물, 누룩으로 빚어 상압으로 증류하고, 술은 전용 옹기에서 숙성합니다. 증류기가 술을 내리는 모습을 직접 볼 수 있습니다.","cta1":"양조장 소개","cta2":"방문 안내","art_note":"쌀에서 단지까지","art_quote":"“60리터와 100리터의 증류기, 그리고 옹기에서의 시간.”","art_fact":"양조장 견학 · 시음 · OEM/ODM","sec1_kick":"01 — 양조장","sec1_title":"상압으로 증류하고, 옹기에서 숙성합니다.","sec1_lede":"쌀과 누룩, 물만으로 담금해 상압방식으로 증류하고, 술 숙성 전용 옹기에서 익힙니다. 41도 증류식 소주부터 25도 증류주, 13도·16도 프리미엄 약주, 19도 나랑까지 이어집니다.","i1_n":"모월 인 · 41도","i1_d":"500ml 증류식 소주. 제품 중 가장 도수가 높습니다.","i2_n":"모월 로 · 25도","i2_d":"500ml 증류식 소주. 목 넘김이 부드러운 쪽입니다.","i3_n":"약주 · 13도·16도","i3_d":"모월 연 13도, 모월 청 16도. 각 500ml 프리미엄 약주.","i4_n":"나랑 · 19도","i4_d":"300ml, 19도의 쌀 술.","sec2_kick":"02 — 방문 안내","sec2_title":"원주 판부, 둘레길 산책과 함께.","h1_l":"견학","h1_v":"예약제 · 단체","h2_l":"제품","h2_v":"소주 · 약주 · 쌀술","h3_l":"도매","h3_v":"OEM/ODM 문의","addr":"강원도 원주시 판부면 판부신촌길 84","transit":"원주 외곽 판부면에 있고 주변에 둘레길이 있습니다. 견학은 그날의 방문 인원에 따라 시간이 달라지므로 미리 전화로 문의해 주세요.","foot_tagline":"원주에서 지역 쌀로 증류식 소주와 약주, 쌀술을 빚는 전통주 양조장."},"ja":{"lang_aria":"言語","lbl_hours":"営業時間","lbl_address":"住所","lbl_getting":"アクセス","lbl_email":"メール","lbl_phone":"電話","lbl_messenger":"メッセージ","concept_badge":"コンセプトプレビュー · Atelier Web","concept_note":"このページは Atelier Web が提案用に制作したコンセプトで、모월 の公式サイトではありません。","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"直接のご連絡","cta_email":"メールを書く","brand_sub":"原州 伝統酒醸造所","nav1":"醸造所","nav2":"訪問案内","nav3":"お問い合わせ","nav_cta":"見学の相談","hero_kick":"江原道原州 · 雉岳山の麓","hero_title":"米と水、<em>そして時間だけ。</em>","hero_lede":"モウォルは江原道原州パンブの伝統酒醸造所です。原州で育てた米「トトミ」と澄んだ水、麹だけで仕込み、常圧で蒸留し、酒は専用の甕で熟成させます。蒸留器から酒が下りる様子を見学できます。","cta1":"醸造所紹介","cta2":"訪問案内","art_note":"米から壺まで","art_quote":"「60リットルと100リットルの蒸留器、そして甕の中の時間。」","art_fact":"醸造所見学 · 試飲 · OEM/ODM","sec1_kick":"01 — 醸造所","sec1_title":"常圧で蒸留し、甕で熟成します。","sec1_lede":"米と麹、水だけで仕込み、常圧方式で蒸留し、酒専用の甕で熟成させます。41度の蒸留式焼酎から25度の蒸留酒、13度・16度のプレミアム薬酒、19度のナランまで揃います。","i1_n":"モウォル・イン · 41度","i1_d":"500mlの蒸留式焼酎。ラインナップで最も度数が高い一本です。","i2_n":"モウォル・ロ · 25度","i2_d":"500mlの蒸留酒。やわらかい口当たりのほうです。","i3_n":"薬酒 · 13度・16度","i3_d":"モウォル・ヨン13度、モウォル・チョン16度。各500mlのプレミアム薬酒。","i4_n":"ナラン · 19度","i4_d":"300ml、19度の米の酒。","sec2_kick":"02 — 訪問案内","sec2_title":"原州パンブ、散策路とあわせて。","h1_l":"見学","h1_v":"予約制 · 団体","h2_l":"製品","h2_v":"焼酎 · 薬酒 · 米の酒","h3_l":"卸売","h3_v":"OEM/ODMの相談","addr":"江原道原州市パンブ面パンブシンチョンギル84","transit":"原州郊外のパンブ面にあり、周辺に散策路があります。見学はその日の訪問人数で時間が変わるため、事前にお電話でご相談ください。","foot_tagline":"原州で地域の米から蒸留式焼酎と薬酒、米の酒を造る伝統酒醸造所。"},"zh":{"lang_aria":"语言","lbl_hours":"营业时间","lbl_address":"地址","lbl_getting":"交通","lbl_email":"邮箱","lbl_phone":"电话","lbl_messenger":"消息","concept_badge":"方案预览 · Atelier Web","concept_note":"本页面是 Atelier Web 制作的概念方案，并非 모월 的官方网站。","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"直接联系","cta_email":"写邮件","brand_sub":"原州 传统酒酿造","nav1":"酒厂","nav2":"到访指南","nav3":"联系","nav_cta":"咨询参观","hero_kick":"江原道原州 · 雉岳山脚下","hero_title":"米、水，<em>和时间而已。</em>","hero_lede":"慕月是江原道原州板富的传统酒酿造厂。以当地种植的「Totomi」米、清水与曲酿造，常压蒸馏，再在专用陶瓮中陈酿。可以亲眼看到蒸馏器出酒。","cta1":"酒厂介绍","cta2":"到访指南","art_note":"从米到瓮","art_quote":"“60升与100升的蒸馏器，以及陶瓮里的时间。”","art_fact":"酒厂参观 · 品饮 · OEM/ODM","sec1_kick":"01 — 酒厂","sec1_title":"常压蒸馏，陶瓮陈酿。","sec1_lede":"只用米、曲与水发酵，以常压方式蒸馏，并在专用陶瓮中熟成。产品从41度蒸馏式烧酒，到25度蒸馏酒、13度与16度高级药酒，以及19度「Narang」米酒。","i1_n":"慕月·印 · 41度","i1_d":"500毫升蒸馏式烧酒，是全系列中度数最高的一支。","i2_n":"慕月·露 · 25度","i2_d":"500毫升蒸馏酒，口感更柔和。","i3_n":"药酒 · 13度·16度","i3_d":"慕月·缘13度、慕月·清16度，各500毫升高級药酒。","i4_n":"Narang · 19度","i4_d":"300毫升、19度的米酒。","sec2_kick":"02 — 到访指南","sec2_title":"原州板富，顺道走一段步道。","h1_l":"参观","h1_v":"需预约 · 团体","h2_l":"产品","h2_v":"烧酒 · 药酒 · 米酒","h3_l":"批发","h3_v":"OEM/ODM 咨询","addr":"江原道原州市板富面板富新村街84","transit":"位于原州郊外的板富面，周围有散步步道。参观时间随当天到访人数调整，请提前电话联系。","foot_tagline":"在原州以当地稻米酿造蒸馏式烧酒、药酒与米酒的传统酒厂。"},"es":{"lang_aria":"Idioma","lbl_hours":"Horario","lbl_address":"Dirección","lbl_getting":"Cómo llegar","lbl_email":"Correo","lbl_phone":"Teléfono","lbl_messenger":"Mensaje","concept_badge":"Vista de concepto · Atelier Web","concept_note":"Esta página es una propuesta de concepto preparada por Atelier Web. No es el sitio oficial de 모월.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"Contacto directo","cta_email":"Escribir un correo","brand_sub":"Licor tradicional · Wonju","nav1":"La destilería","nav2":"Visita","nav3":"Contacto","nav_cta":"Organizar una visita","hero_kick":"Wonju, Gangwon-do","hero_title":"Arroz, agua de montaña <em>y nada más.</em>","hero_lede":"Mowall es una destilería de licor tradicional en las montañas de Wonju, Gangwon-do. Destila con arroz Totomi de la zona, agua clara y nuruk, y deja reposar el licor en vasijas de onggi; el visitante puede ver trabajar los alambiques.","cta1":"La destilería","cta2":"Planear la visita","art_note":"Del arroz a la vasija","art_quote":"“Un alambique de 60 litros, otro de 100, y tiempo en onggi.”","art_fact":"Visita · cata · OEM/ODM","sec1_kick":"01 — La destilería","sec1_title":"Destilado a baja presión, reposado en onggi.","sec1_lede":"Mowall fermenta solo con arroz, nuruk y agua, destila a presión atmosférica y envejece el licor en vasijas hechas para ello. La gama va de un soju destilado de 41% a un destilado de 25%, dos yakju premium y un licor de arroz de 19%.","i1_n":"MoWol In · 41%","i1_d":"Soju destilado de 500 ml, el más fuerte de la gama.","i2_n":"MoWol Ro · 25%","i2_d":"Destilado de 500 ml, más suave al paladar.","i3_n":"Yakju · 13% y 16%","i3_d":"MoWol Yeon al 13% y MoWol Cheong al 16%, yakju premium de 500 ml.","i4_n":"Narang · 19%","i4_d":"Licor de arroz de 300 ml al 19%.","sec2_kick":"02 — Planear la visita","sec2_title":"En Panbu, Wonju, con un sendero para después.","h1_l":"Visitas","h1_v":"Con reserva · en grupo","h2_l":"Productos","h2_v":"Soju · yakju · licor de arroz","h3_l":"Mayoristas","h3_v":"Consultas OEM / ODM","addr":"84 Panbusinchon-gil, Panbu-myeon, Wonju, Gangwon-do","transit":"En Panbu-myeon, en las afueras de Wonju, con senderos cerca. Llame antes para organizar la visita, ya que el horario se ajusta a los visitantes del día.","foot_tagline":"Una destilería de licor tradicional en Wonju que elabora soju destilado, yakju y licor de arroz con arroz local Totomi."},"vi":{"lang_aria":"Ngôn ngữ","lbl_hours":"Giờ mở cửa","lbl_address":"Địa chỉ","lbl_getting":"Đường đi","lbl_email":"Email","lbl_phone":"Điện thoại","lbl_messenger":"Tin nhắn","concept_badge":"Bản xem trước ý tưởng · Atelier Web","concept_note":"Trang này là bản phác thảo ý tưởng do Atelier Web thực hiện, không phải website chính thức của 모월.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"Liên hệ trực tiếp","cta_email":"Gửi email","brand_sub":"Rượu truyền thống · Wonju","nav1":"Xưởng nấu","nav2":"Thăm quan","nav3":"Liên hệ","nav_cta":"Đặt lịch thăm","hero_kick":"Wonju, Gangwon","hero_title":"Gạo, nước núi, <em>và chỉ thế.</em>","hero_lede":"Mowall là nhà nấu rượu truyền thống dưới chân núi ở Wonju, Gangwon. Rượu được chưng cất từ gạo Totomi trồng tại địa phương, nước trong và men nuruk, rồi ủ trong hũ onggi; khách có thể xem nồi chưng cất hoạt động.","cta1":"Xưởng nấu","cta2":"Chuẩn bị chuyến đi","art_note":"Từ gạo đến hũ","art_quote":"“Nồi chưng 60 lít và 100 lít, và thời gian trong onggi.”","art_fact":"Thăm xưởng · nếm thử · OEM/ODM","sec1_kick":"01 — Xưởng nấu","sec1_title":"Chưng cất áp suất thường, ủ trong onggi.","sec1_lede":"Mowall lên men chỉ với gạo, nuruk và nước, chưng cất áp suất khí quyển và ủ rượu trong hũ chuyên dụng. Dòng sản phẩm từ soju chưng cất 41% đến rượu 25%, hai loại yakju cao cấp và rượu gạo 19%.","i1_n":"MoWol In · 41%","i1_d":"Soju chưng cất 500 ml, mạnh nhất trong dòng.","i2_n":"MoWol Ro · 25%","i2_d":"Rượu chưng cất 500 ml, êm hơn khi uống.","i3_n":"Yakju · 13% và 16%","i3_d":"MoWol Yeon 13% và MoWol Cheong 16%, yakju cao cấp 500 ml.","i4_n":"Narang · 19%","i4_d":"Rượu gạo 300 ml, 19%.","sec2_kick":"02 — Chuẩn bị chuyến đi","sec2_title":"Ở Panbu, Wonju, có đường đi bộ quanh đó.","h1_l":"Thăm quan","h1_v":"Theo đặt lịch · nhóm","h2_l":"Sản phẩm","h2_v":"Soju · yakju · rượu gạo","h3_l":"Bán buôn","h3_v":"Liên hệ OEM / ODM","addr":"84 Panbusinchon-gil, Panbu-myeon, Wonju, Gangwon-do","transit":"Ở Panbu-myeon, rìa Wonju, gần đó có đường đi bộ. Hãy gọi trước để sắp lịch thăm xưởng vì giờ thăm tùy số khách trong ngày.","foot_tagline":"Nhà nấu rượu truyền thống ở Wonju, làm soju chưng cất, yakju và rượu gạo từ gạo Totomi địa phương."}};
+</script>
+<script>
+(function(){
+  var dict = window.I18N || {}, LANGS = ['en','ko','ja','zh','es','vi'], current = 'ko';
+  function t(k){
+    var pack = dict[current] || dict.en || {};
+    if (pack[k] !== undefined) return pack[k];
+    return (dict.en && dict.en[k] !== undefined) ? dict.en[k] : '';
+  }
+  function apply(lang){
+    if (LANGS.indexOf(lang) < 0) lang = 'en';
+    current = lang;
+    document.documentElement.setAttribute('lang', lang === 'zh' ? 'zh-Hans' : lang);
+    document.documentElement.setAttribute('data-lang', lang);
+    document.querySelectorAll('[data-i18n]').forEach(function(el){
+      var v = t(el.getAttribute('data-i18n'));
+      if (v !== '') el.innerHTML = v;
+    });
+    document.querySelectorAll('[data-i18n-aria]').forEach(function(el){
+      var v = t(el.getAttribute('data-i18n-aria'));
+      if (v !== '') el.setAttribute('aria-label', v);
+    });
+    document.querySelectorAll('.lang').forEach(function(b){
+      var on = b.getAttribute('data-lang') === lang;
+      b.classList.toggle('is-on', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    try { localStorage.setItem('aw_concept_lang', lang); } catch(e) {}
+  }
+  document.querySelectorAll('.lang').forEach(function(b){
+    b.addEventListener('click', function(){ apply(b.getAttribute('data-lang')); });
+  });
+  var saved = null;
+  try { saved = localStorage.getItem('aw_concept_lang'); } catch(e) {}
+  if (LANGS.indexOf(saved) < 0) saved = 'ko';
+  apply(saved);
+})();
+</script>
+</body>
+</html>

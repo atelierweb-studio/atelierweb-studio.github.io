@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ko" data-lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>모담스테이 — 경주 황리단길 프라이빗 한옥 (개념 시안)</title>
+<meta name="description" content="Concept preview for Modam Stay, a private hanok stay on Hwangridan-gil in Gyeongju with two rooms and private jacuzzis, in six languages.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#7A5B3A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230F0E0B'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='13' fill='%23F5F1E8' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#F7F5EF; --bg2:#EFEBE1; --card:#FFFFFF; --ink:#15140F; --ink2:#43403A;
+    --muted:#787264; --line:rgba(21,20,15,.14); --accent:#8C5A2B; --accent2:#2E4038;
+    --tint:rgba(140,90,43,.08);
+    --serif:"New York",ui-serif,"Iowan Old Style","Palatino Linotype",Georgia,"Noto Serif KR",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Pretendard",Roboto,Arial,sans-serif;
+    --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+    --r:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+  h1,h2,h3{margin:0;font-family:var(--serif);font-weight:400;letter-spacing:-.01em}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 28px}
+  .eyebrow{font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
+  .topbar{position:fixed;inset:0 0 auto;z-index:50;background:var(--bg);background:color-mix(in srgb,var(--bg) 93%,transparent);
+    -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .topbar-in{max-width:1140px;margin:0 auto;padding:11px 28px;display:flex;align-items:center;gap:22px}
+  .brand{display:flex;flex-direction:column;line-height:1}
+  .brand strong{font-family:var(--serif);font-weight:400;font-size:20px;letter-spacing:.01em}
+  .brand i{font-style:normal;font-family:var(--mono);font-size:7.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+  .nav{display:flex;gap:18px}
+  .nav a{font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);
+    padding-bottom:3px;border-bottom:1px solid transparent}
+  .nav a:hover{color:var(--accent);border-color:var(--accent)}
+  .langs{display:flex;gap:5px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+  .langs::-webkit-scrollbar{display:none}
+  .lang{font-family:var(--mono);font-size:9.5px;border:1px solid var(--line);border-radius:99px;padding:6px 8px;
+    white-space:nowrap;color:var(--ink2);transition:.16s}
+  .lang:hover{border-color:var(--accent);color:var(--accent)}
+  .lang.is-on{background:var(--accent2);color:#fff;border-color:var(--accent2)}
+  .btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent2);color:#fff;border:1px solid var(--accent2);
+    font-family:var(--mono);font-size:9.5px;letter-spacing:.13em;text-transform:uppercase;padding:12px 18px;border-radius:99px;transition:.18s}
+  .btn:hover{background:var(--accent);border-color:var(--accent)}
+  .btn-sm{padding:9px 14px;font-size:8.5px;flex:0 0 auto}
+  .btn-ghost{background:transparent;color:var(--accent2);border-color:var(--line)}
+  .btn-ghost:hover{background:var(--accent2);color:#fff;border-color:var(--accent2)}
+
+  .hero{padding:132px 0 60px}
+  .hero-grid{display:grid;grid-template-columns:1.04fr .96fr;gap:48px;align-items:center}
+  .kicker{font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+  h1{margin-top:16px;font-size:clamp(36px,4.8vw,58px);line-height:1.05}
+  h1 em{font-style:italic;color:var(--accent)}
+  .hero p{margin:18px 0 0;font-size:15.5px;line-height:1.7;color:var(--ink2);max-width:46ch}
+  .hero-cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+  .art{position:relative;border-radius:20px;overflow:hidden;min-height:360px;border:1px solid var(--line);
+    background:linear-gradient(168deg,var(--bg2),var(--bg));
+    background-image:linear-gradient(168deg,var(--bg2),color-mix(in srgb,var(--accent) 12%,var(--bg2)))}
+  .art::before{content:"";position:absolute;width:280px;height:280px;border-radius:50%;left:-50px;top:-70px;
+    border:1px solid var(--line);border-color:color-mix(in srgb,var(--accent) 30%,transparent)}
+  .art::after{content:"";position:absolute;width:150px;height:150px;border-radius:50%;right:-30px;bottom:70px;
+    background:radial-gradient(circle at 35% 30%,#fff,transparent 70%)}
+  .art-note{position:absolute;left:22px;top:22px;font-family:var(--mono);font-size:8px;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--accent)}
+  .art-quote{position:absolute;left:22px;right:22px;top:46%;transform:translateY(-50%);font-family:var(--serif);
+    font-size:23px;line-height:1.28;color:var(--accent2);max-width:24ch}
+  .art-fact{position:absolute;left:22px;right:22px;bottom:20px;background:rgba(255,255,255,.86);border-radius:12px;
+    padding:12px 14px;font-family:var(--mono);font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);
+    box-shadow:0 12px 26px -20px rgba(21,20,15,.5)}
+  .concept{position:absolute;right:16px;top:16px;background:rgba(255,255,255,.9);border:1px solid var(--line);border-radius:99px;
+    padding:5px 10px;font-family:var(--mono);font-size:7.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+
+  .sec{padding:58px 0;border-top:1px solid var(--line)}
+  .sec-head{margin-bottom:26px;max-width:62ch}
+  h2{font-size:clamp(25px,3vw,36px);line-height:1.12;margin-top:10px}
+  .sec-head p{margin:10px 0 0;font-size:13px;line-height:1.65;color:var(--muted)}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .item{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;transition:.2s}
+  .item:hover{border-color:var(--accent);box-shadow:0 16px 30px -26px rgba(21,20,15,.5)}
+  .item .n{font-family:var(--mono);font-size:8.5px;letter-spacing:.16em;color:var(--accent)}
+  .item h3{font-size:18px;margin-top:8px;line-height:1.28}
+  .item p{margin:8px 0 0;font-size:12px;line-height:1.62;color:var(--muted)}
+
+  .visit{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+  .row{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--line);font-size:12px}
+  .row b{font-family:var(--mono);font-size:8.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:400}
+  .row span{font-family:var(--mono);font-size:10.5px;color:var(--ink2);text-align:right}
+  .blocks{margin-top:18px}
+  .block{margin-top:14px}
+  .block b{display:block;font-family:var(--mono);font-size:8px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+  .block span{display:block;margin-top:5px;font-size:12.5px;line-height:1.65;color:var(--ink2)}
+  .contact{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;align-self:start}
+  .contact h3{font-size:19px}
+  .cline{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:12px}
+  .cline:last-of-type{border-bottom:0}
+  .cline b{font-family:var(--mono);font-size:8px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:400}
+  .cline a{font-size:12px;color:var(--accent2);border-bottom:1px solid var(--line);border-bottom-color:color-mix(in srgb,var(--accent) 50%,transparent);
+    text-underline-offset:2px;word-break:break-all}
+  .contact .btn{margin-top:16px;width:100%;justify-content:center}
+
+  footer{background:var(--ink);color:#EEE9DF;padding:44px 0 26px;margin-top:14px}
+  .foot{display:grid;grid-template-columns:1.4fr .6fr;gap:26px}
+  .foot strong{font-family:var(--serif);font-weight:400;font-size:19px}
+  .foot p{margin:12px 0 0;font-size:10.5px;line-height:1.7;color:#B6AE9E;max-width:52ch}
+  .foot .credit{margin-top:14px;font-family:var(--mono);font-size:8.5px;letter-spacing:.08em;color:#D8D0C0}
+  .foot .credit a{border-bottom:1px solid rgba(216,208,192,.5)}
+  .foot-bottom{margin-top:24px;padding-top:14px;border-top:1px solid rgba(238,233,223,.16);display:flex;
+    justify-content:space-between;gap:12px;flex-wrap:wrap;font-family:var(--mono);font-size:8px;letter-spacing:.1em;
+    text-transform:uppercase;color:#9A9282}
+  .foot .concept-note{font-size:10px;line-height:1.6;color:#9A9282;max-width:60ch}
+
+  @media (max-width:960px){
+    .nav{display:none}
+    .hero{padding-top:112px}
+    .hero-grid,.visit,.grid{grid-template-columns:1fr;gap:26px}
+    .foot{grid-template-columns:1fr}
+    .topbar-in{flex-wrap:wrap;gap:10px}
+    .langs{order:3;width:100%;margin-left:0}
+    .btn-sm{margin-left:auto}
+    .art{min-height:320px}
+  }
+  @media (max-width:600px){
+    .wrap,.topbar-in{padding-left:18px;padding-right:18px}
+    .art-quote{font-size:20px}
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="#top"><strong>모담스테이</strong><i data-i18n="brand_sub">경주 프라이빗 한옥</i></a>
+    <nav class="nav">
+      <a href="#offer" data-i18n="nav1">객실</a>
+      <a href="#visit" data-i18n="nav2">숙박 안내</a>
+      <a href="mailto:modam_stay@naver.com" data-i18n="nav3">문의</a>
+    </nav>
+    <div class="langs" role="group" data-i18n-aria="lang_aria" aria-label="Language">
+      <button type="button" class="lang" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" class="lang is-on" data-lang="ko" aria-pressed="true">KO</button>
+      <button type="button" class="lang" data-lang="ja" aria-pressed="false">JA</button>
+      <button type="button" class="lang" data-lang="zh" aria-pressed="false">ZH</button>
+      <button type="button" class="lang" data-lang="es" aria-pressed="false">ES</button>
+      <button type="button" class="lang" data-lang="vi" aria-pressed="false">VI</button>
+    </div>
+    <a class="btn btn-sm" href="#visit" data-i18n="nav_cta">예약 문의</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="kicker" data-i18n="hero_kick">황리단길 · 대릉원을 마주한 자리</div>
+        <h1 data-i18n="hero_title">온전한 한옥 한 채를, <em>대릉원 바로 곁에서.</em></h1>
+        <p data-i18n="hero_lede">모담은 경주 황리단길의 프라이빗 한옥 스테이입니다. 객실 두 곳을 한 팀씩만 받고, 두 객실 모두 자쿠지가 있습니다. 문을 나서면 대릉원과 황리단길이 걷는 거리에 있습니다.</p>
+        <div class="hero-cta">
+          <a class="btn" href="#offer" data-i18n="cta1">객실 보기</a>
+          <a class="btn btn-ghost" href="#visit" data-i18n="cta2">숙박 안내</a>
+        </div>
+      </div>
+      <div class="art" aria-hidden="true">
+        <div class="concept" data-i18n="concept_badge">Concept preview · Atelier Web</div>
+        <div class="art-note" data-i18n="art_note">한 객실, 한 팀</div>
+        <div class="art-quote" data-i18n="art_quote">“문 밖은 황리단길, 창 너머는 대릉원의 고요.”</div>
+        <div class="art-fact" data-i18n="art_fact">객실 2 · 2–6인 · 프라이빗 자쿠지</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="offer">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow" data-i18n="sec1_kick">01 — 객실</div>
+        <h2 data-i18n="sec1_title">1층 모정, 2층 모란.</h2>
+        <p data-i18n="sec1_lede">각 객실은 한 팀만 사용합니다. 1층 모정은 킹베드와 작은 마당을 갖춘 2–6인 공간이고, 2층 모란은 퀸베드와 대릉원을 바라보는 테라스를 갖춘 2–4인 공간입니다.</p>
+      </div>
+      <div class="grid">
+        <article class="item"><div class="n">i1</div><h3 data-i18n="i1_n">모정 · 1F</h3><p data-i18n="i1_d">2–6인, 킹베드, 작은 마당과 자쿠지. 2인 초과 시 추가 침구를 드립니다.</p></article>
+        <article class="item"><div class="n">i2</div><h3 data-i18n="i2_n">모란 · 2F</h3><p data-i18n="i2_d">2–4인, 퀸베드, 자쿠지, 그리고 대릉원을 마주한 테라스.</p></article>
+        <article class="item"><div class="n">i3</div><h3 data-i18n="i3_n">한 팀만 쓰는 자쿠지</h3><p data-i18n="i3_d">객실마다 자쿠지가 따로 있습니다. 1회 30분 이내를 권하며, 아동은 보호자와 함께 이용합니다.</p></article>
+        <article class="item"><div class="n">i4</div><h3 data-i18n="i4_n">비대면 체크인</h3><p data-i18n="i4_d">체크인 15:00, 체크아웃 11:00, 프런트 없이 입실합니다. 문의 응대는 09:00–21:00입니다.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="visit">
+    <div class="wrap visit">
+      <div>
+        <div class="eyebrow" data-i18n="sec2_kick">02 — 숙박 안내</div>
+        <h2 data-i18n="sec2_title">대릉원과 황리단길, 버스터미널까지 걸어서.</h2>
+        <div style="margin-top:18px">
+          <div class="row"><b data-i18n="h1_l">체크인</b><span data-i18n="h1_v">15:00 · 비대면</span></div>
+          <div class="row"><b data-i18n="h2_l">체크아웃</b><span data-i18n="h2_v">11:00</span></div>
+          <div class="row"><b data-i18n="h3_l">문의</b><span data-i18n="h3_v">09:00–21:00 · 010-9996-4884</span></div>
+        </div>
+        <div class="blocks">
+          <div class="block"><b data-i18n="lbl_address">Address</b><span data-i18n="addr">경상북도 경주시 손효자길 18</span></div>
+          <div class="block"><b data-i18n="lbl_getting">Getting here</b><span data-i18n="transit">경주 시외버스터미널에서 도보 약 12분. 대릉원 돌담길에 무료 주차하거나 인근 쪽샘지구 공영주차장(유료)을 이용하시면 됩니다.</span></div>
+        </div>
+      </div>
+      <div class="contact">
+        <h3 data-i18n="contact_title" style="font-size:16px">Talk to us directly</h3>
+        <div style="margin-top:8px">
+          <div class="cline"><b data-i18n="lbl_email">Email</b><a href="mailto:modam_stay@naver.com">modam_stay@naver.com</a></div>
+          <div class="cline"><b data-i18n="lbl_phone">Phone</b><a href="tel:01099964884">010-9996-4884</a></div>
+
+        </div>
+        <a class="btn" href="mailto:modam_stay@naver.com" data-i18n="cta_email">Write an email</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <strong>모담스테이</strong>
+        <p data-i18n="foot_tagline">황리단길의 프라이빗 한옥 — 객실 두 곳, 각각의 자쿠지, 한 번에 한 팀.</p>
+        <p class="concept-note" data-i18n="concept_note">이 페이지는 Atelier Web이 제안용으로 만든 시안이며 모담스테이의 공식 홈페이지가 아닙니다.</p>
+        <div class="credit">Concept preview prepared by Atelier Web (<a href="https://atelierweb-studio.github.io/" target="_blank" rel="noopener">atelierweb-studio.github.io</a>)</div>
+      </div>
+      <div>
+        <p style="font-family:var(--mono);font-size:8px;letter-spacing:.18em;text-transform:uppercase;color:#8E8677;margin:0" data-i18n="lbl_hours">Hours</p>
+        <p style="margin-top:8px;font-family:var(--mono);font-size:10px;line-height:1.9;color:#CBC3B3">객실 2 · 모정 2–6인 · 모란 2–4인</p>
+        <p style="margin-top:10px;font-family:var(--mono);font-size:9px;color:#8E8677" data-i18n="foot_lang">EN · KO · JA · ZH · ES · VI</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>모담스테이 · Gyeongju · Hwangridan-gil</span>
+      <span>© 2026 Atelier Web · concept</span>
+    </div>
+  </div>
+</footer>
+
+<noscript><div style="position:fixed;left:0;right:0;bottom:0;z-index:80;background:#15140F;color:#EEE9DF;font-family:monospace;font-size:9px;padding:9px 14px;text-align:center">JavaScript is off. Open this page in Safari or Chrome for the six-language switch.</div></noscript>
+
+<script>
+window.I18N = {"en":{"lang_aria":"Language","lbl_hours":"Hours","lbl_address":"Address","lbl_getting":"Getting here","lbl_email":"Email","lbl_phone":"Phone","lbl_messenger":"Message","concept_badge":"Concept preview · Atelier Web","concept_note":"This page is an unsolicited concept preview prepared by Atelier Web. It is not the official website of 모담스테이.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"Talk to us directly","cta_email":"Write an email","brand_sub":"Private hanok · Gyeongju","nav1":"The rooms","nav2":"Stay & arrival","nav3":"Contact","nav_cta":"Ask about dates","hero_kick":"Hwangridan-gil · facing Daereungwon","hero_title":"A hanok of your own, <em>a step from Daereungwon.</em>","hero_lede":"Modam is a private hanok stay on Hwangridan-gil in Gyeongju. Two rooms are let one at a time, each with its own jacuzzi, and the royal tombs of Daereungwon are a short walk from the gate.","cta1":"See the rooms","cta2":"Stay and arrival","art_note":"One room, one group","art_quote":"“Outside the gate, Hwangridan-gil; past the window, the quiet of Daereungwon.”","art_fact":"2 rooms · 2–6 guests · private jacuzzi","sec1_kick":"01 — The rooms","sec1_title":"Mojeong downstairs, Moran under the roof.","sec1_lede":"Each room is used by one group only. Mojeong on the first floor takes two to six guests with a king bed and a small yard. Moran on the second floor takes two to four, with a queen bed and a terrace over Daereungwon.","i1_n":"Mojeong · 1F","i1_d":"Two to six guests, a king bed, a small yard and a jacuzzi. Extra bedding is provided beyond two guests.","i2_n":"Moran · 2F","i2_d":"Two to four guests, a queen bed, a jacuzzi and a terrace looking across to Daereungwon.","i3_n":"A jacuzzi for your group","i3_d":"Each room has its own jacuzzi. A soak of about 30 minutes is recommended, and children stay with a guardian.","i4_n":"Self check-in","i4_d":"Check-in from 15:00, check-out 11:00, no front desk. The host answers enquiries 09:00–21:00.","sec2_kick":"02 — Stay and arrival","sec2_title":"Walk to Daereungwon, Hwangridan-gil and the bus terminal.","h1_l":"Check-in","h1_v":"15:00 · self check-in","h2_l":"Check-out","h2_v":"11:00","h3_l":"Enquiries","h3_v":"09:00–21:00 · 010-9996-4884","addr":"18 Sonhyoja-gil, Gyeongju, Gyeongsangbuk-do","transit":"About 12 minutes on foot from Gyeongju Intercity Bus Terminal. Park free along the Daereungwon stone wall, or use the paid Jjoksaem public car park nearby.","foot_tagline":"A private hanok on Hwangridan-gil — two rooms, each with its own jacuzzi, one group at a time."},"ko":{"lang_aria":"언어 선택","lbl_hours":"영업시간","lbl_address":"주소","lbl_getting":"오시는 길","lbl_email":"이메일","lbl_phone":"전화","lbl_messenger":"메신저","concept_badge":"시안 미리보기 · Atelier Web","concept_note":"이 페이지는 Atelier Web이 제안용으로 만든 시안이며 모담스테이의 공식 홈페이지가 아닙니다.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"바로 연락하기","cta_email":"이메일 보내기","brand_sub":"경주 프라이빗 한옥","nav1":"객실","nav2":"숙박 안내","nav3":"문의","nav_cta":"예약 문의","hero_kick":"황리단길 · 대릉원을 마주한 자리","hero_title":"온전한 한옥 한 채를, <em>대릉원 바로 곁에서.</em>","hero_lede":"모담은 경주 황리단길의 프라이빗 한옥 스테이입니다. 객실 두 곳을 한 팀씩만 받고, 두 객실 모두 자쿠지가 있습니다. 문을 나서면 대릉원과 황리단길이 걷는 거리에 있습니다.","cta1":"객실 보기","cta2":"숙박 안내","art_note":"한 객실, 한 팀","art_quote":"“문 밖은 황리단길, 창 너머는 대릉원의 고요.”","art_fact":"객실 2 · 2–6인 · 프라이빗 자쿠지","sec1_kick":"01 — 객실","sec1_title":"1층 모정, 2층 모란.","sec1_lede":"각 객실은 한 팀만 사용합니다. 1층 모정은 킹베드와 작은 마당을 갖춘 2–6인 공간이고, 2층 모란은 퀸베드와 대릉원을 바라보는 테라스를 갖춘 2–4인 공간입니다.","i1_n":"모정 · 1F","i1_d":"2–6인, 킹베드, 작은 마당과 자쿠지. 2인 초과 시 추가 침구를 드립니다.","i2_n":"모란 · 2F","i2_d":"2–4인, 퀸베드, 자쿠지, 그리고 대릉원을 마주한 테라스.","i3_n":"한 팀만 쓰는 자쿠지","i3_d":"객실마다 자쿠지가 따로 있습니다. 1회 30분 이내를 권하며, 아동은 보호자와 함께 이용합니다.","i4_n":"비대면 체크인","i4_d":"체크인 15:00, 체크아웃 11:00, 프런트 없이 입실합니다. 문의 응대는 09:00–21:00입니다.","sec2_kick":"02 — 숙박 안내","sec2_title":"대릉원과 황리단길, 버스터미널까지 걸어서.","h1_l":"체크인","h1_v":"15:00 · 비대면","h2_l":"체크아웃","h2_v":"11:00","h3_l":"문의","h3_v":"09:00–21:00 · 010-9996-4884","addr":"경상북도 경주시 손효자길 18","transit":"경주 시외버스터미널에서 도보 약 12분. 대릉원 돌담길에 무료 주차하거나 인근 쪽샘지구 공영주차장(유료)을 이용하시면 됩니다.","foot_tagline":"황리단길의 프라이빗 한옥 — 객실 두 곳, 각각의 자쿠지, 한 번에 한 팀."},"ja":{"lang_aria":"言語","lbl_hours":"営業時間","lbl_address":"住所","lbl_getting":"アクセス","lbl_email":"メール","lbl_phone":"電話","lbl_messenger":"メッセージ","concept_badge":"コンセプトプレビュー · Atelier Web","concept_note":"このページは Atelier Web が提案用に制作したコンセプトで、모담스테이 の公式サイトではありません。","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"直接のご連絡","cta_email":"メールを書く","brand_sub":"慶州 プライベート韓屋","nav1":"客室","nav2":"ご宿泊案内","nav3":"お問い合わせ","nav_cta":"空室を問い合わせる","hero_kick":"ファンリダンキル · 大陵苑の前に","hero_title":"一棟まるごとの韓屋を、<em>大陵苑のすぐそばで。</em>","hero_lede":"モダムステイは慶州ファンリダンキルのプライベート韓屋ステイです。2つの客室を1組ずつご案内し、どちらにも専用のジャグジーがあります。門を出れば大陵苑とファンリダンキルは徒歩圏内です。","cta1":"客室を見る","cta2":"ご宿泊案内","art_note":"1室に1組","art_quote":"「門の外はファンリダンキル、窓の向こうは大陵苑の静けさ。」","art_fact":"客室2 · 2〜6名 · 専用ジャグジー","sec1_kick":"01 — 客室","sec1_title":"1階にモジョン、2階にモラン。","sec1_lede":"各客室は1組限定です。1階モジョンはキングベッドと小さな庭を備えた2〜6名様用、2階モランはクイーンベッドと大陵苑を望むテラスを備えた2〜4名様用です。","i1_n":"モジョン · 1F","i1_d":"2〜6名、キングベッド、小さな庭とジャグジー。3名以上には追加寝具をご用意します。","i2_n":"モラン · 2F","i2_d":"2〜4名、クイーンベッド、ジャグジー、大陵苑を望むテラス。","i3_n":"1組だけのジャグジー","i3_d":"客室ごとに専用ジャグジーがあります。1回30分以内をおすすめし、お子様は保護者とご一緒にご利用ください。","i4_n":"セルフチェックイン","i4_d":"チェックイン15:00、チェックアウト11:00。フロントはなく、お問い合わせは09:00〜21:00に承ります。","sec2_kick":"02 — ご宿泊案内","sec2_title":"大陵苑もファンリダンキルもバスターミナルも徒歩圏内。","h1_l":"チェックイン","h1_v":"15:00 · セルフ","h2_l":"チェックアウト","h2_v":"11:00","h3_l":"お問い合わせ","h3_v":"09:00〜21:00 · 010-9996-4884","addr":"慶尚北道慶州市ソンヒョジャギル18","transit":"慶州高速バスターミナルから徒歩約12分。大陵苑の石垣沿いに無料駐車、または近くのチョクセム地区公共駐車場（有料）をご利用ください。","foot_tagline":"ファンリダンキルのプライベート韓屋 — 2つの客室、それぞれのジャグジー、1組ずつ。"},"zh":{"lang_aria":"语言","lbl_hours":"营业时间","lbl_address":"地址","lbl_getting":"交通","lbl_email":"邮箱","lbl_phone":"电话","lbl_messenger":"消息","concept_badge":"方案预览 · Atelier Web","concept_note":"本页面是 Atelier Web 制作的概念方案，并非 모담스테이 的官方网站。","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"直接联系","cta_email":"写邮件","brand_sub":"庆州 私享韩屋","nav1":"客房","nav2":"住宿指南","nav3":"联系","nav_cta":"咨询空房","hero_kick":"皇理团街 · 正对大陵苑","hero_title":"独占一栋韩屋，<em>就在大陵苑旁。</em>","hero_lede":"摩潭是庆州皇理团街的私享韩屋民宿。两间客房每次只接待一组客人，两间都配有独立按摩浴缸。出门口步行即可到达大陵苑与皇理团街。","cta1":"查看客房","cta2":"住宿指南","art_note":"一房一组","art_quote":"“门外是皇理团街，窗外是大陵苑的宁静。”","art_fact":"2间客房 · 2–6人 · 独立按摩浴缸","sec1_kick":"01 — 客房","sec1_title":"一楼慕亭，二楼慕兰。","sec1_lede":"每间客房仅供一组客人使用。一楼慕亭配特大床与小院，可住2–6人；二楼慕兰配大床与眺望大陵苑的露台，可住2–4人。","i1_n":"慕亭 · 1F","i1_d":"2–6人，特大床，小院与按摩浴缸。超过两人时提供加铺寝具。","i2_n":"慕兰 · 2F","i2_d":"2–4人，大床，按摩浴缸，以及正对大陵苑的露台。","i3_n":"专属按摩浴缸","i3_d":"每间客房都有独立按摩浴缸。建议每次30分钟以内，儿童须由监护人陪同。","i4_n":"自助入住","i4_d":"入住15:00，退房11:00，无需前台。咨询时间为09:00–21:00。","sec2_kick":"02 — 住宿指南","sec2_title":"步行可达大陵苑、皇理团街与客运站。","h1_l":"入住","h1_v":"15:00 · 自助入住","h2_l":"退房","h2_v":"11:00","h3_l":"咨询","h3_v":"09:00–21:00 · 010-9996-4884","addr":"庆尚北道庆州市孙孝子街18","transit":"距庆州长途汽车站步行约12分钟。可在大陵苑石墙路免费停车，或使用附近瓮闾地区公共停车场（收费）。","foot_tagline":"皇理团街的私享韩屋 — 两间客房、各自的按摩浴缸，一次一组客人。"},"es":{"lang_aria":"Idioma","lbl_hours":"Horario","lbl_address":"Dirección","lbl_getting":"Cómo llegar","lbl_email":"Correo","lbl_phone":"Teléfono","lbl_messenger":"Mensaje","concept_badge":"Vista de concepto · Atelier Web","concept_note":"Esta página es una propuesta de concepto preparada por Atelier Web. No es el sitio oficial de 모담스테이.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"Contacto directo","cta_email":"Escribir un correo","brand_sub":"Hanok privado · Gyeongju","nav1":"Habitaciones","nav2":"Estancia y llegada","nav3":"Contacto","nav_cta":"Consultar fechas","hero_kick":"Hwangridan-gil · frente a Daereungwon","hero_title":"Un hanok solo para ti, <em>a un paso de Daereungwon.</em>","hero_lede":"Modam es una casa hanok privada en Hwangridan-gil, Gyeongju. Sus dos habitaciones se alquilan de una en una, cada una con su propio jacuzzi, y las tumbas reales de Daereungwon quedan a pocos pasos de la puerta.","cta1":"Ver las habitaciones","cta2":"Estancia y llegada","art_note":"Una habitación, un grupo","art_quote":"“Fuera, Hwangridan-gil; tras la ventana, la calma de Daereungwon.”","art_fact":"2 habitaciones · 2–6 personas · jacuzzi privado","sec1_kick":"01 — Las habitaciones","sec1_title":"Mojeong abajo, Moran bajo el tejado.","sec1_lede":"Cada habitación es de uso exclusivo para un grupo. Mojeong, en la planta baja, recibe de dos a seis personas con cama king y un pequeño patio. Moran, arriba, recibe de dos a cuatro con cama queen y una terraza sobre Daereungwon.","i1_n":"Mojeong · planta baja","i1_d":"De dos a seis personas, cama king, pequeño patio y jacuzzi. Se añaden camas para más de dos huéspedes.","i2_n":"Moran · planta alta","i2_d":"De dos a cuatro personas, cama queen, jacuzzi y una terraza frente a Daereungwon.","i3_n":"Jacuzzi solo para tu grupo","i3_d":"Cada habitación tiene su jacuzzi. Se recomienda un baño de unos 30 minutos; los niños entran con un adulto.","i4_n":"Entrada autónoma","i4_d":"Entrada a las 15:00, salida a las 11:00, sin recepción. El anfitrión responde de 09:00 a 21:00.","sec2_kick":"02 — Estancia y llegada","sec2_title":"Daereungwon, Hwangridan-gil y la terminal, a pie.","h1_l":"Entrada","h1_v":"15:00 · autónoma","h2_l":"Salida","h2_v":"11:00","h3_l":"Consultas","h3_v":"09:00–21:00 · 010-9996-4884","addr":"18 Sonhyoja-gil, Gyeongju, Gyeongsangbuk-do","transit":"A unos 12 minutos a pie de la terminal de autobuses interurbanos de Gyeongju. Aparcamiento gratuito junto al muro de Daereungwon o el aparcamiento público de pago de Jjoksaem, cerca.","foot_tagline":"Un hanok privado en Hwangridan-gil: dos habitaciones, cada una con su jacuzzi, un grupo a la vez."},"vi":{"lang_aria":"Ngôn ngữ","lbl_hours":"Giờ mở cửa","lbl_address":"Địa chỉ","lbl_getting":"Đường đi","lbl_email":"Email","lbl_phone":"Điện thoại","lbl_messenger":"Tin nhắn","concept_badge":"Bản xem trước ý tưởng · Atelier Web","concept_note":"Trang này là bản phác thảo ý tưởng do Atelier Web thực hiện, không phải website chính thức của 모담스테이.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"Liên hệ trực tiếp","cta_email":"Gửi email","brand_sub":"Hanok riêng · Gyeongju","nav1":"Phòng","nav2":"Lưu trú & lối vào","nav3":"Liên hệ","nav_cta":"Hỏi ngày trống","hero_kick":"Hwangridan-gil · đối diện Daereungwon","hero_title":"Một căn hanok riêng, <em>ngay cạnh Daereungwon.</em>","hero_lede":"Modam là một nhà hanok riêng trên phố Hwangridan-gil, Gyeongju. Hai phòng được cho thuê mỗi lần một nhóm, mỗi phòng có bồn jacuzzi riêng, và khu lăng mộ hoàng gia Daereungwon chỉ cách cổng vài bước chân.","cta1":"Xem các phòng","cta2":"Lưu trú & lối vào","art_note":"Một phòng, một nhóm","art_quote":"“Ngoài cổng là Hwangridan-gil, sau khung cửa là sự tĩnh lặng của Daereungwon.”","art_fact":"2 phòng · 2–6 khách · jacuzzi riêng","sec1_kick":"01 — Các phòng","sec1_title":"Mojeong tầng dưới, Moran dưới mái.","sec1_lede":"Mỗi phòng chỉ dành cho một nhóm. Mojeong ở tầng một đón hai đến sáu khách với giường king và sân nhỏ. Moran ở tầng hai đón hai đến bốn khách với giường queen và sân thượng nhìn ra Daereungwon.","i1_n":"Mojeong · tầng 1","i1_d":"Hai đến sáu khách, giường king, sân nhỏ và jacuzzi. Thêm chăn đệm khi có hơn hai khách.","i2_n":"Moran · tầng 2","i2_d":"Hai đến bốn khách, giường queen, jacuzzi và sân thượng hướng Daereungwon.","i3_n":"Jacuzzi riêng cho nhóm","i3_d":"Mỗi phòng có jacuzzi riêng. Nên ngâm khoảng 30 phút mỗi lần; trẻ em cần người lớn đi kèm.","i4_n":"Tự nhận phòng","i4_d":"Nhận phòng từ 15:00, trả phòng 11:00, không có quầy lễ tân. Chủ nhà trả lời từ 09:00 đến 21:00.","sec2_kick":"02 — Lưu trú & lối vào","sec2_title":"Đi bộ tới Daereungwon, Hwangridan-gil và bến xe.","h1_l":"Nhận phòng","h1_v":"15:00 · tự nhận phòng","h2_l":"Trả phòng","h2_v":"11:00","h3_l":"Liên hệ","h3_v":"09:00–21:00 · 010-9996-4884","addr":"18 Sonhyoja-gil, Gyeongju, Gyeongsangbuk-do","transit":"Khoảng 12 phút đi bộ từ bến xe liên tỉnh Gyeongju. Đỗ xe miễn phí dọc tường đá Daereungwon hoặc dùng bãi đỗ công cộng Jjoksaem (có phí) gần đó.","foot_tagline":"Hanok riêng trên Hwangridan-gil — hai phòng, mỗi phòng một jacuzzi, mỗi lần một nhóm."}};
+</script>
+<script>
+(function(){
+  var dict = window.I18N || {}, LANGS = ['en','ko','ja','zh','es','vi'], current = 'ko';
+  function t(k){
+    var pack = dict[current] || dict.en || {};
+    if (pack[k] !== undefined) return pack[k];
+    return (dict.en && dict.en[k] !== undefined) ? dict.en[k] : '';
+  }
+  function apply(lang){
+    if (LANGS.indexOf(lang) < 0) lang = 'en';
+    current = lang;
+    document.documentElement.setAttribute('lang', lang === 'zh' ? 'zh-Hans' : lang);
+    document.documentElement.setAttribute('data-lang', lang);
+    document.querySelectorAll('[data-i18n]').forEach(function(el){
+      var v = t(el.getAttribute('data-i18n'));
+      if (v !== '') el.innerHTML = v;
+    });
+    document.querySelectorAll('[data-i18n-aria]').forEach(function(el){
+      var v = t(el.getAttribute('data-i18n-aria'));
+      if (v !== '') el.setAttribute('aria-label', v);
+    });
+    document.querySelectorAll('.lang').forEach(function(b){
+      var on = b.getAttribute('data-lang') === lang;
+      b.classList.toggle('is-on', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    try { localStorage.setItem('aw_concept_lang', lang); } catch(e) {}
+  }
+  document.querySelectorAll('.lang').forEach(function(b){
+    b.addEventListener('click', function(){ apply(b.getAttribute('data-lang')); });
+  });
+  var saved = null;
+  try { saved = localStorage.getItem('aw_concept_lang'); } catch(e) {}
+  if (LANGS.indexOf(saved) < 0) saved = 'ko';
+  apply(saved);
+})();
+</script>
+</body>
+</html>

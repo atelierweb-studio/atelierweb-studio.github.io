@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ko" data-lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>오복식품 — 부산 장류·소스 제조 OEM (개념 시안)</title>
+<meta name="description" content="Concept preview for OBOK FOODS, a Busan soy sauce, doenjang and gochujang maker since 1952, with OEM and export enquiries, in six languages.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#5A3B22">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230F0E0B'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='13' fill='%23F5F1E8' text-anchor='middle'%3EO%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#F7F5EF; --bg2:#EFEBE1; --card:#FFFFFF; --ink:#15140F; --ink2:#43403A;
+    --muted:#787264; --line:rgba(21,20,15,.14); --accent:#8C5A2B; --accent2:#2E4038;
+    --tint:rgba(140,90,43,.08);
+    --serif:"New York",ui-serif,"Iowan Old Style","Palatino Linotype",Georgia,"Noto Serif KR",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Pretendard",Roboto,Arial,sans-serif;
+    --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+    --r:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+  h1,h2,h3{margin:0;font-family:var(--serif);font-weight:400;letter-spacing:-.01em}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 28px}
+  .eyebrow{font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
+  .topbar{position:fixed;inset:0 0 auto;z-index:50;background:var(--bg);background:color-mix(in srgb,var(--bg) 93%,transparent);
+    -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .topbar-in{max-width:1140px;margin:0 auto;padding:11px 28px;display:flex;align-items:center;gap:22px}
+  .brand{display:flex;flex-direction:column;line-height:1}
+  .brand strong{font-family:var(--serif);font-weight:400;font-size:20px;letter-spacing:.01em}
+  .brand i{font-style:normal;font-family:var(--mono);font-size:7.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+  .nav{display:flex;gap:18px}
+  .nav a{font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);
+    padding-bottom:3px;border-bottom:1px solid transparent}
+  .nav a:hover{color:var(--accent);border-color:var(--accent)}
+  .langs{display:flex;gap:5px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+  .langs::-webkit-scrollbar{display:none}
+  .lang{font-family:var(--mono);font-size:9.5px;border:1px solid var(--line);border-radius:99px;padding:6px 8px;
+    white-space:nowrap;color:var(--ink2);transition:.16s}
+  .lang:hover{border-color:var(--accent);color:var(--accent)}
+  .lang.is-on{background:var(--accent2);color:#fff;border-color:var(--accent2)}
+  .btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent2);color:#fff;border:1px solid var(--accent2);
+    font-family:var(--mono);font-size:9.5px;letter-spacing:.13em;text-transform:uppercase;padding:12px 18px;border-radius:99px;transition:.18s}
+  .btn:hover{background:var(--accent);border-color:var(--accent)}
+  .btn-sm{padding:9px 14px;font-size:8.5px;flex:0 0 auto}
+  .btn-ghost{background:transparent;color:var(--accent2);border-color:var(--line)}
+  .btn-ghost:hover{background:var(--accent2);color:#fff;border-color:var(--accent2)}
+
+  .hero{padding:132px 0 60px}
+  .hero-grid{display:grid;grid-template-columns:1.04fr .96fr;gap:48px;align-items:center}
+  .kicker{font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+  h1{margin-top:16px;font-size:clamp(36px,4.8vw,58px);line-height:1.05}
+  h1 em{font-style:italic;color:var(--accent)}
+  .hero p{margin:18px 0 0;font-size:15.5px;line-height:1.7;color:var(--ink2);max-width:46ch}
+  .hero-cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+  .art{position:relative;border-radius:20px;overflow:hidden;min-height:360px;border:1px solid var(--line);
+    background:linear-gradient(168deg,var(--bg2),var(--bg));
+    background-image:linear-gradient(168deg,var(--bg2),color-mix(in srgb,var(--accent) 12%,var(--bg2)))}
+  .art::before{content:"";position:absolute;width:280px;height:280px;border-radius:50%;left:-50px;top:-70px;
+    border:1px solid var(--line);border-color:color-mix(in srgb,var(--accent) 30%,transparent)}
+  .art::after{content:"";position:absolute;width:150px;height:150px;border-radius:50%;right:-30px;bottom:70px;
+    background:radial-gradient(circle at 35% 30%,#fff,transparent 70%)}
+  .art-note{position:absolute;left:22px;top:22px;font-family:var(--mono);font-size:8px;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--accent)}
+  .art-quote{position:absolute;left:22px;right:22px;top:46%;transform:translateY(-50%);font-family:var(--serif);
+    font-size:23px;line-height:1.28;color:var(--accent2);max-width:24ch}
+  .art-fact{position:absolute;left:22px;right:22px;bottom:20px;background:rgba(255,255,255,.86);border-radius:12px;
+    padding:12px 14px;font-family:var(--mono);font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);
+    box-shadow:0 12px 26px -20px rgba(21,20,15,.5)}
+  .concept{position:absolute;right:16px;top:16px;background:rgba(255,255,255,.9);border:1px solid var(--line);border-radius:99px;
+    padding:5px 10px;font-family:var(--mono);font-size:7.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+
+  .sec{padding:58px 0;border-top:1px solid var(--line)}
+  .sec-head{margin-bottom:26px;max-width:62ch}
+  h2{font-size:clamp(25px,3vw,36px);line-height:1.12;margin-top:10px}
+  .sec-head p{margin:10px 0 0;font-size:13px;line-height:1.65;color:var(--muted)}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .item{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;transition:.2s}
+  .item:hover{border-color:var(--accent);box-shadow:0 16px 30px -26px rgba(21,20,15,.5)}
+  .item .n{font-family:var(--mono);font-size:8.5px;letter-spacing:.16em;color:var(--accent)}
+  .item h3{font-size:18px;margin-top:8px;line-height:1.28}
+  .item p{margin:8px 0 0;font-size:12px;line-height:1.62;color:var(--muted)}
+
+  .visit{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+  .row{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--line);font-size:12px}
+  .row b{font-family:var(--mono);font-size:8.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:400}
+  .row span{font-family:var(--mono);font-size:10.5px;color:var(--ink2);text-align:right}
+  .blocks{margin-top:18px}
+  .block{margin-top:14px}
+  .block b{display:block;font-family:var(--mono);font-size:8px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+  .block span{display:block;margin-top:5px;font-size:12.5px;line-height:1.65;color:var(--ink2)}
+  .contact{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;align-self:start}
+  .contact h3{font-size:19px}
+  .cline{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:12px}
+  .cline:last-of-type{border-bottom:0}
+  .cline b{font-family:var(--mono);font-size:8px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:400}
+  .cline a{font-size:12px;color:var(--accent2);border-bottom:1px solid var(--line);border-bottom-color:color-mix(in srgb,var(--accent) 50%,transparent);
+    text-underline-offset:2px;word-break:break-all}
+  .contact .btn{margin-top:16px;width:100%;justify-content:center}
+
+  footer{background:var(--ink);color:#EEE9DF;padding:44px 0 26px;margin-top:14px}
+  .foot{display:grid;grid-template-columns:1.4fr .6fr;gap:26px}
+  .foot strong{font-family:var(--serif);font-weight:400;font-size:19px}
+  .foot p{margin:12px 0 0;font-size:10.5px;line-height:1.7;color:#B6AE9E;max-width:52ch}
+  .foot .credit{margin-top:14px;font-family:var(--mono);font-size:8.5px;letter-spacing:.08em;color:#D8D0C0}
+  .foot .credit a{border-bottom:1px solid rgba(216,208,192,.5)}
+  .foot-bottom{margin-top:24px;padding-top:14px;border-top:1px solid rgba(238,233,223,.16);display:flex;
+    justify-content:space-between;gap:12px;flex-wrap:wrap;font-family:var(--mono);font-size:8px;letter-spacing:.1em;
+    text-transform:uppercase;color:#9A9282}
+  .foot .concept-note{font-size:10px;line-height:1.6;color:#9A9282;max-width:60ch}
+
+  @media (max-width:960px){
+    .nav{display:none}
+    .hero{padding-top:112px}
+    .hero-grid,.visit,.grid{grid-template-columns:1fr;gap:26px}
+    .foot{grid-template-columns:1fr}
+    .topbar-in{flex-wrap:wrap;gap:10px}
+    .langs{order:3;width:100%;margin-left:0}
+    .btn-sm{margin-left:auto}
+    .art{min-height:320px}
+  }
+  @media (max-width:600px){
+    .wrap,.topbar-in{padding-left:18px;padding-right:18px}
+    .art-quote{font-size:20px}
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="#top"><strong>오복식품</strong><i data-i18n="brand_sub">1952년부터 · 부산 장류</i></a>
+    <nav class="nav">
+      <a href="#offer" data-i18n="nav1">제품</a>
+      <a href="#visit" data-i18n="nav2">OEM·수출</a>
+      <a href="mailto:sjnoh@obok.co.kr" data-i18n="nav3">문의</a>
+    </nav>
+    <div class="langs" role="group" data-i18n-aria="lang_aria" aria-label="Language">
+      <button type="button" class="lang" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" class="lang is-on" data-lang="ko" aria-pressed="true">KO</button>
+      <button type="button" class="lang" data-lang="ja" aria-pressed="false">JA</button>
+      <button type="button" class="lang" data-lang="zh" aria-pressed="false">ZH</button>
+      <button type="button" class="lang" data-lang="es" aria-pressed="false">ES</button>
+      <button type="button" class="lang" data-lang="vi" aria-pressed="false">VI</button>
+    </div>
+    <a class="btn btn-sm" href="#visit" data-i18n="nav_cta">수출 문의</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="kicker" data-i18n="hero_kick">부산 · 1952년부터</div>
+        <h1 data-i18n="hero_title">70년을 이어온 <em>한국식 발효.</em></h1>
+        <p data-i18n="hero_lede">오복식품은 1952년부터 부산에서 간장과 된장, 고추장, 소스를 만들어 왔습니다. 지금은 식품기업과 외식업체, 유통사, 학교급식에 납품하고, 해외 바이어를 위한 OEM·PB 생산도 함께 합니다.</p>
+        <div class="hero-cta">
+          <a class="btn" href="#offer" data-i18n="cta1">제품 보기</a>
+          <a class="btn btn-ghost" href="#visit" data-i18n="cta2">OEM과 수출</a>
+        </div>
+      </div>
+      <div class="art" aria-hidden="true">
+        <div class="concept" data-i18n="concept_badge">Concept preview · Atelier Web</div>
+        <div class="art-note" data-i18n="art_note">부산에서 빚는 장</div>
+        <div class="art-quote" data-i18n="art_quote">“콩과 소금, 그리고 시간. 70년 동안 같은 세 가지였습니다.”</div>
+        <div class="art-fact" data-i18n="art_fact">1952년 설립 · HACCP · OEM/PB</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="offer">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow" data-i18n="sec1_kick">01 — 제품</div>
+        <h2 data-i18n="sec1_title">간장을 중심에, 된장과 고추장, 소스까지.</h2>
+        <p data-i18n="sec1_lede">황가 오복양조 간장에서 국간장, 재래식 된장, 우리밀 고추장, 짜장용 춘장, 양념쌈장까지 이어집니다. 외식업체와 제조사를 위해 14kg·15L 대용량도 생산합니다.</p>
+      </div>
+      <div class="grid">
+        <article class="item"><div class="n">i1</div><h3 data-i18n="i1_n">간장</h3><p data-i18n="i1_d">대표 제품인 황가 오복양조 간장과 국과 찌개용 국간장.</p></article>
+        <article class="item"><div class="n">i2</div><h3 data-i18n="i2_n">된장</h3><p data-i18n="i2_d">우리콩으로 담근 재래식 된장. 소매용과 14kg 업소용이 있습니다.</p></article>
+        <article class="item"><div class="n">i3</div><h3 data-i18n="i3_n">고추장·춘장</h3><p data-i18n="i3_d">우리밀과 고춧가루로 만든 고추장, 짜장 요리에 쓰는 춘장.</p></article>
+        <article class="item"><div class="n">i4</div><h3 data-i18n="i4_n">양념쌈장·소스</h3><p data-i18n="i4_d">고기와 채소에 어울리는 양념쌈장과 외식용 소스.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="visit">
+    <div class="wrap visit">
+      <div>
+        <div class="eyebrow" data-i18n="sec2_kick">02 — OEM과 수출</div>
+        <h2 data-i18n="sec2_title">레시피부터 라벨, 포장, 규격서까지 함께.</h2>
+        <div style="margin-top:18px">
+          <div class="row"><b data-i18n="h1_l">설립</b><span data-i18n="h1_v">1952 · 부산</span></div>
+          <div class="row"><b data-i18n="h2_l">인증</b><span data-i18n="h2_v">HACCP · 7개 품목</span></div>
+          <div class="row"><b data-i18n="h3_l">공급</b><span data-i18n="h3_v">OEM/PB · 14kg · 15L</span></div>
+        </div>
+        <div class="blocks">
+          <div class="block"><b data-i18n="lbl_address">Address</b><span data-i18n="addr">부산광역시 사하구 을숙도대로 867 (감천동) · 우 49446</span></div>
+          <div class="block"><b data-i18n="lbl_getting">Getting here</b><span data-i18n="transit">공장은 부산 서쪽 사하구에 있습니다. 수출 문의는 한국 업무 시간에 이메일과 전화로 답변드립니다.</span></div>
+        </div>
+      </div>
+      <div class="contact">
+        <h3 data-i18n="contact_title" style="font-size:16px">Talk to us directly</h3>
+        <div style="margin-top:8px">
+          <div class="cline"><b data-i18n="lbl_email">Email</b><a href="mailto:sjnoh@obok.co.kr">sjnoh@obok.co.kr</a></div>
+          <div class="cline"><b data-i18n="lbl_phone">Phone</b><a href="tel:82512058911">+82-51-205-8911</a></div>
+
+        </div>
+        <a class="btn" href="mailto:sjnoh@obok.co.kr" data-i18n="cta_email">Write an email</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <strong>오복식품</strong>
+        <p data-i18n="foot_tagline">1952년부터 부산에서 간장과 된장, 고추장을 만드는 회사. 해외 바이어를 위한 OEM·PB 생산.</p>
+        <p class="concept-note" data-i18n="concept_note">이 페이지는 Atelier Web이 제안용으로 만든 시안이며 오복식품의 공식 홈페이지가 아닙니다.</p>
+        <div class="credit">Concept preview prepared by Atelier Web (<a href="https://atelierweb-studio.github.io/" target="_blank" rel="noopener">atelierweb-studio.github.io</a>)</div>
+      </div>
+      <div>
+        <p style="font-family:var(--mono);font-size:8px;letter-spacing:.18em;text-transform:uppercase;color:#8E8677;margin:0" data-i18n="lbl_hours">Hours</p>
+        <p style="margin-top:8px;font-family:var(--mono);font-size:10px;line-height:1.9;color:#CBC3B3">1952년 설립 · HACCP 7개 품목 · OEM/PB·수출</p>
+        <p style="margin-top:10px;font-family:var(--mono);font-size:9px;color:#8E8677" data-i18n="foot_lang">EN · KO · JA · ZH · ES · VI</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>오복식품 · Busan · Saha-gu</span>
+      <span>© 2026 Atelier Web · concept</span>
+    </div>
+  </div>
+</footer>
+
+<noscript><div style="position:fixed;left:0;right:0;bottom:0;z-index:80;background:#15140F;color:#EEE9DF;font-family:monospace;font-size:9px;padding:9px 14px;text-align:center">JavaScript is off. Open this page in Safari or Chrome for the six-language switch.</div></noscript>
+
+<script>
+window.I18N = {"en":{"lang_aria":"Language","lbl_hours":"Hours","lbl_address":"Address","lbl_getting":"Getting here","lbl_email":"Email","lbl_phone":"Phone","lbl_messenger":"Message","concept_badge":"Concept preview · Atelier Web","concept_note":"This page is an unsolicited concept preview prepared by Atelier Web. It is not the official website of 오복식품.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"Talk to us directly","cta_email":"Write an email","brand_sub":"Jang maker since 1952 · Busan","nav1":"Products","nav2":"OEM & export","nav3":"Contact","nav_cta":"Export enquiry","hero_kick":"Busan, Korea · since 1952","hero_title":"Seventy years of <em>Korean fermentation.</em>","hero_lede":"OBOK FOODS has made soy sauce, doenjang, gochujang and sauces in Busan since 1952. Today it supplies food companies, food-service operators, distributors and school kitchens, and produces under OEM and private-label programmes for buyers abroad.","cta1":"What we make","cta2":"OEM and export","art_note":"Jang, made in Busan","art_quote":"“Soy, salt and time — the same three things for seventy years.”","art_fact":"Est. 1952 · HACCP · OEM / private label","sec1_kick":"01 — Products","sec1_title":"Soy sauce at the centre, then doenjang, gochujang and sauces.","sec1_lede":"The range runs from traditional soy sauce under the Hwangga OBOK brand to guk-ganjang for soups, traditional doenjang, gochujang made with Korean wheat, chunjang for jajang, and ssamjang. Bulk packs of 14 kg and 15 L are made for food service and manufacturing.","i1_n":"Soy sauce","i1_d":"Hwangga OBOK soy sauce, our flagship, and guk-ganjang for soups and stews.","i2_n":"Doenjang","i2_d":"Traditional soybean paste made with Korean soybeans, in retail and 14 kg bulk packs.","i3_n":"Gochujang and chunjang","i3_d":"Gochujang made with Korean wheat and chilli powder; chunjang for jajang cooking.","i4_n":"Sauces and ssamjang","i4_d":"Seasoned ssamjang for meat and vegetables, and sauces for food-service use.","sec2_kick":"02 — OEM and export","sec2_title":"From recipe to label, packing and specification sheet.","h1_l":"Established","h1_v":"1952 · Busan","h2_l":"Certification","h2_v":"HACCP · 7 product groups","h3_l":"Supply","h3_v":"OEM / PB · 14 kg · 15 L","addr":"867 Eulsukdo-daero, Saha-gu, Busan 49446, Republic of Korea","transit":"The plant is in Saha-gu, in the west of Busan, and the office answers export enquiries by email and telephone during Korean business hours.","foot_tagline":"A Busan maker of soy sauce, doenjang and gochujang since 1952, producing OEM and private-label lines for export buyers."},"ko":{"lang_aria":"언어 선택","lbl_hours":"영업시간","lbl_address":"주소","lbl_getting":"오시는 길","lbl_email":"이메일","lbl_phone":"전화","lbl_messenger":"메신저","concept_badge":"시안 미리보기 · Atelier Web","concept_note":"이 페이지는 Atelier Web이 제안용으로 만든 시안이며 오복식품의 공식 홈페이지가 아닙니다.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"바로 연락하기","cta_email":"이메일 보내기","brand_sub":"1952년부터 · 부산 장류","nav1":"제품","nav2":"OEM·수출","nav3":"문의","nav_cta":"수출 문의","hero_kick":"부산 · 1952년부터","hero_title":"70년을 이어온 <em>한국식 발효.</em>","hero_lede":"오복식품은 1952년부터 부산에서 간장과 된장, 고추장, 소스를 만들어 왔습니다. 지금은 식품기업과 외식업체, 유통사, 학교급식에 납품하고, 해외 바이어를 위한 OEM·PB 생산도 함께 합니다.","cta1":"제품 보기","cta2":"OEM과 수출","art_note":"부산에서 빚는 장","art_quote":"“콩과 소금, 그리고 시간. 70년 동안 같은 세 가지였습니다.”","art_fact":"1952년 설립 · HACCP · OEM/PB","sec1_kick":"01 — 제품","sec1_title":"간장을 중심에, 된장과 고추장, 소스까지.","sec1_lede":"황가 오복양조 간장에서 국간장, 재래식 된장, 우리밀 고추장, 짜장용 춘장, 양념쌈장까지 이어집니다. 외식업체와 제조사를 위해 14kg·15L 대용량도 생산합니다.","i1_n":"간장","i1_d":"대표 제품인 황가 오복양조 간장과 국과 찌개용 국간장.","i2_n":"된장","i2_d":"우리콩으로 담근 재래식 된장. 소매용과 14kg 업소용이 있습니다.","i3_n":"고추장·춘장","i3_d":"우리밀과 고춧가루로 만든 고추장, 짜장 요리에 쓰는 춘장.","i4_n":"양념쌈장·소스","i4_d":"고기와 채소에 어울리는 양념쌈장과 외식용 소스.","sec2_kick":"02 — OEM과 수출","sec2_title":"레시피부터 라벨, 포장, 규격서까지 함께.","h1_l":"설립","h1_v":"1952 · 부산","h2_l":"인증","h2_v":"HACCP · 7개 품목","h3_l":"공급","h3_v":"OEM/PB · 14kg · 15L","addr":"부산광역시 사하구 을숙도대로 867 (감천동) · 우 49446","transit":"공장은 부산 서쪽 사하구에 있습니다. 수출 문의는 한국 업무 시간에 이메일과 전화로 답변드립니다.","foot_tagline":"1952년부터 부산에서 간장과 된장, 고추장을 만드는 회사. 해외 바이어를 위한 OEM·PB 생산."},"ja":{"lang_aria":"言語","lbl_hours":"営業時間","lbl_address":"住所","lbl_getting":"アクセス","lbl_email":"メール","lbl_phone":"電話","lbl_messenger":"メッセージ","concept_badge":"コンセプトプレビュー · Atelier Web","concept_note":"このページは Atelier Web が提案用に制作したコンセプトで、오복식품 の公式サイトではありません。","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"直接のご連絡","cta_email":"メールを書く","brand_sub":"1952年創業 · 釜山の醤","nav1":"製品","nav2":"OEM・輸出","nav3":"お問い合わせ","nav_cta":"輸出の相談","hero_kick":"韓国・釜山 · 1952年から","hero_title":"70年つないできた<em>韓国の発酵。</em>","hero_lede":"オボク食品は1952年から釜山で醤油、テンジャン、コチュジャン、ソースを作ってきました。現在は食品企業や外食企業、流通、学校給食に納入し、海外バイヤー向けのOEM・PB生産も行っています。","cta1":"製品を見る","cta2":"OEMと輸出","art_note":"釜山で仕込む醤","art_quote":"「大豆と塩、そして時間。70年間、同じ三つでした。」","art_fact":"1952年創業 · HACCP · OEM/PB","sec1_kick":"01 — 製品","sec1_title":"醤油を中心に、テンジャン、コチュジャン、ソースまで。","sec1_lede":"ファンガ・オボク醸造醤油からクッカンジャン、伝統テンジャン、韓国産小麦のコチュジャン、チャジャン用チュンジャン、ヤンニョムサムジャンまで揃います。外食・製造向けに14kg・15Lの大容量も生産します。","i1_n":"醤油","i1_d":"代表製品のファンガ・オボク醸造醤油と、スープ・チゲ用のクッカンジャン。","i2_n":"テンジャン","i2_d":"韓国産大豆で仕込んだ伝統テンジャン。小売用と14kg業務用。","i3_n":"コチュジャン・チュンジャン","i3_d":"韓国産小麦と唐辛子粉のコチュジャン、チャジャン料理用のチュンジャン。","i4_n":"サムジャン・ソース","i4_d":"肉や野菜に合うヤンニョムサムジャンと外食向けソース。","sec2_kick":"02 — OEMと輸出","sec2_title":"レシピからラベル、包装、規格書まで一緒に。","h1_l":"創業","h1_v":"1952 · 釜山","h2_l":"認証","h2_v":"HACCP · 7品目","h3_l":"供給","h3_v":"OEM/PB · 14kg · 15L","addr":"釜山広域市沙下区乙淑島大路867（甘川洞）· 49446","transit":"工場は釜山西部の沙下区にあります。輸出のご相談は韓国の営業時間にメールと電話で承ります。","foot_tagline":"1952年から釜山で醤油、テンジャン、コチュジャンを作る会社。海外バイヤー向けのOEM・PB生産。"},"zh":{"lang_aria":"语言","lbl_hours":"营业时间","lbl_address":"地址","lbl_getting":"交通","lbl_email":"邮箱","lbl_phone":"电话","lbl_messenger":"消息","concept_badge":"方案预览 · Atelier Web","concept_note":"本页面是 Atelier Web 制作的概念方案，并非 오복식품 的官方网站。","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"直接联系","cta_email":"写邮件","brand_sub":"1952年创立 · 釜山酱类","nav1":"产品","nav2":"OEM·出口","nav3":"联系","nav_cta":"出口咨询","hero_kick":"韩国釜山 · 始于1952年","hero_title":"延续七十年的<em>韩国发酵。</em>","hero_lede":"五福食品自1952年起在釜山生产酱油、大酱、辣椒酱与酱料，现供应食品企业、餐饮企业、流通商与学校食堂，并为海外买家提供OEM与自有品牌生产。","cta1":"查看产品","cta2":"OEM与出口","art_note":"釜山酿造的酱","art_quote":"“大豆、盐与时间——七十年都是这三样。”","art_fact":"1952年创立 · HACCP · OEM/自有品牌","sec1_kick":"01 — 产品","sec1_title":"以酱油为核心，延伸到大酱、辣椒酱与酱料。","sec1_lede":"从皇嘉五福酿造酱油，到汤用酱油、传统大酱、韩国小麦辣椒酱、炸酱用春酱与调味包饭酱。餐饮与制造客户可用14公斤、15升大包装。","i1_n":"酱油","i1_d":"代表产品皇嘉五福酿造酱油，以及汤与锅类用酱油。","i2_n":"大酱","i2_d":"以韩国大豆酿制的传统大酱，有零售装与14公斤商用装。","i3_n":"辣椒酱·春酱","i3_d":"韩国小麦与辣椒粉制成的辣椒酱，以及炸酱用春酱。","i4_n":"包饭酱·酱料","i4_d":"适合肉类与蔬菜的调味包饭酱，以及餐饮用酱料。","sec2_kick":"02 — OEM与出口","sec2_title":"从配方到标签、包装与规格书。","h1_l":"创立","h1_v":"1952 · 釜山","h2_l":"认证","h2_v":"HACCP · 7类产品","h3_l":"供应","h3_v":"OEM/自有品牌 · 14公斤 · 15升","addr":"韩国釜山广域市沙下区乙淑岛大路867（甘川洞）· 49446","transit":"工厂位于釜山西部沙下区。出口咨询可在韩国工作时间通过邮件与电话联系。","foot_tagline":"自1952年在釜山生产酱油、大酱与辣椒酱的企业，为海外买家提供OEM与自有品牌生产。"},"es":{"lang_aria":"Idioma","lbl_hours":"Horario","lbl_address":"Dirección","lbl_getting":"Cómo llegar","lbl_email":"Correo","lbl_phone":"Teléfono","lbl_messenger":"Mensaje","concept_badge":"Vista de concepto · Atelier Web","concept_note":"Esta página es una propuesta de concepto preparada por Atelier Web. No es el sitio oficial de 오복식품.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"Contacto directo","cta_email":"Escribir un correo","brand_sub":"Jang desde 1952 · Busan","nav1":"Productos","nav2":"OEM y exportación","nav3":"Contacto","nav_cta":"Consulta de exportación","hero_kick":"Busan, Corea · desde 1952","hero_title":"Setenta años de <em>fermentación coreana.</em>","hero_lede":"OBOK FOODS fabrica salsa de soja, doenjang, gochujang y salsas en Busan desde 1952. Hoy abastece a empresas alimentarias, restauración, distribuidores y cocinas escolares, y produce bajo programas OEM y de marca blanca para compradores del exterior.","cta1":"Lo que hacemos","cta2":"OEM y exportación","art_note":"Jang hecho en Busan","art_quote":"“Soja, sal y tiempo: las mismas tres cosas durante setenta años.”","art_fact":"Desde 1952 · HACCP · OEM / marca blanca","sec1_kick":"01 — Productos","sec1_title":"La soja en el centro; después doenjang, gochujang y salsas.","sec1_lede":"La gama va de la salsa de soja tradicional de la marca Hwangga OBOK al guk-ganjang para sopas, el doenjang tradicional, el gochujang de trigo coreano, el chunjang para jajang y el ssamjang. Hay formatos de 14 kg y 15 L para restauración y fabricación.","i1_n":"Salsa de soja","i1_d":"La salsa Hwangga OBOK, nuestra insignia, y el guk-ganjang para sopas y guisos.","i2_n":"Doenjang","i2_d":"Pasta de soja tradicional con soja coreana, en formato de venta y en 14 kg.","i3_n":"Gochujang y chunjang","i3_d":"Gochujang de trigo coreano y chile en polvo; chunjang para cocinar jajang.","i4_n":"Salsas y ssamjang","i4_d":"Ssamjang sazonado para carne y verduras, y salsas para restauración.","sec2_kick":"02 — OEM y exportación","sec2_title":"De la receta a la etiqueta, el envase y la ficha técnica.","h1_l":"Fundación","h1_v":"1952 · Busan","h2_l":"Certificación","h2_v":"HACCP · 7 grupos","h3_l":"Suministro","h3_v":"OEM / marca blanca · 14 kg · 15 L","addr":"867 Eulsukdo-daero, Saha-gu, Busan 49446, República de Corea","transit":"La planta está en Saha-gu, al oeste de Busan; la oficina responde a las consultas de exportación por correo y teléfono en horario laboral coreano.","foot_tagline":"Fabricante de salsa de soja, doenjang y gochujang en Busan desde 1952, con líneas OEM y de marca blanca para compradores de exportación."},"vi":{"lang_aria":"Ngôn ngữ","lbl_hours":"Giờ mở cửa","lbl_address":"Địa chỉ","lbl_getting":"Đường đi","lbl_email":"Email","lbl_phone":"Điện thoại","lbl_messenger":"Tin nhắn","concept_badge":"Bản xem trước ý tưởng · Atelier Web","concept_note":"Trang này là bản phác thảo ý tưởng do Atelier Web thực hiện, không phải website chính thức của 오복식품.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"Liên hệ trực tiếp","cta_email":"Gửi email","brand_sub":"Jang từ 1952 · Busan","nav1":"Sản phẩm","nav2":"OEM & xuất khẩu","nav3":"Liên hệ","nav_cta":"Hỏi xuất khẩu","hero_kick":"Busan, Hàn Quốc · từ 1952","hero_title":"Bảy mươi năm <em>lên men Hàn Quốc.</em>","hero_lede":"OBOK FOODS làm nước tương, doenjang, gochujang và các loại sốt tại Busan từ năm 1952. Hiện công ty cung cấp cho doanh nghiệp thực phẩm, nhà hàng, nhà phân phối và bếp ăn trường học, đồng thời sản xuất OEM và nhãn riêng cho khách mua nước ngoài.","cta1":"Sản phẩm","cta2":"OEM và xuất khẩu","art_note":"Jang làm tại Busan","art_quote":"“Đậu nành, muối và thời gian — bảy mươi năm vẫn ba thứ ấy.”","art_fact":"Từ 1952 · HACCP · OEM / nhãn riêng","sec1_kick":"01 — Sản phẩm","sec1_title":"Nước tương ở trung tâm, rồi doenjang, gochujang và sốt.","sec1_lede":"Dòng sản phẩm đi từ nước tương truyền thống hiệu Hwangga OBOK đến guk-ganjang cho canh, doenjang truyền thống, gochujang làm từ lúa mì Hàn Quốc, chunjang cho món jajang và ssamjang. Có bao 14 kg và 15 L cho nhà hàng và nhà máy.","i1_n":"Nước tương","i1_d":"Nước tương Hwangga OBOK, sản phẩm chủ lực, và guk-ganjang cho canh, lẩu.","i2_n":"Doenjang","i2_d":"Tương đậu truyền thống từ đậu nành Hàn Quốc, bán lẻ và bao 14 kg.","i3_n":"Gochujang và chunjang","i3_d":"Gochujang từ lúa mì Hàn Quốc và ớt bột; chunjang cho món jajang.","i4_n":"Sốt và ssamjang","i4_d":"Ssamjang nêm sẵn cho thịt và rau, cùng các loại sốt cho nhà hàng.","sec2_kick":"02 — OEM và xuất khẩu","sec2_title":"Từ công thức đến nhãn, bao bì và bảng quy cách.","h1_l":"Thành lập","h1_v":"1952 · Busan","h2_l":"Chứng nhận","h2_v":"HACCP · 7 nhóm","h3_l":"Cung cấp","h3_v":"OEM / nhãn riêng · 14 kg · 15 L","addr":"867 Eulsukdo-daero, Saha-gu, Busan 49446, Hàn Quốc","transit":"Nhà máy ở Saha-gu, phía tây Busan; văn phòng trả lời câu hỏi xuất khẩu qua email và điện thoại trong giờ làm việc Hàn Quốc.","foot_tagline":"Công ty làm nước tương, doenjang và gochujang tại Busan từ 1952, sản xuất OEM và nhãn riêng cho khách xuất khẩu."}};
+</script>
+<script>
+(function(){
+  var dict = window.I18N || {}, LANGS = ['en','ko','ja','zh','es','vi'], current = 'ko';
+  function t(k){
+    var pack = dict[current] || dict.en || {};
+    if (pack[k] !== undefined) return pack[k];
+    return (dict.en && dict.en[k] !== undefined) ? dict.en[k] : '';
+  }
+  function apply(lang){
+    if (LANGS.indexOf(lang) < 0) lang = 'en';
+    current = lang;
+    document.documentElement.setAttribute('lang', lang === 'zh' ? 'zh-Hans' : lang);
+    document.documentElement.setAttribute('data-lang', lang);
+    document.querySelectorAll('[data-i18n]').forEach(function(el){
+      var v = t(el.getAttribute('data-i18n'));
+      if (v !== '') el.innerHTML = v;
+    });
+    document.querySelectorAll('[data-i18n-aria]').forEach(function(el){
+      var v = t(el.getAttribute('data-i18n-aria'));
+      if (v !== '') el.setAttribute('aria-label', v);
+    });
+    document.querySelectorAll('.lang').forEach(function(b){
+      var on = b.getAttribute('data-lang') === lang;
+      b.classList.toggle('is-on', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    try { localStorage.setItem('aw_concept_lang', lang); } catch(e) {}
+  }
+  document.querySelectorAll('.lang').forEach(function(b){
+    b.addEventListener('click', function(){ apply(b.getAttribute('data-lang')); });
+  });
+  var saved = null;
+  try { saved = localStorage.getItem('aw_concept_lang'); } catch(e) {}
+  if (LANGS.indexOf(saved) < 0) saved = 'ko';
+  apply(saved);
+})();
+</script>
+</body>
+</html>
