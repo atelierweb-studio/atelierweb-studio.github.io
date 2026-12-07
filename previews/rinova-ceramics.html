@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ko" data-lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>리노바 도자공방 — 제주 도자기 클래스 (개념 시안)</title>
+<meta name="description" content="Concept preview for Rinova Ceramics, a pottery studio in Jeju offering wheel-throwing and hand-building classes, in six languages.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#6B4F3F">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230F0E0B'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='13' fill='%23F5F1E8' text-anchor='middle'%3ER%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#F7F5EF; --bg2:#EFEBE1; --card:#FFFFFF; --ink:#15140F; --ink2:#43403A;
+    --muted:#787264; --line:rgba(21,20,15,.14); --accent:#8C5A2B; --accent2:#2E4038;
+    --tint:rgba(140,90,43,.08);
+    --serif:"New York",ui-serif,"Iowan Old Style","Palatino Linotype",Georgia,"Noto Serif KR",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Pretendard",Roboto,Arial,sans-serif;
+    --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+    --r:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+  h1,h2,h3{margin:0;font-family:var(--serif);font-weight:400;letter-spacing:-.01em}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 28px}
+  .eyebrow{font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
+  .topbar{position:fixed;inset:0 0 auto;z-index:50;background:var(--bg);background:color-mix(in srgb,var(--bg) 93%,transparent);
+    -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .topbar-in{max-width:1140px;margin:0 auto;padding:11px 28px;display:flex;align-items:center;gap:22px}
+  .brand{display:flex;flex-direction:column;line-height:1}
+  .brand strong{font-family:var(--serif);font-weight:400;font-size:20px;letter-spacing:.01em}
+  .brand i{font-style:normal;font-family:var(--mono);font-size:7.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+  .nav{display:flex;gap:18px}
+  .nav a{font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);
+    padding-bottom:3px;border-bottom:1px solid transparent}
+  .nav a:hover{color:var(--accent);border-color:var(--accent)}
+  .langs{display:flex;gap:5px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+  .langs::-webkit-scrollbar{display:none}
+  .lang{font-family:var(--mono);font-size:9.5px;border:1px solid var(--line);border-radius:99px;padding:6px 8px;
+    white-space:nowrap;color:var(--ink2);transition:.16s}
+  .lang:hover{border-color:var(--accent);color:var(--accent)}
+  .lang.is-on{background:var(--accent2);color:#fff;border-color:var(--accent2)}
+  .btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent2);color:#fff;border:1px solid var(--accent2);
+    font-family:var(--mono);font-size:9.5px;letter-spacing:.13em;text-transform:uppercase;padding:12px 18px;border-radius:99px;transition:.18s}
+  .btn:hover{background:var(--accent);border-color:var(--accent)}
+  .btn-sm{padding:9px 14px;font-size:8.5px;flex:0 0 auto}
+  .btn-ghost{background:transparent;color:var(--accent2);border-color:var(--line)}
+  .btn-ghost:hover{background:var(--accent2);color:#fff;border-color:var(--accent2)}
+
+  .hero{padding:132px 0 60px}
+  .hero-grid{display:grid;grid-template-columns:1.04fr .96fr;gap:48px;align-items:center}
+  .kicker{font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+  h1{margin-top:16px;font-size:clamp(36px,4.8vw,58px);line-height:1.05}
+  h1 em{font-style:italic;color:var(--accent)}
+  .hero p{margin:18px 0 0;font-size:15.5px;line-height:1.7;color:var(--ink2);max-width:46ch}
+  .hero-cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+  .art{position:relative;border-radius:20px;overflow:hidden;min-height:360px;border:1px solid var(--line);
+    background:linear-gradient(168deg,var(--bg2),var(--bg));
+    background-image:linear-gradient(168deg,var(--bg2),color-mix(in srgb,var(--accent) 12%,var(--bg2)))}
+  .art::before{content:"";position:absolute;width:280px;height:280px;border-radius:50%;left:-50px;top:-70px;
+    border:1px solid var(--line);border-color:color-mix(in srgb,var(--accent) 30%,transparent)}
+  .art::after{content:"";position:absolute;width:150px;height:150px;border-radius:50%;right:-30px;bottom:70px;
+    background:radial-gradient(circle at 35% 30%,#fff,transparent 70%)}
+  .art-note{position:absolute;left:22px;top:22px;font-family:var(--mono);font-size:8px;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--accent)}
+  .art-quote{position:absolute;left:22px;right:22px;top:46%;transform:translateY(-50%);font-family:var(--serif);
+    font-size:23px;line-height:1.28;color:var(--accent2);max-width:24ch}
+  .art-fact{position:absolute;left:22px;right:22px;bottom:20px;background:rgba(255,255,255,.86);border-radius:12px;
+    padding:12px 14px;font-family:var(--mono);font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);
+    box-shadow:0 12px 26px -20px rgba(21,20,15,.5)}
+  .concept{position:absolute;right:16px;top:16px;background:rgba(255,255,255,.9);border:1px solid var(--line);border-radius:99px;
+    padding:5px 10px;font-family:var(--mono);font-size:7.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+
+  .sec{padding:58px 0;border-top:1px solid var(--line)}
+  .sec-head{margin-bottom:26px;max-width:62ch}
+  h2{font-size:clamp(25px,3vw,36px);line-height:1.12;margin-top:10px}
+  .sec-head p{margin:10px 0 0;font-size:13px;line-height:1.65;color:var(--muted)}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .item{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;transition:.2s}
+  .item:hover{border-color:var(--accent);box-shadow:0 16px 30px -26px rgba(21,20,15,.5)}
+  .item .n{font-family:var(--mono);font-size:8.5px;letter-spacing:.16em;color:var(--accent)}
+  .item h3{font-size:18px;margin-top:8px;line-height:1.28}
+  .item p{margin:8px 0 0;font-size:12px;line-height:1.62;color:var(--muted)}
+
+  .visit{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+  .row{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--line);font-size:12px}
+  .row b{font-family:var(--mono);font-size:8.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:400}
+  .row span{font-family:var(--mono);font-size:10.5px;color:var(--ink2);text-align:right}
+  .blocks{margin-top:18px}
+  .block{margin-top:14px}
+  .block b{display:block;font-family:var(--mono);font-size:8px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+  .block span{display:block;margin-top:5px;font-size:12.5px;line-height:1.65;color:var(--ink2)}
+  .contact{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;align-self:start}
+  .contact h3{font-size:19px}
+  .cline{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:12px}
+  .cline:last-of-type{border-bottom:0}
+  .cline b{font-family:var(--mono);font-size:8px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:400}
+  .cline a{font-size:12px;color:var(--accent2);border-bottom:1px solid var(--line);border-bottom-color:color-mix(in srgb,var(--accent) 50%,transparent);
+    text-underline-offset:2px;word-break:break-all}
+  .contact .btn{margin-top:16px;width:100%;justify-content:center}
+
+  footer{background:var(--ink);color:#EEE9DF;padding:44px 0 26px;margin-top:14px}
+  .foot{display:grid;grid-template-columns:1.4fr .6fr;gap:26px}
+  .foot strong{font-family:var(--serif);font-weight:400;font-size:19px}
+  .foot p{margin:12px 0 0;font-size:10.5px;line-height:1.7;color:#B6AE9E;max-width:52ch}
+  .foot .credit{margin-top:14px;font-family:var(--mono);font-size:8.5px;letter-spacing:.08em;color:#D8D0C0}
+  .foot .credit a{border-bottom:1px solid rgba(216,208,192,.5)}
+  .foot-bottom{margin-top:24px;padding-top:14px;border-top:1px solid rgba(238,233,223,.16);display:flex;
+    justify-content:space-between;gap:12px;flex-wrap:wrap;font-family:var(--mono);font-size:8px;letter-spacing:.1em;
+    text-transform:uppercase;color:#9A9282}
+  .foot .concept-note{font-size:10px;line-height:1.6;color:#9A9282;max-width:60ch}
+
+  @media (max-width:960px){
+    .nav{display:none}
+    .hero{padding-top:112px}
+    .hero-grid,.visit,.grid{grid-template-columns:1fr;gap:26px}
+    .foot{grid-template-columns:1fr}
+    .topbar-in{flex-wrap:wrap;gap:10px}
+    .langs{order:3;width:100%;margin-left:0}
+    .btn-sm{margin-left:auto}
+    .art{min-height:320px}
+  }
+  @media (max-width:600px){
+    .wrap,.topbar-in{padding-left:18px;padding-right:18px}
+    .art-quote{font-size:20px}
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="#top"><strong>리노바 도자공방</strong><i data-i18n="brand_sub">제주 도자공방</i></a>
+    <nav class="nav">
+      <a href="#offer" data-i18n="nav1">클래스</a>
+      <a href="#visit" data-i18n="nav2">공방 안내</a>
+      <a href="mailto:dinovoa@naver.com" data-i18n="nav3">문의</a>
+    </nav>
+    <div class="langs" role="group" data-i18n-aria="lang_aria" aria-label="Language">
+      <button type="button" class="lang" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" class="lang is-on" data-lang="ko" aria-pressed="true">KO</button>
+      <button type="button" class="lang" data-lang="ja" aria-pressed="false">JA</button>
+      <button type="button" class="lang" data-lang="zh" aria-pressed="false">ZH</button>
+      <button type="button" class="lang" data-lang="es" aria-pressed="false">ES</button>
+      <button type="button" class="lang" data-lang="vi" aria-pressed="false">VI</button>
+    </div>
+    <a class="btn btn-sm" href="#visit" data-i18n="nav_cta">수업 문의</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="kicker" data-i18n="hero_kick">제주시 연삼로</div>
+        <h1 data-i18n="hero_title">흙을 만지고, <em>하루의 그릇을 빚는 시간.</em></h1>
+        <p data-i18n="hero_lede">리노바는 제주에 있는 작은 도자공방입니다. 물레나 핸드빌딩으로 하는 원데이 클래스가 있고, 계속 배우고 싶은 분을 위한 주 1회 취미반이 있습니다.</p>
+        <div class="hero-cta">
+          <a class="btn" href="#offer" data-i18n="cta1">클래스 보기</a>
+          <a class="btn btn-ghost" href="#visit" data-i18n="cta2">공방 안내</a>
+        </div>
+      </div>
+      <div class="art" aria-hidden="true">
+        <div class="concept" data-i18n="concept_badge">Concept preview · Atelier Web</div>
+        <div class="art-note" data-i18n="art_note">흙과 불, 그리고 조용한 한 시간</div>
+        <div class="art-quote" data-i18n="art_quote">“손끝으로 전해지는 흙의 온기.”</div>
+        <div class="art-fact" data-i18n="art_fact">물레 · 핸드빌딩 · 취미반</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="offer">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow" data-i18n="sec1_kick">01 — 클래스</div>
+        <h2 data-i18n="sec1_title">물레로, 또는 손으로.</h2>
+        <p data-i18n="sec1_lede">원데이 클래스는 1시간 30분에서 2시간입니다. 가지런한 형태를 원하면 물레, 자유롭게 빚고 싶으면 핸드빌딩을 고르시면 됩니다.</p>
+      </div>
+      <div class="grid">
+        <article class="item"><div class="n">i1</div><h3 data-i18n="i1_n">물레체험</h3><p data-i18n="i1_d">원데이, 1시간 30분–2시간. 물레로 만드는 깔끔하고 정형적인 도자기.</p></article>
+        <article class="item"><div class="n">i2</div><h3 data-i18n="i2_n">핸드빌딩 손체험</h3><p data-i18n="i2_d">원데이, 1시간 30분–2시간. 흙을 밀고 빚어 자유로운 형태로.</p></article>
+        <article class="item"><div class="n">i3</div><h3 data-i18n="i3_n">취미반</h3><p data-i18n="i3_d">2시간 30분, 주 1회, 총 4회. 핸드빌딩반과 물레반이 있습니다.</p></article>
+        <article class="item"><div class="n">i4</div><h3 data-i18n="i4_n">공방</h3><p data-i18n="i4_d">제주시 연삼로 351, 지하 1층의 작은 공방입니다.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="visit">
+    <div class="wrap visit">
+      <div>
+        <div class="eyebrow" data-i18n="sec2_kick">02 — 공방 안내</div>
+        <h2 data-i18n="sec2_title">방문 전에 수업 시간을 예약하세요.</h2>
+        <div style="margin-top:18px">
+          <div class="row"><b data-i18n="h1_l">원데이 클래스</b><span data-i18n="h1_v">1시간 30분–2시간</span></div>
+          <div class="row"><b data-i18n="h2_l">취미반</b><span data-i18n="h2_v">2시간 30분 · 총 4회</span></div>
+          <div class="row"><b data-i18n="h3_l">예약 문의</b><span data-i18n="h3_v">010-5008-1075</span></div>
+        </div>
+        <div class="blocks">
+          <div class="block"><b data-i18n="lbl_address">Address</b><span data-i18n="addr">제주특별자치도 제주시 연삼로 351 지하 1층</span></div>
+          <div class="block"><b data-i18n="lbl_getting">Getting here</b><span data-i18n="transit">연삼로 351 건물 지하 1층에 있습니다. 방문 전에 전화로 수업 시간을 확인해 주세요.</span></div>
+        </div>
+      </div>
+      <div class="contact">
+        <h3 data-i18n="contact_title" style="font-size:16px">Talk to us directly</h3>
+        <div style="margin-top:8px">
+          <div class="cline"><b data-i18n="lbl_email">Email</b><a href="mailto:dinovoa@naver.com">dinovoa@naver.com</a></div>
+          <div class="cline"><b data-i18n="lbl_phone">Phone</b><a href="tel:01050081075">010-5008-1075</a></div>
+
+        </div>
+        <a class="btn" href="mailto:dinovoa@naver.com" data-i18n="cta_email">Write an email</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <strong>리노바 도자공방</strong>
+        <p data-i18n="foot_tagline">제주의 작은 도자공방 — 물레와 핸드빌딩 원데이 클래스, 그리고 취미반.</p>
+        <p class="concept-note" data-i18n="concept_note">이 페이지는 Atelier Web이 제안용으로 만든 시안이며 리노바 도자공방의 공식 홈페이지가 아닙니다.</p>
+        <div class="credit">Concept preview prepared by Atelier Web (<a href="https://atelierweb-studio.github.io/" target="_blank" rel="noopener">atelierweb-studio.github.io</a>)</div>
+      </div>
+      <div>
+        <p style="font-family:var(--mono);font-size:8px;letter-spacing:.18em;text-transform:uppercase;color:#8E8677;margin:0" data-i18n="lbl_hours">Hours</p>
+        <p style="margin-top:8px;font-family:var(--mono);font-size:10px;line-height:1.9;color:#CBC3B3">원데이 1시간30분–2시간 · 취미반 주1회 4회</p>
+        <p style="margin-top:10px;font-family:var(--mono);font-size:9px;color:#8E8677" data-i18n="foot_lang">EN · KO · JA · ZH · ES · VI</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>리노바 도자공방 · Jeju · Yeonsam-ro</span>
+      <span>© 2026 Atelier Web · concept</span>
+    </div>
+  </div>
+</footer>
+
+<noscript><div style="position:fixed;left:0;right:0;bottom:0;z-index:80;background:#15140F;color:#EEE9DF;font-family:monospace;font-size:9px;padding:9px 14px;text-align:center">JavaScript is off. Open this page in Safari or Chrome for the six-language switch.</div></noscript>
+
+<script>
+window.I18N = {"en":{"lang_aria":"Language","lbl_hours":"Hours","lbl_address":"Address","lbl_getting":"Getting here","lbl_email":"Email","lbl_phone":"Phone","lbl_messenger":"Message","concept_badge":"Concept preview · Atelier Web","concept_note":"This page is an unsolicited concept preview prepared by Atelier Web. It is not the official website of 리노바 도자공방.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"Talk to us directly","cta_email":"Write an email","brand_sub":"Pottery studio · Jeju","nav1":"Classes","nav2":"Studio & booking","nav3":"Contact","nav_cta":"Ask about a class","hero_kick":"Yeonsam-ro · Jeju-si","hero_title":"Clay in your hands, <em>and a bowl for your day.</em>","hero_lede":"Rinova is a small pottery studio in Jeju. One-day classes run on the wheel or by hand-building, and a weekly course runs four sessions for those who want to keep going.","cta1":"See the classes","cta2":"Studio and booking","art_note":"Clay, fire, and a quiet hour","art_quote":"“The warmth of clay comes through your fingertips.”","art_fact":"Wheel · hand-building · weekly course","sec1_kick":"01 — Classes","sec1_title":"A wheel, or your hands.","sec1_lede":"One-day classes take an hour and a half to two hours. Choose the wheel for a clean, even form, or hand-building to press and shape the clay freely.","i1_n":"Wheel throwing","i1_d":"One day, 1.5 to 2 hours. A clean, regular form made on the wheel.","i2_n":"Hand-building","i2_d":"One day, 1.5 to 2 hours. Roll, press and shape the clay by hand.","i3_n":"Weekly course","i3_d":"Two and a half hours, once a week, four sessions. Wheel or hand-building.","i4_n":"The studio","i4_d":"A small studio on Yeonsam-ro in Jeju-si, on the basement floor.","sec2_kick":"02 — Studio and booking","sec2_title":"Reserve a time before you come.","h1_l":"One-day class","h1_v":"1.5–2 hours","h2_l":"Weekly course","h2_v":"2.5 hours · 4 sessions","h3_l":"Booking","h3_v":"010-5008-1075","addr":"B1, 351 Yeonsam-ro, Jeju-si, Jeju","transit":"The studio is on the basement floor of 351 Yeonsam-ro. Call ahead to confirm class times before visiting.","foot_tagline":"A pottery studio in Jeju — one-day wheel and hand-building classes, and a weekly course."},"ko":{"lang_aria":"언어 선택","lbl_hours":"영업시간","lbl_address":"주소","lbl_getting":"오시는 길","lbl_email":"이메일","lbl_phone":"전화","lbl_messenger":"메신저","concept_badge":"시안 미리보기 · Atelier Web","concept_note":"이 페이지는 Atelier Web이 제안용으로 만든 시안이며 리노바 도자공방의 공식 홈페이지가 아닙니다.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"바로 연락하기","cta_email":"이메일 보내기","brand_sub":"제주 도자공방","nav1":"클래스","nav2":"공방 안내","nav3":"문의","nav_cta":"수업 문의","hero_kick":"제주시 연삼로","hero_title":"흙을 만지고, <em>하루의 그릇을 빚는 시간.</em>","hero_lede":"리노바는 제주에 있는 작은 도자공방입니다. 물레나 핸드빌딩으로 하는 원데이 클래스가 있고, 계속 배우고 싶은 분을 위한 주 1회 취미반이 있습니다.","cta1":"클래스 보기","cta2":"공방 안내","art_note":"흙과 불, 그리고 조용한 한 시간","art_quote":"“손끝으로 전해지는 흙의 온기.”","art_fact":"물레 · 핸드빌딩 · 취미반","sec1_kick":"01 — 클래스","sec1_title":"물레로, 또는 손으로.","sec1_lede":"원데이 클래스는 1시간 30분에서 2시간입니다. 가지런한 형태를 원하면 물레, 자유롭게 빚고 싶으면 핸드빌딩을 고르시면 됩니다.","i1_n":"물레체험","i1_d":"원데이, 1시간 30분–2시간. 물레로 만드는 깔끔하고 정형적인 도자기.","i2_n":"핸드빌딩 손체험","i2_d":"원데이, 1시간 30분–2시간. 흙을 밀고 빚어 자유로운 형태로.","i3_n":"취미반","i3_d":"2시간 30분, 주 1회, 총 4회. 핸드빌딩반과 물레반이 있습니다.","i4_n":"공방","i4_d":"제주시 연삼로 351, 지하 1층의 작은 공방입니다.","sec2_kick":"02 — 공방 안내","sec2_title":"방문 전에 수업 시간을 예약하세요.","h1_l":"원데이 클래스","h1_v":"1시간 30분–2시간","h2_l":"취미반","h2_v":"2시간 30분 · 총 4회","h3_l":"예약 문의","h3_v":"010-5008-1075","addr":"제주특별자치도 제주시 연삼로 351 지하 1층","transit":"연삼로 351 건물 지하 1층에 있습니다. 방문 전에 전화로 수업 시간을 확인해 주세요.","foot_tagline":"제주의 작은 도자공방 — 물레와 핸드빌딩 원데이 클래스, 그리고 취미반."},"ja":{"lang_aria":"言語","lbl_hours":"営業時間","lbl_address":"住所","lbl_getting":"アクセス","lbl_email":"メール","lbl_phone":"電話","lbl_messenger":"メッセージ","concept_badge":"コンセプトプレビュー · Atelier Web","concept_note":"このページは Atelier Web が提案用に制作したコンセプトで、리노바 도자공방 の公式サイトではありません。","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"直接のご連絡","cta_email":"メールを書く","brand_sub":"済州 陶芸工房","nav1":"クラス","nav2":"工房案内","nav3":"お問い合わせ","nav_cta":"クラスを問い合わせる","hero_kick":"済州市 ヨンサム路","hero_title":"土に触れ、<em>一日の器を形にする時間。</em>","hero_lede":"リノバは済州にある小さな陶芸工房です。ろくろや手びねりの一日クラスがあり、続けて学びたい方のための週1回の趣味クラスもあります。","cta1":"クラスを見る","cta2":"工房案内","art_note":"土と火、そして静かな一時間","art_quote":"「指先に伝わる土のぬくもり。」","art_fact":"ろくろ · 手びねり · 趣味クラス","sec1_kick":"01 — クラス","sec1_title":"ろくろで、あるいは手で。","sec1_lede":"一日クラスは1時間30分から2時間です。整った形ならろくろ、自由に形づくりたいなら手びねりをお選びください。","i1_n":"ろくろ体験","i1_d":"一日、1時間30分〜2時間。ろくろで作るすっきりとした器。","i2_n":"手びねり体験","i2_d":"一日、1時間30分〜2時間。土を伸ばして自由な形に。","i3_n":"趣味クラス","i3_d":"2時間30分、週1回、全4回。手びねりとろくろのクラスがあります。","i4_n":"工房","i4_d":"済州市ヨンサム路351、地下1階の小さな工房です。","sec2_kick":"02 — 工房案内","sec2_title":"ご来訪前に時間をご予約ください。","h1_l":"一日クラス","h1_v":"1時間30分〜2時間","h2_l":"趣味クラス","h2_v":"2時間30分 · 全4回","h3_l":"ご予約","h3_v":"010-5008-1075","addr":"済州特別自治道済州市ヨンサム路351 地下1階","transit":"ヨンサム路351の建物、地下1階にあります。ご来訪前にお電話でクラスの時間をご確認ください。","foot_tagline":"済州の小さな陶芸工房 — ろくろと手びねりの一日クラス、そして趣味クラス。"},"zh":{"lang_aria":"语言","lbl_hours":"营业时间","lbl_address":"地址","lbl_getting":"交通","lbl_email":"邮箱","lbl_phone":"电话","lbl_messenger":"消息","concept_badge":"方案预览 · Atelier Web","concept_note":"本页面是 Atelier Web 制作的概念方案，并非 리노바 도자공방 的官方网站。","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"直接联系","cta_email":"写邮件","brand_sub":"济州 陶艺工房","nav1":"课程","nav2":"工房指南","nav3":"联系","nav_cta":"咨询课程","hero_kick":"济州市 连三路","hero_title":"触摸泥土，<em>捏出一天要用的器皿。</em>","hero_lede":"Rinova 是济州的一家小陶艺工房。有拉坯与手捏的一日课程，也有为想继续学习的人准备的每周一次兴趣班。","cta1":"查看课程","cta2":"工房指南","art_note":"泥土、火与安静的一小时","art_quote":"“指尖传来的泥土温度。”","art_fact":"拉坯 · 手捏 · 兴趣班","sec1_kick":"01 — 课程","sec1_title":"用拉坯，或用手。","sec1_lede":"一日课程为1小时30分至2小时。想要规整的器形可选拉坯，想自由塑形可选手捏。","i1_n":"拉坯体验","i1_d":"一日，1小时30分–2小时。用拉坯做出的规整器皿。","i2_n":"手捏体验","i2_d":"一日，1小时30分–2小时。推压泥土，自由成形。","i3_n":"兴趣班","i3_d":"2小时30分，每周一次，共4次。设手捏班与拉坯班。","i4_n":"工房","i4_d":"济州市连三路351，地下一层的小工房。","sec2_kick":"02 — 工房指南","sec2_title":"来访前请先预约时间。","h1_l":"一日课程","h1_v":"1小时30分–2小时","h2_l":"兴趣班","h2_v":"2小时30分 · 共4次","h3_l":"预约","h3_v":"010-5008-1075","addr":"济州特别自治道济州市连三路351 地下一层","transit":"位于连三路351建筑地下一层。来访前请先电话确认课程时间。","foot_tagline":"济州的小陶艺工房 — 拉坯与手捏一日课程，以及兴趣班。"},"es":{"lang_aria":"Idioma","lbl_hours":"Horario","lbl_address":"Dirección","lbl_getting":"Cómo llegar","lbl_email":"Correo","lbl_phone":"Teléfono","lbl_messenger":"Mensaje","concept_badge":"Vista de concepto · Atelier Web","concept_note":"Esta página es una propuesta de concepto preparada por Atelier Web. No es el sitio oficial de 리노바 도자공방.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"Contacto directo","cta_email":"Escribir un correo","brand_sub":"Taller de cerámica · Jeju","nav1":"Clases","nav2":"Taller","nav3":"Contacto","nav_cta":"Consultar una clase","hero_kick":"Yeonsam-ro · Jeju-si","hero_title":"Arcilla en las manos, <em>y un cuenco para tu día.</em>","hero_lede":"Rinova es un pequeño taller de cerámica en Jeju. Hay clases de un día en torno o modelando a mano, y un curso semanal de cuatro sesiones para quien quiera seguir.","cta1":"Ver las clases","cta2":"Taller y reserva","art_note":"Arcilla, fuego y una hora tranquila","art_quote":"«El calor de la arcilla llega por las yemas de los dedos.»","art_fact":"Torno · modelado a mano · curso","sec1_kick":"01 — Clases","sec1_title":"El torno, o las manos.","sec1_lede":"Las clases de un día duran entre hora y media y dos horas. Elija el torno para una forma limpia y regular, o el modelado a mano para dar forma libremente.","i1_n":"Torno","i1_d":"Un día, 1,5 a 2 horas. Una forma limpia y regular hecha en el torno.","i2_n":"Modelado a mano","i2_d":"Un día, 1,5 a 2 horas. Estirar, presionar y dar forma con las manos.","i3_n":"Curso semanal","i3_d":"Dos horas y media, una vez por semana, cuatro sesiones. Torno o mano.","i4_n":"El taller","i4_d":"Un taller pequeño en Yeonsam-ro, en la planta sótano.","sec2_kick":"02 — Taller y reserva","sec2_title":"Reserve una hora antes de venir.","h1_l":"Clase de un día","h1_v":"1,5–2 horas","h2_l":"Curso semanal","h2_v":"2,5 horas · 4 sesiones","h3_l":"Reserva","h3_v":"010-5008-1075","addr":"B1, 351 Yeonsam-ro, Jeju-si, Jeju","transit":"El taller está en la planta sótano de Yeonsam-ro 351. Llame antes para confirmar el horario de las clases.","foot_tagline":"Un taller de cerámica en Jeju: clases de un día en torno y a mano, y un curso semanal."},"vi":{"lang_aria":"Ngôn ngữ","lbl_hours":"Giờ mở cửa","lbl_address":"Địa chỉ","lbl_getting":"Đường đi","lbl_email":"Email","lbl_phone":"Điện thoại","lbl_messenger":"Tin nhắn","concept_badge":"Bản xem trước ý tưởng · Atelier Web","concept_note":"Trang này là bản phác thảo ý tưởng do Atelier Web thực hiện, không phải website chính thức của 리노바 도자공방.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"Liên hệ trực tiếp","cta_email":"Gửi email","brand_sub":"Xưởng gốm · Jeju","nav1":"Lớp học","nav2":"Xưởng","nav3":"Liên hệ","nav_cta":"Hỏi lớp học","hero_kick":"Yeonsam-ro · Jeju-si","hero_title":"Đất sét trong tay, <em>và chiếc bát cho một ngày.</em>","hero_lede":"Rinova là một xưởng gốm nhỏ ở Jeju. Có lớp một ngày trên bàn xoay hoặc nặn tay, và lớp hàng tuần bốn buổi cho người muốn học tiếp.","cta1":"Xem lớp học","cta2":"Xưởng và đặt lịch","art_note":"Đất, lửa và một giờ yên","art_quote":"“Hơi ấm của đất sét qua đầu ngón tay.”","art_fact":"Bàn xoay · nặn tay · lớp hàng tuần","sec1_kick":"01 — Lớp học","sec1_title":"Bàn xoay, hoặc đôi tay.","sec1_lede":"Lớp một ngày kéo dài từ một tiếng rưỡi đến hai tiếng. Chọn bàn xoay để có dáng gọn gàng, hoặc nặn tay để tạo hình tự do.","i1_n":"Nặn bàn xoay","i1_d":"Một ngày, 1,5–2 giờ. Dáng gọn, đều làm trên bàn xoay.","i2_n":"Nặn tay","i2_d":"Một ngày, 1,5–2 giờ. Cán, ấn và tạo hình đất bằng tay.","i3_n":"Lớp hàng tuần","i3_d":"Hai tiếng rưỡi, mỗi tuần một lần, bốn buổi. Nặn tay hoặc bàn xoay.","i4_n":"Xưởng","i4_d":"Xưởng nhỏ trên Yeonsam-ro, tầng hầm.","sec2_kick":"02 — Xưởng và đặt lịch","sec2_title":"Đặt giờ trước khi đến.","h1_l":"Lớp một ngày","h1_v":"1,5–2 giờ","h2_l":"Lớp hàng tuần","h2_v":"2,5 giờ · 4 buổi","h3_l":"Đặt lịch","h3_v":"010-5008-1075","addr":"B1, 351 Yeonsam-ro, Jeju-si, Jeju","transit":"Xưởng ở tầng hầm tòa nhà 351 Yeonsam-ro. Gọi điện trước để xác nhận giờ lớp.","foot_tagline":"Xưởng gốm nhỏ ở Jeju — lớp một ngày bàn xoay và nặn tay, cùng lớp hàng tuần."}};
+</script>
+<script>
+(function(){
+  var dict = window.I18N || {}, LANGS = ['en','ko','ja','zh','es','vi'], current = 'ko';
+  function t(k){
+    var pack = dict[current] || dict.en || {};
+    if (pack[k] !== undefined) return pack[k];
+    return (dict.en && dict.en[k] !== undefined) ? dict.en[k] : '';
+  }
+  function apply(lang){
+    if (LANGS.indexOf(lang) < 0) lang = 'en';
+    current = lang;
+    document.documentElement.setAttribute('lang', lang === 'zh' ? 'zh-Hans' : lang);
+    document.documentElement.setAttribute('data-lang', lang);
+    document.querySelectorAll('[data-i18n]').forEach(function(el){
+      var v = t(el.getAttribute('data-i18n'));
+      if (v !== '') el.innerHTML = v;
+    });
+    document.querySelectorAll('[data-i18n-aria]').forEach(function(el){
+      var v = t(el.getAttribute('data-i18n-aria'));
+      if (v !== '') el.setAttribute('aria-label', v);
+    });
+    document.querySelectorAll('.lang').forEach(function(b){
+      var on = b.getAttribute('data-lang') === lang;
+      b.classList.toggle('is-on', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    try { localStorage.setItem('aw_concept_lang', lang); } catch(e) {}
+  }
+  document.querySelectorAll('.lang').forEach(function(b){
+    b.addEventListener('click', function(){ apply(b.getAttribute('data-lang')); });
+  });
+  var saved = null;
+  try { saved = localStorage.getItem('aw_concept_lang'); } catch(e) {}
+  if (LANGS.indexOf(saved) < 0) saved = 'ko';
+  apply(saved);
+})();
+</script>
+</body>
+</html>

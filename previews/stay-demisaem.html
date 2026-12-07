@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ko" data-lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>스테이 데미샘 — 전주 한옥마을 한옥 스테이 (개념 시안)</title>
+<meta name="description" content="Concept preview for Stay Demisaem, a hanok stay in Jeonju Hanok Village with two private houses and one single room, in six languages.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#6F5A3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230F0E0B'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='13' fill='%23F5F1E8' text-anchor='middle'%3ED%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#F7F5EF; --bg2:#EFEBE1; --card:#FFFFFF; --ink:#15140F; --ink2:#43403A;
+    --muted:#787264; --line:rgba(21,20,15,.14); --accent:#8C5A2B; --accent2:#2E4038;
+    --tint:rgba(140,90,43,.08);
+    --serif:"New York",ui-serif,"Iowan Old Style","Palatino Linotype",Georgia,"Noto Serif KR",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Pretendard",Roboto,Arial,sans-serif;
+    --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+    --r:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+  h1,h2,h3{margin:0;font-family:var(--serif);font-weight:400;letter-spacing:-.01em}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 28px}
+  .eyebrow{font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
+  .topbar{position:fixed;inset:0 0 auto;z-index:50;background:var(--bg);background:color-mix(in srgb,var(--bg) 93%,transparent);
+    -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .topbar-in{max-width:1140px;margin:0 auto;padding:11px 28px;display:flex;align-items:center;gap:22px}
+  .brand{display:flex;flex-direction:column;line-height:1}
+  .brand strong{font-family:var(--serif);font-weight:400;font-size:20px;letter-spacing:.01em}
+  .brand i{font-style:normal;font-family:var(--mono);font-size:7.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+  .nav{display:flex;gap:18px}
+  .nav a{font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);
+    padding-bottom:3px;border-bottom:1px solid transparent}
+  .nav a:hover{color:var(--accent);border-color:var(--accent)}
+  .langs{display:flex;gap:5px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+  .langs::-webkit-scrollbar{display:none}
+  .lang{font-family:var(--mono);font-size:9.5px;border:1px solid var(--line);border-radius:99px;padding:6px 8px;
+    white-space:nowrap;color:var(--ink2);transition:.16s}
+  .lang:hover{border-color:var(--accent);color:var(--accent)}
+  .lang.is-on{background:var(--accent2);color:#fff;border-color:var(--accent2)}
+  .btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent2);color:#fff;border:1px solid var(--accent2);
+    font-family:var(--mono);font-size:9.5px;letter-spacing:.13em;text-transform:uppercase;padding:12px 18px;border-radius:99px;transition:.18s}
+  .btn:hover{background:var(--accent);border-color:var(--accent)}
+  .btn-sm{padding:9px 14px;font-size:8.5px;flex:0 0 auto}
+  .btn-ghost{background:transparent;color:var(--accent2);border-color:var(--line)}
+  .btn-ghost:hover{background:var(--accent2);color:#fff;border-color:var(--accent2)}
+
+  .hero{padding:132px 0 60px}
+  .hero-grid{display:grid;grid-template-columns:1.04fr .96fr;gap:48px;align-items:center}
+  .kicker{font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+  h1{margin-top:16px;font-size:clamp(36px,4.8vw,58px);line-height:1.05}
+  h1 em{font-style:italic;color:var(--accent)}
+  .hero p{margin:18px 0 0;font-size:15.5px;line-height:1.7;color:var(--ink2);max-width:46ch}
+  .hero-cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+  .art{position:relative;border-radius:20px;overflow:hidden;min-height:360px;border:1px solid var(--line);
+    background:linear-gradient(168deg,var(--bg2),var(--bg));
+    background-image:linear-gradient(168deg,var(--bg2),color-mix(in srgb,var(--accent) 12%,var(--bg2)))}
+  .art::before{content:"";position:absolute;width:280px;height:280px;border-radius:50%;left:-50px;top:-70px;
+    border:1px solid var(--line);border-color:color-mix(in srgb,var(--accent) 30%,transparent)}
+  .art::after{content:"";position:absolute;width:150px;height:150px;border-radius:50%;right:-30px;bottom:70px;
+    background:radial-gradient(circle at 35% 30%,#fff,transparent 70%)}
+  .art-note{position:absolute;left:22px;top:22px;font-family:var(--mono);font-size:8px;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--accent)}
+  .art-quote{position:absolute;left:22px;right:22px;top:46%;transform:translateY(-50%);font-family:var(--serif);
+    font-size:23px;line-height:1.28;color:var(--accent2);max-width:24ch}
+  .art-fact{position:absolute;left:22px;right:22px;bottom:20px;background:rgba(255,255,255,.86);border-radius:12px;
+    padding:12px 14px;font-family:var(--mono);font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);
+    box-shadow:0 12px 26px -20px rgba(21,20,15,.5)}
+  .concept{position:absolute;right:16px;top:16px;background:rgba(255,255,255,.9);border:1px solid var(--line);border-radius:99px;
+    padding:5px 10px;font-family:var(--mono);font-size:7.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+
+  .sec{padding:58px 0;border-top:1px solid var(--line)}
+  .sec-head{margin-bottom:26px;max-width:62ch}
+  h2{font-size:clamp(25px,3vw,36px);line-height:1.12;margin-top:10px}
+  .sec-head p{margin:10px 0 0;font-size:13px;line-height:1.65;color:var(--muted)}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .item{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;transition:.2s}
+  .item:hover{border-color:var(--accent);box-shadow:0 16px 30px -26px rgba(21,20,15,.5)}
+  .item .n{font-family:var(--mono);font-size:8.5px;letter-spacing:.16em;color:var(--accent)}
+  .item h3{font-size:18px;margin-top:8px;line-height:1.28}
+  .item p{margin:8px 0 0;font-size:12px;line-height:1.62;color:var(--muted)}
+
+  .visit{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+  .row{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--line);font-size:12px}
+  .row b{font-family:var(--mono);font-size:8.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:400}
+  .row span{font-family:var(--mono);font-size:10.5px;color:var(--ink2);text-align:right}
+  .blocks{margin-top:18px}
+  .block{margin-top:14px}
+  .block b{display:block;font-family:var(--mono);font-size:8px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+  .block span{display:block;margin-top:5px;font-size:12.5px;line-height:1.65;color:var(--ink2)}
+  .contact{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;align-self:start}
+  .contact h3{font-size:19px}
+  .cline{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:12px}
+  .cline:last-of-type{border-bottom:0}
+  .cline b{font-family:var(--mono);font-size:8px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:400}
+  .cline a{font-size:12px;color:var(--accent2);border-bottom:1px solid var(--line);border-bottom-color:color-mix(in srgb,var(--accent) 50%,transparent);
+    text-underline-offset:2px;word-break:break-all}
+  .contact .btn{margin-top:16px;width:100%;justify-content:center}
+
+  footer{background:var(--ink);color:#EEE9DF;padding:44px 0 26px;margin-top:14px}
+  .foot{display:grid;grid-template-columns:1.4fr .6fr;gap:26px}
+  .foot strong{font-family:var(--serif);font-weight:400;font-size:19px}
+  .foot p{margin:12px 0 0;font-size:10.5px;line-height:1.7;color:#B6AE9E;max-width:52ch}
+  .foot .credit{margin-top:14px;font-family:var(--mono);font-size:8.5px;letter-spacing:.08em;color:#D8D0C0}
+  .foot .credit a{border-bottom:1px solid rgba(216,208,192,.5)}
+  .foot-bottom{margin-top:24px;padding-top:14px;border-top:1px solid rgba(238,233,223,.16);display:flex;
+    justify-content:space-between;gap:12px;flex-wrap:wrap;font-family:var(--mono);font-size:8px;letter-spacing:.1em;
+    text-transform:uppercase;color:#9A9282}
+  .foot .concept-note{font-size:10px;line-height:1.6;color:#9A9282;max-width:60ch}
+
+  @media (max-width:960px){
+    .nav{display:none}
+    .hero{padding-top:112px}
+    .hero-grid,.visit,.grid{grid-template-columns:1fr;gap:26px}
+    .foot{grid-template-columns:1fr}
+    .topbar-in{flex-wrap:wrap;gap:10px}
+    .langs{order:3;width:100%;margin-left:0}
+    .btn-sm{margin-left:auto}
+    .art{min-height:320px}
+  }
+  @media (max-width:600px){
+    .wrap,.topbar-in{padding-left:18px;padding-right:18px}
+    .art-quote{font-size:20px}
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="#top"><strong>스테이 데미샘</strong><i data-i18n="brand_sub">전주 한옥 스테이</i></a>
+    <nav class="nav">
+      <a href="#offer" data-i18n="nav1">공간</a>
+      <a href="#visit" data-i18n="nav2">숙박 안내</a>
+      <a href="mailto:nsof2001@hanmail.com" data-i18n="nav3">문의</a>
+    </nav>
+    <div class="langs" role="group" data-i18n-aria="lang_aria" aria-label="Language">
+      <button type="button" class="lang" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" class="lang is-on" data-lang="ko" aria-pressed="true">KO</button>
+      <button type="button" class="lang" data-lang="ja" aria-pressed="false">JA</button>
+      <button type="button" class="lang" data-lang="zh" aria-pressed="false">ZH</button>
+      <button type="button" class="lang" data-lang="es" aria-pressed="false">ES</button>
+      <button type="button" class="lang" data-lang="vi" aria-pressed="false">VI</button>
+    </div>
+    <a class="btn btn-sm" href="#visit" data-i18n="nav_cta">예약 문의</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="kicker" data-i18n="hero_kick">전주 한옥마을 · 한지길</div>
+        <h1 data-i18n="hero_title">골목 끝 한옥에서, <em>전주의 하루를 천천히.</em></h1>
+        <p data-i18n="hero_lede">데미샘은 전주 한옥마을 한지길의 한옥 스테이입니다. 독채 두 채와 개별객실 하나를 팀 단위로 받고, 대문과 방 사이에는 작은 마당이 있습니다.</p>
+        <div class="hero-cta">
+          <a class="btn" href="#offer" data-i18n="cta1">공간 보기</a>
+          <a class="btn btn-ghost" href="#visit" data-i18n="cta2">숙박 안내</a>
+        </div>
+      </div>
+      <div class="art" aria-hidden="true">
+        <div class="concept" data-i18n="concept_badge">Concept preview · Atelier Web</div>
+        <div class="art-note" data-i18n="art_note">한 채, 한 팀</div>
+        <div class="art-quote" data-i18n="art_quote">“나무 대문을 지나면 골목이 잦아들고, 하루가 느려집니다.”</div>
+        <div class="art-fact" data-i18n="art_fact">독채 2 · 개별객실 1 · 마당</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="offer">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow" data-i18n="sec1_kick">01 — 공간</div>
+        <h2 data-i18n="sec1_title">가온, 다온, 그리고 윤슬.</h2>
+        <p data-i18n="sec1_lede">가온은 방 두 개를 갖춘 4–6인 독채, 다온은 방 세 개를 갖춘 5–9인 독채, 윤슬은 1–3인 개별객실입니다. 세 공간은 같은 마당을 둘러 있습니다.</p>
+      </div>
+      <div class="grid">
+        <article class="item"><div class="n">i1</div><h3 data-i18n="i1_n">독채 가온 · 방 2개</h3><p data-i18n="i1_d">햇살과 숲결, 기준 4인·최대 6인. 주방과 거실을 함께 씁니다.</p></article>
+        <article class="item"><div class="n">i2</div><h3 data-i18n="i2_n">독채 다온 · 방 3개</h3><p data-i18n="i2_d">햇살·숲결·윤슬을 모두 포함한 기준 5인·최대 9인 독채.</p></article>
+        <article class="item"><div class="n">i3</div><h3 data-i18n="i3_n">개별객실 윤슬</h3><p data-i18n="i3_d">1–3인, 별도 출입문. 윤슬 단독 예약 시 주방·거실은 포함되지 않습니다.</p></article>
+        <article class="item"><div class="n">i4</div><h3 data-i18n="i4_n">날짜별 요금</h3><p data-i18n="i4_d">평일 기준 가온 280,000원, 다온 350,000원, 윤슬 80,000원부터. 주말과 공휴일 전날은 요금이 다릅니다.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="visit">
+    <div class="wrap visit">
+      <div>
+        <div class="eyebrow" data-i18n="sec2_kick">02 — 숙박 안내</div>
+        <h2 data-i18n="sec2_title">공영주차장에 세우고 4분 걸어옵니다.</h2>
+        <div style="margin-top:18px">
+          <div class="row"><b data-i18n="h1_l">입실</b><span data-i18n="h1_v">15:00 이후</span></div>
+          <div class="row"><b data-i18n="h2_l">퇴실</b><span data-i18n="h2_v">11:00 이전</span></div>
+          <div class="row"><b data-i18n="h3_l">예약 문의</b><span data-i18n="h3_v">010-3077-8535</span></div>
+        </div>
+        <div class="blocks">
+          <div class="block"><b data-i18n="lbl_address">Address</b><span data-i18n="addr">전북특별자치도 전주시 완산구 한지길 100-7</span></div>
+          <div class="block"><b data-i18n="lbl_getting">Getting here</b><span data-i18n="transit">한옥마을 공영주차장(완산구 기린대로 99)에서 도보 약 4분입니다. 주말·공휴일 오전 10시–오후 6시에는 한옥마을 내부 차량 진입이 제한됩니다.</span></div>
+        </div>
+      </div>
+      <div class="contact">
+        <h3 data-i18n="contact_title" style="font-size:16px">Talk to us directly</h3>
+        <div style="margin-top:8px">
+          <div class="cline"><b data-i18n="lbl_email">Email</b><a href="mailto:nsof2001@hanmail.com">nsof2001@hanmail.com</a></div>
+          <div class="cline"><b data-i18n="lbl_phone">Phone</b><a href="tel:01030778535">010-3077-8535</a></div>
+
+        </div>
+        <a class="btn" href="mailto:nsof2001@hanmail.com" data-i18n="cta_email">Write an email</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <strong>스테이 데미샘</strong>
+        <p data-i18n="foot_tagline">한지길의 한옥 스테이 — 독채 두 채와 개별객실 하나, 하나의 마당.</p>
+        <p class="concept-note" data-i18n="concept_note">이 페이지는 Atelier Web이 제안용으로 만든 시안이며 스테이 데미샘의 공식 홈페이지가 아닙니다.</p>
+        <div class="credit">Concept preview prepared by Atelier Web (<a href="https://atelierweb-studio.github.io/" target="_blank" rel="noopener">atelierweb-studio.github.io</a>)</div>
+      </div>
+      <div>
+        <p style="font-family:var(--mono);font-size:8px;letter-spacing:.18em;text-transform:uppercase;color:#8E8677;margin:0" data-i18n="lbl_hours">Hours</p>
+        <p style="margin-top:8px;font-family:var(--mono);font-size:10px;line-height:1.9;color:#CBC3B3">입실 15:00 · 퇴실 11:00 · 독채 2 · 개별객실 1</p>
+        <p style="margin-top:10px;font-family:var(--mono);font-size:9px;color:#8E8677" data-i18n="foot_lang">EN · KO · JA · ZH · ES · VI</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>스테이 데미샘 · Jeonju · Hanok Village</span>
+      <span>© 2026 Atelier Web · concept</span>
+    </div>
+  </div>
+</footer>
+
+<noscript><div style="position:fixed;left:0;right:0;bottom:0;z-index:80;background:#15140F;color:#EEE9DF;font-family:monospace;font-size:9px;padding:9px 14px;text-align:center">JavaScript is off. Open this page in Safari or Chrome for the six-language switch.</div></noscript>
+
+<script>
+window.I18N = {"en":{"lang_aria":"Language","lbl_hours":"Hours","lbl_address":"Address","lbl_getting":"Getting here","lbl_email":"Email","lbl_phone":"Phone","lbl_messenger":"Message","concept_badge":"Concept preview · Atelier Web","concept_note":"This page is an unsolicited concept preview prepared by Atelier Web. It is not the official website of 스테이 데미샘.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"Talk to us directly","cta_email":"Write an email","brand_sub":"Hanok stay · Jeonju","nav1":"The houses","nav2":"Stay & arrival","nav3":"Contact","nav_cta":"Ask about dates","hero_kick":"Hanji-gil · Jeonju Hanok Village","hero_title":"A hanok at the end of an alley, <em>and a slow day in Jeonju.</em>","hero_lede":"Demisaem is a hanok stay on Hanji-gil in Jeonju Hanok Village. Two whole houses and one single room are let by the group, with a small courtyard between the gate and the rooms.","cta1":"See the houses","cta2":"Stay and arrival","art_note":"One house, one group","art_quote":"“Past the wooden gate, the alley quiets and the day slows.”","art_fact":"2 private houses · 1 single room · on-site courtyard","sec1_kick":"01 — The houses","sec1_title":"Gaon, Daon and Yunseul.","sec1_lede":"Gaon is a two-room house for four to six guests, Daon is a three-room house for five to nine, and Yunseul is a single room for one to three. All three sit around the same courtyard.","i1_n":"Gaon · 2 rooms","i1_d":"Hatsal and Sukgyeol, a house for four guests and up to six. Kitchen and living room included.","i2_n":"Daon · 3 rooms","i2_d":"Hatsal, Sukgyeol and Yunseul together, for five guests and up to nine.","i3_n":"Yunseul · single room","i3_d":"One to three guests, with its own entrance. The kitchen and living room are not included when Yunseul is booked alone.","i4_n":"Rates by day","i4_d":"Weekday from 280,000 won for Gaon, 350,000 for Daon and 80,000 for Yunseul. Weekends and the night before a public holiday are higher.","sec2_kick":"02 — Stay and arrival","sec2_title":"Park at the public car park and walk four minutes.","h1_l":"Check-in","h1_v":"from 15:00","h2_l":"Check-out","h2_v":"by 11:00","h3_l":"Enquiries","h3_v":"010-3077-8535","addr":"100-7 Hanji-gil, Wansan-gu, Jeonju, Jeollabuk-do","transit":"Park at the Hanok Village public car park (99 Girin-daero), about four minutes on foot. On weekends and public holidays, cars cannot enter the village between 10:00 and 18:00.","foot_tagline":"A hanok stay on Hanji-gil — two private houses and one single room, around a single courtyard."},"ko":{"lang_aria":"언어 선택","lbl_hours":"영업시간","lbl_address":"주소","lbl_getting":"오시는 길","lbl_email":"이메일","lbl_phone":"전화","lbl_messenger":"메신저","concept_badge":"시안 미리보기 · Atelier Web","concept_note":"이 페이지는 Atelier Web이 제안용으로 만든 시안이며 스테이 데미샘의 공식 홈페이지가 아닙니다.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"바로 연락하기","cta_email":"이메일 보내기","brand_sub":"전주 한옥 스테이","nav1":"공간","nav2":"숙박 안내","nav3":"문의","nav_cta":"예약 문의","hero_kick":"전주 한옥마을 · 한지길","hero_title":"골목 끝 한옥에서, <em>전주의 하루를 천천히.</em>","hero_lede":"데미샘은 전주 한옥마을 한지길의 한옥 스테이입니다. 독채 두 채와 개별객실 하나를 팀 단위로 받고, 대문과 방 사이에는 작은 마당이 있습니다.","cta1":"공간 보기","cta2":"숙박 안내","art_note":"한 채, 한 팀","art_quote":"“나무 대문을 지나면 골목이 잦아들고, 하루가 느려집니다.”","art_fact":"독채 2 · 개별객실 1 · 마당","sec1_kick":"01 — 공간","sec1_title":"가온, 다온, 그리고 윤슬.","sec1_lede":"가온은 방 두 개를 갖춘 4–6인 독채, 다온은 방 세 개를 갖춘 5–9인 독채, 윤슬은 1–3인 개별객실입니다. 세 공간은 같은 마당을 둘러 있습니다.","i1_n":"독채 가온 · 방 2개","i1_d":"햇살과 숲결, 기준 4인·최대 6인. 주방과 거실을 함께 씁니다.","i2_n":"독채 다온 · 방 3개","i2_d":"햇살·숲결·윤슬을 모두 포함한 기준 5인·최대 9인 독채.","i3_n":"개별객실 윤슬","i3_d":"1–3인, 별도 출입문. 윤슬 단독 예약 시 주방·거실은 포함되지 않습니다.","i4_n":"날짜별 요금","i4_d":"평일 기준 가온 280,000원, 다온 350,000원, 윤슬 80,000원부터. 주말과 공휴일 전날은 요금이 다릅니다.","sec2_kick":"02 — 숙박 안내","sec2_title":"공영주차장에 세우고 4분 걸어옵니다.","h1_l":"입실","h1_v":"15:00 이후","h2_l":"퇴실","h2_v":"11:00 이전","h3_l":"예약 문의","h3_v":"010-3077-8535","addr":"전북특별자치도 전주시 완산구 한지길 100-7","transit":"한옥마을 공영주차장(완산구 기린대로 99)에서 도보 약 4분입니다. 주말·공휴일 오전 10시–오후 6시에는 한옥마을 내부 차량 진입이 제한됩니다.","foot_tagline":"한지길의 한옥 스테이 — 독채 두 채와 개별객실 하나, 하나의 마당."},"ja":{"lang_aria":"言語","lbl_hours":"営業時間","lbl_address":"住所","lbl_getting":"アクセス","lbl_email":"メール","lbl_phone":"電話","lbl_messenger":"メッセージ","concept_badge":"コンセプトプレビュー · Atelier Web","concept_note":"このページは Atelier Web が提案用に制作したコンセプトで、스테이 데미샘 の公式サイトではありません。","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"直接のご連絡","cta_email":"メールを書く","brand_sub":"全州 韓屋ステイ","nav1":"空間","nav2":"ご宿泊案内","nav3":"お問い合わせ","nav_cta":"空室を問い合わせる","hero_kick":"全州韓屋村 · ハンジギル","hero_title":"路地の奥の韓屋で、<em>全州の一日をゆっくりと。</em>","hero_lede":"デミセムは全州韓屋村ハンジギルの韓屋ステイです。一棟貸しの家が2軒と個室が1室、いずれも1組ずつご案内します。門と客室のあいだには小さな中庭があります。","cta1":"空間を見る","cta2":"ご宿泊案内","art_note":"1棟に1組","art_quote":"「木の門をくぐると路地は静まり、一日の速度が落ちます。」","art_fact":"一棟貸し2棟 · 個室1室 · 中庭","sec1_kick":"01 — 空間","sec1_title":"カオン、ダオン、そしてユンスル。","sec1_lede":"カオンは2部屋の4〜6名様用、ダオンは3部屋の5〜9名様用の一棟貸し、ユンスルは1〜3名様用の個室です。3つの空間は同じ中庭を囲んでいます。","i1_n":"カオン · 2部屋","i1_d":"ハッサルとスッキョル、定員4名・最大6名。キッチンとリビングもご利用いただけます。","i2_n":"ダオン · 3部屋","i2_d":"ハッサル・スッキョル・ユンスルを含む、定員5名・最大9名の一棟貸し。","i3_n":"ユンスル · 個室","i3_d":"1〜3名、専用の出入口。ユンスルのみのご予約ではキッチンとリビングは含まれません。","i4_n":"日別料金","i4_d":"平日はカオン280,000ウォン、ダオン350,000ウォン、ユンスル80,000ウォンから。週末と祝前日は料金が異なります。","sec2_kick":"02 — ご宿泊案内","sec2_title":"公共駐車場に停めて、徒歩4分。","h1_l":"チェックイン","h1_v":"15:00以降","h2_l":"チェックアウト","h2_v":"11:00まで","h3_l":"お問い合わせ","h3_v":"010-3077-8535","addr":"全羅北道全州市完山区ハンジギル100-7","transit":"韓屋村公共駐車場（完山区キリンデロ99）から徒歩約4分。週末と祝日の10:00〜18:00は村内への車の乗り入れが制限されます。","foot_tagline":"ハンジギルの韓屋ステイ — 一棟貸し2棟と個室1室、ひとつの中庭。"},"zh":{"lang_aria":"语言","lbl_hours":"营业时间","lbl_address":"地址","lbl_getting":"交通","lbl_email":"邮箱","lbl_phone":"电话","lbl_messenger":"消息","concept_badge":"方案预览 · Atelier Web","concept_note":"本页面是 Atelier Web 制作的概念方案，并非 스테이 데미샘 的官方网站。","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"直接联系","cta_email":"写邮件","brand_sub":"全州 韩屋民宿","nav1":"空间","nav2":"住宿指南","nav3":"联系","nav_cta":"咨询空房","hero_kick":"全州韩屋村 · 韩纸街","hero_title":"巷子尽头的韩屋，<em>慢下来的一天。</em>","hero_lede":"德美森是全州韩屋村韩纸街上的韩屋民宿。两栋整栋出租的院子与一间独立客房，每次只接待一组客人，门与房间之间有小庭院。","cta1":"查看空间","cta2":"住宿指南","art_note":"一栋一组","art_quote":"“推开木门，巷子安静下来，一天也慢了下来。”","art_fact":"整栋2 · 独立客房1 · 小庭院","sec1_kick":"01 — 空间","sec1_title":"佳温、多温与润瑟。","sec1_lede":"佳温为两间房的4–6人整栋，多温为三间房的5–9人整栋，润瑟为1–3人的独立客房。三处空间围绕同一座庭院。","i1_n":"佳温 · 2间房","i1_d":"阳光与林影两间，额定4人、最多6人，含厨房与客厅。","i2_n":"多温 · 3间房","i2_d":"含阳光、林影、润瑟，额定5人、最多9人的整栋。","i3_n":"润瑟 · 独立客房","i3_d":"1–3人，有独立出入口。单独预订润瑟时不含厨房与客厅。","i4_n":"按日价格","i4_d":"平日佳温280,000韩元起、多温350,000韩元起、润瑟80,000韩元起。周末与公休日前一天价格不同。","sec2_kick":"02 — 住宿指南","sec2_title":"停在公共停车场，步行四分钟。","h1_l":"入住","h1_v":"15:00以后","h2_l":"退房","h2_v":"11:00以前","h3_l":"咨询","h3_v":"010-3077-8535","addr":"全罗北道全州市完山区韩纸街100-7","transit":"韩屋村公共停车场（完山区麒麟大路99）步行约4分钟。周末与公休日10:00–18:00车辆不能进入村内。","foot_tagline":"韩纸街的韩屋民宿 — 两栋整栋与一间独立客房，一座庭院。"},"es":{"lang_aria":"Idioma","lbl_hours":"Horario","lbl_address":"Dirección","lbl_getting":"Cómo llegar","lbl_email":"Correo","lbl_phone":"Teléfono","lbl_messenger":"Mensaje","concept_badge":"Vista de concepto · Atelier Web","concept_note":"Esta página es una propuesta de concepto preparada por Atelier Web. No es el sitio oficial de 스테이 데미샘.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"Contacto directo","cta_email":"Escribir un correo","brand_sub":"Hanok · Jeonju","nav1":"Las casas","nav2":"Estancia","nav3":"Contacto","nav_cta":"Consultar fechas","hero_kick":"Hanji-gil · Aldea Hanok de Jeonju","hero_title":"Un hanok al final del callejón, <em>y un día lento en Jeonju.</em>","hero_lede":"Demisaem es una casa hanok en Hanji-gil, dentro de la aldea hanok de Jeonju. Se alquilan dos casas completas y una habitación individual, siempre a un solo grupo, con un pequeño patio entre la puerta y las habitaciones.","cta1":"Ver las casas","cta2":"Estancia y llegada","art_note":"Una casa, un grupo","art_quote":"«Al cruzar la puerta de madera, el callejón se calla y el día va más despacio.»","art_fact":"2 casas · 1 habitación · patio","sec1_kick":"01 — Las casas","sec1_title":"Gaon, Daon y Yunseul.","sec1_lede":"Gaon es una casa de dos habitaciones para cuatro a seis personas, Daon una de tres para cinco a nueve, y Yunseul una habitación para una a tres. Las tres rodean el mismo patio.","i1_n":"Gaon · 2 habitaciones","i1_d":"Hatsal y Sukgyeol, para cuatro personas y hasta seis. Incluye cocina y salón.","i2_n":"Daon · 3 habitaciones","i2_d":"Hatsal, Sukgyeol y Yunseul juntas, para cinco personas y hasta nueve.","i3_n":"Yunseul · habitación","i3_d":"De una a tres personas, con entrada propia. Al reservar solo Yunseul no se incluyen cocina ni salón.","i4_n":"Precio por día","i4_d":"Entre semana desde 280.000 wones para Gaon, 350.000 para Daon y 80.000 para Yunseul. Los fines de semana y la víspera de festivo cuestan más.","sec2_kick":"02 — Estancia y llegada","sec2_title":"Aparque en el parking público y camine cuatro minutos.","h1_l":"Entrada","h1_v":"desde las 15:00","h2_l":"Salida","h2_v":"hasta las 11:00","h3_l":"Consultas","h3_v":"010-3077-8535","addr":"100-7 Hanji-gil, Wansan-gu, Jeonju, Jeollabuk-do","transit":"Aparque en el parking público de la aldea hanok (99 Girin-daero), a unos cuatro minutos a pie. Los fines de semana y festivos no se puede entrar en coche entre las 10:00 y las 18:00.","foot_tagline":"Una casa hanok en Hanji-gil: dos casas completas y una habitación, alrededor de un patio."},"vi":{"lang_aria":"Ngôn ngữ","lbl_hours":"Giờ mở cửa","lbl_address":"Địa chỉ","lbl_getting":"Đường đi","lbl_email":"Email","lbl_phone":"Điện thoại","lbl_messenger":"Tin nhắn","concept_badge":"Bản xem trước ý tưởng · Atelier Web","concept_note":"Trang này là bản phác thảo ý tưởng do Atelier Web thực hiện, không phải website chính thức của 스테이 데미샘.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"Liên hệ trực tiếp","cta_email":"Gửi email","brand_sub":"Hanok · Jeonju","nav1":"Không gian","nav2":"Lưu trú","nav3":"Liên hệ","nav_cta":"Hỏi ngày trống","hero_kick":"Hanji-gil · Làng hanok Jeonju","hero_title":"Một căn hanok cuối ngõ, <em>và một ngày chậm ở Jeonju.</em>","hero_lede":"Demisaem là nhà hanok trên đường Hanji-gil trong làng hanok Jeonju. Hai căn nhà nguyên căn và một phòng riêng, mỗi lần chỉ đón một nhóm, có sân nhỏ giữa cổng và các phòng.","cta1":"Xem không gian","cta2":"Lưu trú và đường đến","art_note":"Một căn, một nhóm","art_quote":"“Qua cánh cổng gỗ, con ngõ lặng đi và ngày dài chậm lại.”","art_fact":"2 nhà nguyên căn · 1 phòng riêng · sân","sec1_kick":"01 — Không gian","sec1_title":"Gaon, Daon và Yunseul.","sec1_lede":"Gaon là nhà hai phòng cho 4–6 khách, Daon là nhà ba phòng cho 5–9 khách, Yunseul là phòng riêng cho 1–3 khách. Cả ba cùng nhìn ra một sân.","i1_n":"Gaon · 2 phòng","i1_d":"Hatsal và Sukgyeol, cho 4 khách, tối đa 6. Có bếp và phòng khách.","i2_n":"Daon · 3 phòng","i2_d":"Gồm Hatsal, Sukgyeol và Yunseul, cho 5 khách, tối đa 9.","i3_n":"Yunseul · phòng riêng","i3_d":"1–3 khách, có lối vào riêng. Khi đặt riêng Yunseul thì không gồm bếp và phòng khách.","i4_n":"Giá theo ngày","i4_d":"Ngày thường từ 280.000 won cho Gaon, 350.000 won cho Daon và 80.000 won cho Yunseul. Cuối tuần và đêm trước ngày lễ giá khác.","sec2_kick":"02 — Lưu trú và đường đến","sec2_title":"Đỗ xe ở bãi công cộng rồi đi bộ bốn phút.","h1_l":"Nhận phòng","h1_v":"từ 15:00","h2_l":"Trả phòng","h2_v":"trước 11:00","h3_l":"Hỏi đặt phòng","h3_v":"010-3077-8535","addr":"100-7 Hanji-gil, Wansan-gu, Jeonju, Jeollabuk-do","transit":"Đỗ xe ở bãi công cộng làng hanok (99 Girin-daero), đi bộ khoảng bốn phút. Cuối tuần và ngày lễ, từ 10:00 đến 18:00 xe không vào được trong làng.","foot_tagline":"Nhà hanok trên Hanji-gil — hai nhà nguyên căn và một phòng riêng, quanh một sân."}};
+</script>
+<script>
+(function(){
+  var dict = window.I18N || {}, LANGS = ['en','ko','ja','zh','es','vi'], current = 'ko';
+  function t(k){
+    var pack = dict[current] || dict.en || {};
+    if (pack[k] !== undefined) return pack[k];
+    return (dict.en && dict.en[k] !== undefined) ? dict.en[k] : '';
+  }
+  function apply(lang){
+    if (LANGS.indexOf(lang) < 0) lang = 'en';
+    current = lang;
+    document.documentElement.setAttribute('lang', lang === 'zh' ? 'zh-Hans' : lang);
+    document.documentElement.setAttribute('data-lang', lang);
+    document.querySelectorAll('[data-i18n]').forEach(function(el){
+      var v = t(el.getAttribute('data-i18n'));
+      if (v !== '') el.innerHTML = v;
+    });
+    document.querySelectorAll('[data-i18n-aria]').forEach(function(el){
+      var v = t(el.getAttribute('data-i18n-aria'));
+      if (v !== '') el.setAttribute('aria-label', v);
+    });
+    document.querySelectorAll('.lang').forEach(function(b){
+      var on = b.getAttribute('data-lang') === lang;
+      b.classList.toggle('is-on', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    try { localStorage.setItem('aw_concept_lang', lang); } catch(e) {}
+  }
+  document.querySelectorAll('.lang').forEach(function(b){
+    b.addEventListener('click', function(){ apply(b.getAttribute('data-lang')); });
+  });
+  var saved = null;
+  try { saved = localStorage.getItem('aw_concept_lang'); } catch(e) {}
+  if (LANGS.indexOf(saved) < 0) saved = 'ko';
+  apply(saved);
+})();
+</script>
+</body>
+</html>

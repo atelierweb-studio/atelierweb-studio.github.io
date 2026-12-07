@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ko" data-lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MEINE — 제주 구좌 독채 스테이 (개념 시안)</title>
+<meta name="description" content="Concept preview for MEINE, a set of private houses with individual gardens in Gujwa, Jeju, in six languages.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#4A4A46">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230F0E0B'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='13' fill='%23F5F1E8' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#F7F5EF; --bg2:#EFEBE1; --card:#FFFFFF; --ink:#15140F; --ink2:#43403A;
+    --muted:#787264; --line:rgba(21,20,15,.14); --accent:#8C5A2B; --accent2:#2E4038;
+    --tint:rgba(140,90,43,.08);
+    --serif:"New York",ui-serif,"Iowan Old Style","Palatino Linotype",Georgia,"Noto Serif KR",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Pretendard",Roboto,Arial,sans-serif;
+    --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+    --r:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+  h1,h2,h3{margin:0;font-family:var(--serif);font-weight:400;letter-spacing:-.01em}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 28px}
+  .eyebrow{font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
+  .topbar{position:fixed;inset:0 0 auto;z-index:50;background:var(--bg);background:color-mix(in srgb,var(--bg) 93%,transparent);
+    -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .topbar-in{max-width:1140px;margin:0 auto;padding:11px 28px;display:flex;align-items:center;gap:22px}
+  .brand{display:flex;flex-direction:column;line-height:1}
+  .brand strong{font-family:var(--serif);font-weight:400;font-size:20px;letter-spacing:.01em}
+  .brand i{font-style:normal;font-family:var(--mono);font-size:7.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+  .nav{display:flex;gap:18px}
+  .nav a{font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);
+    padding-bottom:3px;border-bottom:1px solid transparent}
+  .nav a:hover{color:var(--accent);border-color:var(--accent)}
+  .langs{display:flex;gap:5px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+  .langs::-webkit-scrollbar{display:none}
+  .lang{font-family:var(--mono);font-size:9.5px;border:1px solid var(--line);border-radius:99px;padding:6px 8px;
+    white-space:nowrap;color:var(--ink2);transition:.16s}
+  .lang:hover{border-color:var(--accent);color:var(--accent)}
+  .lang.is-on{background:var(--accent2);color:#fff;border-color:var(--accent2)}
+  .btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent2);color:#fff;border:1px solid var(--accent2);
+    font-family:var(--mono);font-size:9.5px;letter-spacing:.13em;text-transform:uppercase;padding:12px 18px;border-radius:99px;transition:.18s}
+  .btn:hover{background:var(--accent);border-color:var(--accent)}
+  .btn-sm{padding:9px 14px;font-size:8.5px;flex:0 0 auto}
+  .btn-ghost{background:transparent;color:var(--accent2);border-color:var(--line)}
+  .btn-ghost:hover{background:var(--accent2);color:#fff;border-color:var(--accent2)}
+
+  .hero{padding:132px 0 60px}
+  .hero-grid{display:grid;grid-template-columns:1.04fr .96fr;gap:48px;align-items:center}
+  .kicker{font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+  h1{margin-top:16px;font-size:clamp(36px,4.8vw,58px);line-height:1.05}
+  h1 em{font-style:italic;color:var(--accent)}
+  .hero p{margin:18px 0 0;font-size:15.5px;line-height:1.7;color:var(--ink2);max-width:46ch}
+  .hero-cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+  .art{position:relative;border-radius:20px;overflow:hidden;min-height:360px;border:1px solid var(--line);
+    background:linear-gradient(168deg,var(--bg2),var(--bg));
+    background-image:linear-gradient(168deg,var(--bg2),color-mix(in srgb,var(--accent) 12%,var(--bg2)))}
+  .art::before{content:"";position:absolute;width:280px;height:280px;border-radius:50%;left:-50px;top:-70px;
+    border:1px solid var(--line);border-color:color-mix(in srgb,var(--accent) 30%,transparent)}
+  .art::after{content:"";position:absolute;width:150px;height:150px;border-radius:50%;right:-30px;bottom:70px;
+    background:radial-gradient(circle at 35% 30%,#fff,transparent 70%)}
+  .art-note{position:absolute;left:22px;top:22px;font-family:var(--mono);font-size:8px;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--accent)}
+  .art-quote{position:absolute;left:22px;right:22px;top:46%;transform:translateY(-50%);font-family:var(--serif);
+    font-size:23px;line-height:1.28;color:var(--accent2);max-width:24ch}
+  .art-fact{position:absolute;left:22px;right:22px;bottom:20px;background:rgba(255,255,255,.86);border-radius:12px;
+    padding:12px 14px;font-family:var(--mono);font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);
+    box-shadow:0 12px 26px -20px rgba(21,20,15,.5)}
+  .concept{position:absolute;right:16px;top:16px;background:rgba(255,255,255,.9);border:1px solid var(--line);border-radius:99px;
+    padding:5px 10px;font-family:var(--mono);font-size:7.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+
+  .sec{padding:58px 0;border-top:1px solid var(--line)}
+  .sec-head{margin-bottom:26px;max-width:62ch}
+  h2{font-size:clamp(25px,3vw,36px);line-height:1.12;margin-top:10px}
+  .sec-head p{margin:10px 0 0;font-size:13px;line-height:1.65;color:var(--muted)}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .item{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;transition:.2s}
+  .item:hover{border-color:var(--accent);box-shadow:0 16px 30px -26px rgba(21,20,15,.5)}
+  .item .n{font-family:var(--mono);font-size:8.5px;letter-spacing:.16em;color:var(--accent)}
+  .item h3{font-size:18px;margin-top:8px;line-height:1.28}
+  .item p{margin:8px 0 0;font-size:12px;line-height:1.62;color:var(--muted)}
+
+  .visit{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+  .row{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--line);font-size:12px}
+  .row b{font-family:var(--mono);font-size:8.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:400}
+  .row span{font-family:var(--mono);font-size:10.5px;color:var(--ink2);text-align:right}
+  .blocks{margin-top:18px}
+  .block{margin-top:14px}
+  .block b{display:block;font-family:var(--mono);font-size:8px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+  .block span{display:block;margin-top:5px;font-size:12.5px;line-height:1.65;color:var(--ink2)}
+  .contact{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;align-self:start}
+  .contact h3{font-size:19px}
+  .cline{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:12px}
+  .cline:last-of-type{border-bottom:0}
+  .cline b{font-family:var(--mono);font-size:8px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:400}
+  .cline a{font-size:12px;color:var(--accent2);border-bottom:1px solid var(--line);border-bottom-color:color-mix(in srgb,var(--accent) 50%,transparent);
+    text-underline-offset:2px;word-break:break-all}
+  .contact .btn{margin-top:16px;width:100%;justify-content:center}
+
+  footer{background:var(--ink);color:#EEE9DF;padding:44px 0 26px;margin-top:14px}
+  .foot{display:grid;grid-template-columns:1.4fr .6fr;gap:26px}
+  .foot strong{font-family:var(--serif);font-weight:400;font-size:19px}
+  .foot p{margin:12px 0 0;font-size:10.5px;line-height:1.7;color:#B6AE9E;max-width:52ch}
+  .foot .credit{margin-top:14px;font-family:var(--mono);font-size:8.5px;letter-spacing:.08em;color:#D8D0C0}
+  .foot .credit a{border-bottom:1px solid rgba(216,208,192,.5)}
+  .foot-bottom{margin-top:24px;padding-top:14px;border-top:1px solid rgba(238,233,223,.16);display:flex;
+    justify-content:space-between;gap:12px;flex-wrap:wrap;font-family:var(--mono);font-size:8px;letter-spacing:.1em;
+    text-transform:uppercase;color:#9A9282}
+  .foot .concept-note{font-size:10px;line-height:1.6;color:#9A9282;max-width:60ch}
+
+  @media (max-width:960px){
+    .nav{display:none}
+    .hero{padding-top:112px}
+    .hero-grid,.visit,.grid{grid-template-columns:1fr;gap:26px}
+    .foot{grid-template-columns:1fr}
+    .topbar-in{flex-wrap:wrap;gap:10px}
+    .langs{order:3;width:100%;margin-left:0}
+    .btn-sm{margin-left:auto}
+    .art{min-height:320px}
+  }
+  @media (max-width:600px){
+    .wrap,.topbar-in{padding-left:18px;padding-right:18px}
+    .art-quote{font-size:20px}
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="#top"><strong>MEINE</strong><i data-i18n="brand_sub">제주 구좌 독채 스테이</i></a>
+    <nav class="nav">
+      <a href="#offer" data-i18n="nav1">객실</a>
+      <a href="#visit" data-i18n="nav2">숙박 안내</a>
+      <a href="mailto:meine.jeju@gmail.com" data-i18n="nav3">문의</a>
+    </nav>
+    <div class="langs" role="group" data-i18n-aria="lang_aria" aria-label="Language">
+      <button type="button" class="lang" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" class="lang is-on" data-lang="ko" aria-pressed="true">KO</button>
+      <button type="button" class="lang" data-lang="ja" aria-pressed="false">JA</button>
+      <button type="button" class="lang" data-lang="zh" aria-pressed="false">ZH</button>
+      <button type="button" class="lang" data-lang="es" aria-pressed="false">ES</button>
+      <button type="button" class="lang" data-lang="vi" aria-pressed="false">VI</button>
+    </div>
+    <a class="btn btn-sm" href="#visit" data-i18n="nav_cta">예약 문의</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="kicker" data-i18n="hero_kick">제주 구좌 · 종달리</div>
+        <h1 data-i18n="hero_title">벽과 정원, 빛만 남긴 집, <em>구좌의 조용한 독채.</em></h1>
+        <p data-i18n="hero_lede">MEINE은 제주 동쪽 구좌 종달리의 작은 독채 스테이입니다. 모든 객실이 각자의 정원을 가진 별도의 집이고, 창 대신 안쪽 정원과 하늘로 빛이 들어옵니다.</p>
+        <div class="hero-cta">
+          <a class="btn" href="#offer" data-i18n="cta1">객실 보기</a>
+          <a class="btn btn-ghost" href="#visit" data-i18n="cta2">숙박 안내</a>
+        </div>
+      </div>
+      <div class="art" aria-hidden="true">
+        <div class="concept" data-i18n="concept_badge">Concept preview · Atelier Web</div>
+        <div class="art-note" data-i18n="art_note">정원이 있는 객실</div>
+        <div class="art-quote" data-i18n="art_quote">“창 없는 벽, 그 안에는 정원과 하늘.”</div>
+        <div class="art-fact" data-i18n="art_fact">독채 객실 · 개별 정원 · 객실당 주차 1대</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="offer">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow" data-i18n="sec1_kick">01 — 객실</div>
+        <h2 data-i18n="sec1_title">객실마다 하나의 집.</h2>
+        <p data-i18n="sec1_lede">모든 객실은 별도의 집으로 운영되며, 사계절의 변화를 느낄 수 있는 개별 정원이 있습니다. 건물은 장식 없이 벽 자체로 서고, 안쪽 정원과 하늘을 향해 열립니다.</p>
+      </div>
+      <div class="grid">
+        <article class="item"><div class="n">i1</div><h3 data-i18n="i1_n">객실이 곧 한 채</h3><p data-i18n="i1_d">공유 건물의 한 방이 아니라, 객실마다 독립된 집입니다.</p></article>
+        <article class="item"><div class="n">i2</div><h3 data-i18n="i2_n">객실마다 정원</h3><p data-i18n="i2_d">각 객실에 개별 정원이 있어 빛과 계절을 마주합니다.</p></article>
+        <article class="item"><div class="n">i3</div><h3 data-i18n="i3_n">주차</h3><p data-i18n="i3_d">객실마다 차 한 대를 세울 수 있습니다.</p></article>
+        <article class="item"><div class="n">i4</div><h3 data-i18n="i4_n">입실 전 안내</h3><p data-i18n="i4_d">자세한 위치는 입실 전에 문자로 안내드립니다.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="visit">
+    <div class="wrap visit">
+      <div>
+        <div class="eyebrow" data-i18n="sec2_kick">02 — 숙박 안내</div>
+        <h2 data-i18n="sec2_title">제주 동쪽, 종달리.</h2>
+        <div style="margin-top:18px">
+          <div class="row"><b data-i18n="h1_l">상담</b><span data-i18n="h1_v">10:00–16:00</span></div>
+          <div class="row"><b data-i18n="h2_l">주차</b><span data-i18n="h2_v">객실당 1대</span></div>
+          <div class="row"><b data-i18n="h3_l">전화</b><span data-i18n="h3_v">010-3462-3338</span></div>
+        </div>
+        <div class="blocks">
+          <div class="block"><b data-i18n="lbl_address">Address</b><span data-i18n="addr">제주특별자치도 제주시 구좌읍 종달논길 72-10</span></div>
+          <div class="block"><b data-i18n="lbl_getting">Getting here</b><span data-i18n="transit">자세한 위치는 입실 전 문자로 안내드립니다. 객실마다 주차 공간이 한 대씩 있습니다.</span></div>
+        </div>
+      </div>
+      <div class="contact">
+        <h3 data-i18n="contact_title" style="font-size:16px">Talk to us directly</h3>
+        <div style="margin-top:8px">
+          <div class="cline"><b data-i18n="lbl_email">Email</b><a href="mailto:meine.jeju@gmail.com">meine.jeju@gmail.com</a></div>
+          <div class="cline"><b data-i18n="lbl_phone">Phone</b><a href="tel:01034623338">010-3462-3338</a></div>
+
+        </div>
+        <a class="btn" href="mailto:meine.jeju@gmail.com" data-i18n="cta_email">Write an email</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <strong>MEINE</strong>
+        <p data-i18n="foot_tagline">제주 구좌의 독채 스테이 — 객실마다 정원, 벽과 빛.</p>
+        <p class="concept-note" data-i18n="concept_note">이 페이지는 Atelier Web이 제안용으로 만든 시안이며 MEINE의 공식 홈페이지가 아닙니다.</p>
+        <div class="credit">Concept preview prepared by Atelier Web (<a href="https://atelierweb-studio.github.io/" target="_blank" rel="noopener">atelierweb-studio.github.io</a>)</div>
+      </div>
+      <div>
+        <p style="font-family:var(--mono);font-size:8px;letter-spacing:.18em;text-transform:uppercase;color:#8E8677;margin:0" data-i18n="lbl_hours">Hours</p>
+        <p style="margin-top:8px;font-family:var(--mono);font-size:10px;line-height:1.9;color:#CBC3B3">독채 객실 · 객실별 정원 · 상담 10:00–16:00</p>
+        <p style="margin-top:10px;font-family:var(--mono);font-size:9px;color:#8E8677" data-i18n="foot_lang">EN · KO · JA · ZH · ES · VI</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>MEINE · Jeju · Gujwa</span>
+      <span>© 2026 Atelier Web · concept</span>
+    </div>
+  </div>
+</footer>
+
+<noscript><div style="position:fixed;left:0;right:0;bottom:0;z-index:80;background:#15140F;color:#EEE9DF;font-family:monospace;font-size:9px;padding:9px 14px;text-align:center">JavaScript is off. Open this page in Safari or Chrome for the six-language switch.</div></noscript>
+
+<script>
+window.I18N = {"en":{"lang_aria":"Language","lbl_hours":"Hours","lbl_address":"Address","lbl_getting":"Getting here","lbl_email":"Email","lbl_phone":"Phone","lbl_messenger":"Message","concept_badge":"Concept preview · Atelier Web","concept_note":"This page is an unsolicited concept preview prepared by Atelier Web. It is not the official website of MEINE.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"Talk to us directly","cta_email":"Write an email","brand_sub":"Private houses · Gujwa, Jeju","nav1":"The rooms","nav2":"Stay & arrival","nav3":"Contact","nav_cta":"Ask about dates","hero_kick":"Jongdal-ri · Gujwa, Jeju","hero_title":"Walls, a garden and light, <em>and nothing else.</em>","hero_lede":"MEINE is a small group of houses in Jongdal-ri, Gujwa, on the east of Jeju. Each room is a separate house with its own garden, built so that light comes in from the inner courtyard rather than the street.","cta1":"See the rooms","cta2":"Stay and arrival","art_note":"A room with its own garden","art_quote":"“A wall without windows, and inside, a garden and the sky.”","art_fact":"Private houses · individual gardens · one car each","sec1_kick":"01 — The rooms","sec1_title":"Each room is a house of its own.","sec1_lede":"Every room is let as a separate house, with a garden that changes through the four seasons. The buildings keep their walls plain, without decoration, and open to the inner garden and the sky.","i1_n":"A house per room","i1_d":"Each room is a separate house, not a room inside a shared building.","i2_n":"A garden for each","i2_d":"Every room has its own garden, facing the light and the seasons.","i3_n":"Parking","i3_d":"One car can park at each room.","i4_n":"Before you arrive","i4_d":"The host sends the detailed directions by message before check-in.","sec2_kick":"02 — Stay and arrival","sec2_title":"Jongdal-ri, on the east of Jeju.","h1_l":"Enquiries","h1_v":"10:00–16:00","h2_l":"Parking","h2_v":"one car per room","h3_l":"Phone","h3_v":"010-3462-3338","addr":"72-10 Jongdalnon-gil, Gujwa-eup, Jeju-si, Jeju","transit":"Directions are sent by message before check-in. One parking space is available at each room.","foot_tagline":"Private houses in Gujwa, Jeju — each room with its own garden, walls and light."},"ko":{"lang_aria":"언어 선택","lbl_hours":"영업시간","lbl_address":"주소","lbl_getting":"오시는 길","lbl_email":"이메일","lbl_phone":"전화","lbl_messenger":"메신저","concept_badge":"시안 미리보기 · Atelier Web","concept_note":"이 페이지는 Atelier Web이 제안용으로 만든 시안이며 MEINE의 공식 홈페이지가 아닙니다.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"바로 연락하기","cta_email":"이메일 보내기","brand_sub":"제주 구좌 독채 스테이","nav1":"객실","nav2":"숙박 안내","nav3":"문의","nav_cta":"예약 문의","hero_kick":"제주 구좌 · 종달리","hero_title":"벽과 정원, 빛만 남긴 집, <em>구좌의 조용한 독채.</em>","hero_lede":"MEINE은 제주 동쪽 구좌 종달리의 작은 독채 스테이입니다. 모든 객실이 각자의 정원을 가진 별도의 집이고, 창 대신 안쪽 정원과 하늘로 빛이 들어옵니다.","cta1":"객실 보기","cta2":"숙박 안내","art_note":"정원이 있는 객실","art_quote":"“창 없는 벽, 그 안에는 정원과 하늘.”","art_fact":"독채 객실 · 개별 정원 · 객실당 주차 1대","sec1_kick":"01 — 객실","sec1_title":"객실마다 하나의 집.","sec1_lede":"모든 객실은 별도의 집으로 운영되며, 사계절의 변화를 느낄 수 있는 개별 정원이 있습니다. 건물은 장식 없이 벽 자체로 서고, 안쪽 정원과 하늘을 향해 열립니다.","i1_n":"객실이 곧 한 채","i1_d":"공유 건물의 한 방이 아니라, 객실마다 독립된 집입니다.","i2_n":"객실마다 정원","i2_d":"각 객실에 개별 정원이 있어 빛과 계절을 마주합니다.","i3_n":"주차","i3_d":"객실마다 차 한 대를 세울 수 있습니다.","i4_n":"입실 전 안내","i4_d":"자세한 위치는 입실 전에 문자로 안내드립니다.","sec2_kick":"02 — 숙박 안내","sec2_title":"제주 동쪽, 종달리.","h1_l":"상담","h1_v":"10:00–16:00","h2_l":"주차","h2_v":"객실당 1대","h3_l":"전화","h3_v":"010-3462-3338","addr":"제주특별자치도 제주시 구좌읍 종달논길 72-10","transit":"자세한 위치는 입실 전 문자로 안내드립니다. 객실마다 주차 공간이 한 대씩 있습니다.","foot_tagline":"제주 구좌의 독채 스테이 — 객실마다 정원, 벽과 빛."},"ja":{"lang_aria":"言語","lbl_hours":"営業時間","lbl_address":"住所","lbl_getting":"アクセス","lbl_email":"メール","lbl_phone":"電話","lbl_messenger":"メッセージ","concept_badge":"コンセプトプレビュー · Atelier Web","concept_note":"このページは Atelier Web が提案用に制作したコンセプトで、MEINE の公式サイトではありません。","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"直接のご連絡","cta_email":"メールを書く","brand_sub":"済州クジャ 一棟ステイ","nav1":"客室","nav2":"ご宿泊案内","nav3":"お問い合わせ","nav_cta":"空室を問い合わせる","hero_kick":"済州 · クジャ · チョンダル里","hero_title":"壁と庭と光だけを残した家、<em>クジャの静かな一棟。</em>","hero_lede":"MEINEは済州東部クジャのチョンダル里にある小さな一棟ステイです。すべての客室がそれぞれの庭を持つ独立した家で、窓ではなく内側の庭と空へ光が入ります。","cta1":"客室を見る","cta2":"ご宿泊案内","art_note":"庭のある客室","art_quote":"「窓のない壁、その内側に庭と空。」","art_fact":"一棟客室 · 各室の庭 · 1室1台駐車","sec1_kick":"01 — 客室","sec1_title":"客室ごとにひとつの家。","sec1_lede":"すべての客室は独立した家として運営され、四季の変化を感じられる専用の庭があります。建物は装飾を排して壁そのものとして立ち、内側の庭と空へ開いています。","i1_n":"客室が一棟","i1_d":"共用建物の一室ではなく、客室ごとに独立した家です。","i2_n":"各室に庭","i2_d":"客室ごとの庭で、光と季節に向き合えます。","i3_n":"駐車","i3_d":"客室ごとに車1台分の駐車スペースがあります。","i4_n":"ご到着前のご案内","i4_d":"詳しい場所はチェックイン前にメッセージでお送りします。","sec2_kick":"02 — ご宿泊案内","sec2_title":"済州東部、チョンダル里。","h1_l":"お問い合わせ","h1_v":"10:00〜16:00","h2_l":"駐車","h2_v":"1室1台","h3_l":"電話","h3_v":"010-3462-3338","addr":"済州特別自治道済州市クジャ邑チョンダルノンギル72-10","transit":"詳しい場所はチェックイン前にメッセージでご案内します。客室ごとに駐車スペースが1台分あります。","foot_tagline":"済州クジャの一棟ステイ — 客室ごとの庭、壁と光。"},"zh":{"lang_aria":"语言","lbl_hours":"营业时间","lbl_address":"地址","lbl_getting":"交通","lbl_email":"邮箱","lbl_phone":"电话","lbl_messenger":"消息","concept_badge":"方案预览 · Atelier Web","concept_note":"本页面是 Atelier Web 制作的概念方案，并非 MEINE 的官方网站。","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"直接联系","cta_email":"写邮件","brand_sub":"济州旧左 独立庭院","nav1":"客房","nav2":"住宿指南","nav3":"联系","nav_cta":"咨询空房","hero_kick":"济州 · 旧左 · 终达里","hero_title":"只留下墙、庭院与光的房子，<em>旧左的安静一整栋。</em>","hero_lede":"MEINE 是济州东部旧左终达里的小型独立庭院民宿。每间客房都是带独立庭院的单独建筑，光从内侧庭院与天空进入，而不是街道一侧。","cta1":"查看客房","cta2":"住宿指南","art_note":"带庭院的客房","art_quote":"“没有窗的墙，里面是庭院与天空。”","art_fact":"独立客房 · 各自庭院 · 每室一车位","sec1_kick":"01 — 客房","sec1_title":"每间客房都是一栋房子。","sec1_lede":"所有客房都作为独立建筑运营，各有一座能感受四季变化的庭院。建筑不加装饰，以墙本身站立，朝向内侧庭院与天空敞开。","i1_n":"一室一栋","i1_d":"不是共用建筑里的一间房，每间客房都是独立的房子。","i2_n":"各自的庭院","i2_d":"每间客房都有独立庭院，面向光与季节。","i3_n":"停车","i3_d":"每间客房可停一辆车。","i4_n":"入住前告知","i4_d":"详细位置在入住前以短信告知。","sec2_kick":"02 — 住宿指南","sec2_title":"济州东部，终达里。","h1_l":"咨询","h1_v":"10:00–16:00","h2_l":"停车","h2_v":"每室一辆","h3_l":"电话","h3_v":"010-3462-3338","addr":"济州特别自治道济州市旧左邑终达论路72-10","transit":"详细位置在入住前以短信告知。每间客房有一个停车位。","foot_tagline":"济州旧左的独立庭院 — 每室一院，墙与光。"},"es":{"lang_aria":"Idioma","lbl_hours":"Horario","lbl_address":"Dirección","lbl_getting":"Cómo llegar","lbl_email":"Correo","lbl_phone":"Teléfono","lbl_messenger":"Mensaje","concept_badge":"Vista de concepto · Atelier Web","concept_note":"Esta página es una propuesta de concepto preparada por Atelier Web. No es el sitio oficial de MEINE.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"Contacto directo","cta_email":"Escribir un correo","brand_sub":"Casas privadas · Gujwa, Jeju","nav1":"Las casas","nav2":"Estancia","nav3":"Contacto","nav_cta":"Consultar fechas","hero_kick":"Jongdal-ri · Gujwa, Jeju","hero_title":"Muros, un jardín y luz, <em>y nada más.</em>","hero_lede":"MEINE es un pequeño conjunto de casas en Jongdal-ri, Gujwa, en el este de Jeju. Cada habitación es una casa independiente con su propio jardín, abierta al patio interior y al cielo en lugar de a la calle.","cta1":"Ver las casas","cta2":"Estancia y llegada","art_note":"Una casa con jardín","art_quote":"«Un muro sin ventanas y, dentro, un jardín y el cielo.»","art_fact":"Casas privadas · jardín propio · un coche","sec1_kick":"01 — Las casas","sec1_title":"Cada habitación es una casa.","sec1_lede":"Cada habitación se alquila como una casa separada, con un jardín que cambia con las estaciones. Los edificios mantienen los muros desnudos, sin decoración, y se abren al jardín interior y al cielo.","i1_n":"Una casa por habitación","i1_d":"No es una habitación dentro de un edificio compartido: cada una es una casa.","i2_n":"Un jardín para cada una","i2_d":"Cada habitación tiene su jardín, frente a la luz y las estaciones.","i3_n":"Aparcamiento","i3_d":"Se puede aparcar un coche en cada casa.","i4_n":"Antes de llegar","i4_d":"El anfitrión envía las indicaciones exactas por mensaje antes de la entrada.","sec2_kick":"02 — Estancia y llegada","sec2_title":"Jongdal-ri, en el este de Jeju.","h1_l":"Consultas","h1_v":"10:00–16:00","h2_l":"Aparcamiento","h2_v":"un coche por casa","h3_l":"Teléfono","h3_v":"010-3462-3338","addr":"72-10 Jongdalnon-gil, Gujwa-eup, Jeju-si, Jeju","transit":"Las indicaciones se envían por mensaje antes de la entrada. Hay una plaza de aparcamiento en cada casa.","foot_tagline":"Casas privadas en Gujwa, Jeju: cada una con su jardín, sus muros y su luz."},"vi":{"lang_aria":"Ngôn ngữ","lbl_hours":"Giờ mở cửa","lbl_address":"Địa chỉ","lbl_getting":"Đường đi","lbl_email":"Email","lbl_phone":"Điện thoại","lbl_messenger":"Tin nhắn","concept_badge":"Bản xem trước ý tưởng · Atelier Web","concept_note":"Trang này là bản phác thảo ý tưởng do Atelier Web thực hiện, không phải website chính thức của MEINE.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"Liên hệ trực tiếp","cta_email":"Gửi email","brand_sub":"Nhà riêng · Gujwa, Jeju","nav1":"Các phòng","nav2":"Lưu trú","nav3":"Liên hệ","nav_cta":"Hỏi ngày trống","hero_kick":"Jongdal-ri · Gujwa, Jeju","hero_title":"Tường, sân vườn và ánh sáng, <em>chỉ có thế.</em>","hero_lede":"MEINE là một cụm nhà nhỏ ở Jongdal-ri, Gujwa, phía đông Jeju. Mỗi phòng là một ngôi nhà riêng có sân vườn của mình, đón ánh sáng từ sân trong và bầu trời thay vì từ phố.","cta1":"Xem các phòng","cta2":"Lưu trú và đường đến","art_note":"Một phòng, một khu vườn","art_quote":"“Bức tường không cửa sổ, bên trong là vườn và trời.”","art_fact":"Nhà riêng · vườn riêng · mỗi phòng một xe","sec1_kick":"01 — Các phòng","sec1_title":"Mỗi phòng là một ngôi nhà.","sec1_lede":"Mỗi phòng được cho thuê như một ngôi nhà riêng, có khu vườn đổi theo bốn mùa. Các căn nhà giữ bức tường trơn, không trang trí, mở ra sân trong và bầu trời.","i1_n":"Mỗi phòng một nhà","i1_d":"Không phải một phòng trong tòa nhà chung, mà là nhà riêng cho từng phòng.","i2_n":"Vườn riêng","i2_d":"Mỗi phòng có khu vườn riêng, hướng ra ánh sáng và mùa.","i3_n":"Đỗ xe","i3_d":"Mỗi phòng có chỗ đỗ một xe.","i4_n":"Trước khi đến","i4_d":"Chủ nhà gửi chỉ dẫn chi tiết qua tin nhắn trước giờ nhận phòng.","sec2_kick":"02 — Lưu trú và đường đến","sec2_title":"Jongdal-ri, phía đông Jeju.","h1_l":"Hỏi thăm","h1_v":"10:00–16:00","h2_l":"Đỗ xe","h2_v":"một xe mỗi phòng","h3_l":"Điện thoại","h3_v":"010-3462-3338","addr":"72-10 Jongdalnon-gil, Gujwa-eup, Jeju-si, Jeju","transit":"Chỉ dẫn được gửi qua tin nhắn trước giờ nhận phòng. Mỗi phòng có một chỗ đỗ xe.","foot_tagline":"Nhà riêng ở Gujwa, Jeju — mỗi phòng một khu vườn, tường và ánh sáng."}};
+</script>
+<script>
+(function(){
+  var dict = window.I18N || {}, LANGS = ['en','ko','ja','zh','es','vi'], current = 'ko';
+  function t(k){
+    var pack = dict[current] || dict.en || {};
+    if (pack[k] !== undefined) return pack[k];
+    return (dict.en && dict.en[k] !== undefined) ? dict.en[k] : '';
+  }
+  function apply(lang){
+    if (LANGS.indexOf(lang) < 0) lang = 'en';
+    current = lang;
+    document.documentElement.setAttribute('lang', lang === 'zh' ? 'zh-Hans' : lang);
+    document.documentElement.setAttribute('data-lang', lang);
+    document.querySelectorAll('[data-i18n]').forEach(function(el){
+      var v = t(el.getAttribute('data-i18n'));
+      if (v !== '') el.innerHTML = v;
+    });
+    document.querySelectorAll('[data-i18n-aria]').forEach(function(el){
+      var v = t(el.getAttribute('data-i18n-aria'));
+      if (v !== '') el.setAttribute('aria-label', v);
+    });
+    document.querySelectorAll('.lang').forEach(function(b){
+      var on = b.getAttribute('data-lang') === lang;
+      b.classList.toggle('is-on', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    try { localStorage.setItem('aw_concept_lang', lang); } catch(e) {}
+  }
+  document.querySelectorAll('.lang').forEach(function(b){
+    b.addEventListener('click', function(){ apply(b.getAttribute('data-lang')); });
+  });
+  var saved = null;
+  try { saved = localStorage.getItem('aw_concept_lang'); } catch(e) {}
+  if (LANGS.indexOf(saved) < 0) saved = 'ko';
+  apply(saved);
+})();
+</script>
+</body>
+</html>

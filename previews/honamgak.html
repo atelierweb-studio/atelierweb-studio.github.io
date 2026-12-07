@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ko" data-lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>호남각 — 전주 한정식 (개념 시안)</title>
+<meta name="description" content="Concept preview for Honamgak, a Korean table restaurant in Jeonju since 2000, in six languages.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#7A4A2E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230F0E0B'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='13' fill='%23F5F1E8' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#F7F5EF; --bg2:#EFEBE1; --card:#FFFFFF; --ink:#15140F; --ink2:#43403A;
+    --muted:#787264; --line:rgba(21,20,15,.14); --accent:#8C5A2B; --accent2:#2E4038;
+    --tint:rgba(140,90,43,.08);
+    --serif:"New York",ui-serif,"Iowan Old Style","Palatino Linotype",Georgia,"Noto Serif KR",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Pretendard",Roboto,Arial,sans-serif;
+    --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+    --r:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+  h1,h2,h3{margin:0;font-family:var(--serif);font-weight:400;letter-spacing:-.01em}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 28px}
+  .eyebrow{font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
+  .topbar{position:fixed;inset:0 0 auto;z-index:50;background:var(--bg);background:color-mix(in srgb,var(--bg) 93%,transparent);
+    -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .topbar-in{max-width:1140px;margin:0 auto;padding:11px 28px;display:flex;align-items:center;gap:22px}
+  .brand{display:flex;flex-direction:column;line-height:1}
+  .brand strong{font-family:var(--serif);font-weight:400;font-size:20px;letter-spacing:.01em}
+  .brand i{font-style:normal;font-family:var(--mono);font-size:7.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+  .nav{display:flex;gap:18px}
+  .nav a{font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);
+    padding-bottom:3px;border-bottom:1px solid transparent}
+  .nav a:hover{color:var(--accent);border-color:var(--accent)}
+  .langs{display:flex;gap:5px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+  .langs::-webkit-scrollbar{display:none}
+  .lang{font-family:var(--mono);font-size:9.5px;border:1px solid var(--line);border-radius:99px;padding:6px 8px;
+    white-space:nowrap;color:var(--ink2);transition:.16s}
+  .lang:hover{border-color:var(--accent);color:var(--accent)}
+  .lang.is-on{background:var(--accent2);color:#fff;border-color:var(--accent2)}
+  .btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent2);color:#fff;border:1px solid var(--accent2);
+    font-family:var(--mono);font-size:9.5px;letter-spacing:.13em;text-transform:uppercase;padding:12px 18px;border-radius:99px;transition:.18s}
+  .btn:hover{background:var(--accent);border-color:var(--accent)}
+  .btn-sm{padding:9px 14px;font-size:8.5px;flex:0 0 auto}
+  .btn-ghost{background:transparent;color:var(--accent2);border-color:var(--line)}
+  .btn-ghost:hover{background:var(--accent2);color:#fff;border-color:var(--accent2)}
+
+  .hero{padding:132px 0 60px}
+  .hero-grid{display:grid;grid-template-columns:1.04fr .96fr;gap:48px;align-items:center}
+  .kicker{font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+  h1{margin-top:16px;font-size:clamp(36px,4.8vw,58px);line-height:1.05}
+  h1 em{font-style:italic;color:var(--accent)}
+  .hero p{margin:18px 0 0;font-size:15.5px;line-height:1.7;color:var(--ink2);max-width:46ch}
+  .hero-cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+  .art{position:relative;border-radius:20px;overflow:hidden;min-height:360px;border:1px solid var(--line);
+    background:linear-gradient(168deg,var(--bg2),var(--bg));
+    background-image:linear-gradient(168deg,var(--bg2),color-mix(in srgb,var(--accent) 12%,var(--bg2)))}
+  .art::before{content:"";position:absolute;width:280px;height:280px;border-radius:50%;left:-50px;top:-70px;
+    border:1px solid var(--line);border-color:color-mix(in srgb,var(--accent) 30%,transparent)}
+  .art::after{content:"";position:absolute;width:150px;height:150px;border-radius:50%;right:-30px;bottom:70px;
+    background:radial-gradient(circle at 35% 30%,#fff,transparent 70%)}
+  .art-note{position:absolute;left:22px;top:22px;font-family:var(--mono);font-size:8px;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--accent)}
+  .art-quote{position:absolute;left:22px;right:22px;top:46%;transform:translateY(-50%);font-family:var(--serif);
+    font-size:23px;line-height:1.28;color:var(--accent2);max-width:24ch}
+  .art-fact{position:absolute;left:22px;right:22px;bottom:20px;background:rgba(255,255,255,.86);border-radius:12px;
+    padding:12px 14px;font-family:var(--mono);font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);
+    box-shadow:0 12px 26px -20px rgba(21,20,15,.5)}
+  .concept{position:absolute;right:16px;top:16px;background:rgba(255,255,255,.9);border:1px solid var(--line);border-radius:99px;
+    padding:5px 10px;font-family:var(--mono);font-size:7.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+
+  .sec{padding:58px 0;border-top:1px solid var(--line)}
+  .sec-head{margin-bottom:26px;max-width:62ch}
+  h2{font-size:clamp(25px,3vw,36px);line-height:1.12;margin-top:10px}
+  .sec-head p{margin:10px 0 0;font-size:13px;line-height:1.65;color:var(--muted)}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .item{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;transition:.2s}
+  .item:hover{border-color:var(--accent);box-shadow:0 16px 30px -26px rgba(21,20,15,.5)}
+  .item .n{font-family:var(--mono);font-size:8.5px;letter-spacing:.16em;color:var(--accent)}
+  .item h3{font-size:18px;margin-top:8px;line-height:1.28}
+  .item p{margin:8px 0 0;font-size:12px;line-height:1.62;color:var(--muted)}
+
+  .visit{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+  .row{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--line);font-size:12px}
+  .row b{font-family:var(--mono);font-size:8.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:400}
+  .row span{font-family:var(--mono);font-size:10.5px;color:var(--ink2);text-align:right}
+  .blocks{margin-top:18px}
+  .block{margin-top:14px}
+  .block b{display:block;font-family:var(--mono);font-size:8px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+  .block span{display:block;margin-top:5px;font-size:12.5px;line-height:1.65;color:var(--ink2)}
+  .contact{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;align-self:start}
+  .contact h3{font-size:19px}
+  .cline{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:12px}
+  .cline:last-of-type{border-bottom:0}
+  .cline b{font-family:var(--mono);font-size:8px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:400}
+  .cline a{font-size:12px;color:var(--accent2);border-bottom:1px solid var(--line);border-bottom-color:color-mix(in srgb,var(--accent) 50%,transparent);
+    text-underline-offset:2px;word-break:break-all}
+  .contact .btn{margin-top:16px;width:100%;justify-content:center}
+
+  footer{background:var(--ink);color:#EEE9DF;padding:44px 0 26px;margin-top:14px}
+  .foot{display:grid;grid-template-columns:1.4fr .6fr;gap:26px}
+  .foot strong{font-family:var(--serif);font-weight:400;font-size:19px}
+  .foot p{margin:12px 0 0;font-size:10.5px;line-height:1.7;color:#B6AE9E;max-width:52ch}
+  .foot .credit{margin-top:14px;font-family:var(--mono);font-size:8.5px;letter-spacing:.08em;color:#D8D0C0}
+  .foot .credit a{border-bottom:1px solid rgba(216,208,192,.5)}
+  .foot-bottom{margin-top:24px;padding-top:14px;border-top:1px solid rgba(238,233,223,.16);display:flex;
+    justify-content:space-between;gap:12px;flex-wrap:wrap;font-family:var(--mono);font-size:8px;letter-spacing:.1em;
+    text-transform:uppercase;color:#9A9282}
+  .foot .concept-note{font-size:10px;line-height:1.6;color:#9A9282;max-width:60ch}
+
+  @media (max-width:960px){
+    .nav{display:none}
+    .hero{padding-top:112px}
+    .hero-grid,.visit,.grid{grid-template-columns:1fr;gap:26px}
+    .foot{grid-template-columns:1fr}
+    .topbar-in{flex-wrap:wrap;gap:10px}
+    .langs{order:3;width:100%;margin-left:0}
+    .btn-sm{margin-left:auto}
+    .art{min-height:320px}
+  }
+  @media (max-width:600px){
+    .wrap,.topbar-in{padding-left:18px;padding-right:18px}
+    .art-quote{font-size:20px}
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="#top"><strong>호남각</strong><i data-i18n="brand_sub">전주 한정식 · since 2000</i></a>
+    <nav class="nav">
+      <a href="#offer" data-i18n="nav1">음식</a>
+      <a href="#visit" data-i18n="nav2">방문 안내</a>
+      <a href="mailto:monoka000@naver.com" data-i18n="nav3">예약</a>
+    </nav>
+    <div class="langs" role="group" data-i18n-aria="lang_aria" aria-label="Language">
+      <button type="button" class="lang" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" class="lang is-on" data-lang="ko" aria-pressed="true">KO</button>
+      <button type="button" class="lang" data-lang="ja" aria-pressed="false">JA</button>
+      <button type="button" class="lang" data-lang="zh" aria-pressed="false">ZH</button>
+      <button type="button" class="lang" data-lang="es" aria-pressed="false">ES</button>
+      <button type="button" class="lang" data-lang="vi" aria-pressed="false">VI</button>
+    </div>
+    <a class="btn btn-sm" href="#visit" data-i18n="nav_cta">예약 문의</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="kicker" data-i18n="hero_kick">전주 덕진구 · 송천동</div>
+        <h1 data-i18n="hero_title">전주에서 26년, <em>한 상을 차리는 마음.</em></h1>
+        <p data-i18n="hero_lede">호남각은 2000년부터 전주에서 한정식을 내온 집입니다. 한옥 분위기의 메인 홀과 프라이빗 룸, 단체석이 있고, 14년 연속 블루리본에 이름을 올렸습니다.</p>
+        <div class="hero-cta">
+          <a class="btn" href="#offer" data-i18n="cta1">음식 보기</a>
+          <a class="btn btn-ghost" href="#visit" data-i18n="cta2">방문 안내</a>
+        </div>
+      </div>
+      <div class="art" aria-hidden="true">
+        <div class="concept" data-i18n="concept_badge">Concept preview · Atelier Web</div>
+        <div class="art-note" data-i18n="art_note">모임을 위한 한 상</div>
+        <div class="art-quote" data-i18n="art_quote">“도심 속 한옥에서, 천천히 머무는 식사.”</div>
+        <div class="art-fact" data-i18n="art_fact">since 2000 · 프라이빗 룸 · 주차 100대</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="offer">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow" data-i18n="sec1_kick">01 — 음식</div>
+        <h2 data-i18n="sec1_title">정찬, 그리고 가족을 위한 한 상.</h2>
+        <p data-i18n="sec1_lede">호남각 정찬부터 수제떡갈비 비빔밥정식, 불낙전골, 갈비탕까지. 가족 식사와 상견례, 비즈니스 모임을 위한 공간도 갖추고 있습니다.</p>
+      </div>
+      <div class="grid">
+        <article class="item"><div class="n">i1</div><h3 data-i18n="i1_n">호남각 정찬</h3><p data-i18n="i1_d">코스로 차려지는 한 상.</p></article>
+        <article class="item"><div class="n">i2</div><h3 data-i18n="i2_n">수제떡갈비 비빔밥정식</h3><p data-i18n="i2_d">손으로 빚은 떡갈비와 나물을 올린 비빔밥 정식.</p></article>
+        <article class="item"><div class="n">i3</div><h3 data-i18n="i3_n">프라이빗 룸과 단체석</h3><p data-i18n="i3_d">메인 홀, 프라이빗 룸, 단체석에서 가족 모임과 상견례를 합니다.</p></article>
+        <article class="item"><div class="n">i4</div><h3 data-i18n="i4_n">주차</h3><p data-i18n="i4_d">100대 이상의 전용 주차장이 있습니다.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="visit">
+    <div class="wrap visit">
+      <div>
+        <div class="eyebrow" data-i18n="sec2_kick">02 — 방문 안내</div>
+        <h2 data-i18n="sec2_title">매일 11시부터 21시까지.</h2>
+        <div style="margin-top:18px">
+          <div class="row"><b data-i18n="h1_l">영업시간</b><span data-i18n="h1_v">매일 11:00–21:00</span></div>
+          <div class="row"><b data-i18n="h2_l">브레이크</b><span data-i18n="h2_v">평일 15:00–16:30</span></div>
+          <div class="row"><b data-i18n="h3_l">예약 문의</b><span data-i18n="h3_v">10:00–21:00 · 063-278-8150</span></div>
+        </div>
+        <div class="blocks">
+          <div class="block"><b data-i18n="lbl_address">Address</b><span data-i18n="addr">전북특별자치도 전주시 덕진구 송천동2가 560-3</span></div>
+          <div class="block"><b data-i18n="lbl_getting">Getting here</b><span data-i18n="transit">전용 주차장이 100대 이상입니다. 평일에는 네이버 예약과 전화 예약, 주말·공휴일에는 전화 예약만 받습니다.</span></div>
+        </div>
+      </div>
+      <div class="contact">
+        <h3 data-i18n="contact_title" style="font-size:16px">Talk to us directly</h3>
+        <div style="margin-top:8px">
+          <div class="cline"><b data-i18n="lbl_email">Email</b><a href="mailto:monoka000@naver.com">monoka000@naver.com</a></div>
+          <div class="cline"><b data-i18n="lbl_phone">Phone</b><a href="tel:0632788150">063-278-8150</a></div>
+
+        </div>
+        <a class="btn" href="mailto:monoka000@naver.com" data-i18n="cta_email">Write an email</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <strong>호남각</strong>
+        <p data-i18n="foot_tagline">2000년부터 전주에서 한정식을 내온 집 — 정찬, 프라이빗 룸, 단체석.</p>
+        <p class="concept-note" data-i18n="concept_note">이 페이지는 Atelier Web이 제안용으로 만든 시안이며 호남각의 공식 홈페이지가 아닙니다.</p>
+        <div class="credit">Concept preview prepared by Atelier Web (<a href="https://atelierweb-studio.github.io/" target="_blank" rel="noopener">atelierweb-studio.github.io</a>)</div>
+      </div>
+      <div>
+        <p style="font-family:var(--mono);font-size:8px;letter-spacing:.18em;text-transform:uppercase;color:#8E8677;margin:0" data-i18n="lbl_hours">Hours</p>
+        <p style="margin-top:8px;font-family:var(--mono);font-size:10px;line-height:1.9;color:#CBC3B3">매일 11:00–21:00 · 평일 브레이크 15:00–16:30</p>
+        <p style="margin-top:10px;font-family:var(--mono);font-size:9px;color:#8E8677" data-i18n="foot_lang">EN · KO · JA · ZH · ES · VI</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>호남각 · Jeonju · Deokjin-gu</span>
+      <span>© 2026 Atelier Web · concept</span>
+    </div>
+  </div>
+</footer>
+
+<noscript><div style="position:fixed;left:0;right:0;bottom:0;z-index:80;background:#15140F;color:#EEE9DF;font-family:monospace;font-size:9px;padding:9px 14px;text-align:center">JavaScript is off. Open this page in Safari or Chrome for the six-language switch.</div></noscript>
+
+<script>
+window.I18N = {"en":{"lang_aria":"Language","lbl_hours":"Hours","lbl_address":"Address","lbl_getting":"Getting here","lbl_email":"Email","lbl_phone":"Phone","lbl_messenger":"Message","concept_badge":"Concept preview · Atelier Web","concept_note":"This page is an unsolicited concept preview prepared by Atelier Web. It is not the official website of 호남각.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"Talk to us directly","cta_email":"Write an email","brand_sub":"Korean table · Jeonju, since 2000","nav1":"The table","nav2":"Visit","nav3":"Reservations","nav_cta":"Book a table","hero_kick":"Songcheon-dong · Deokjin-gu, Jeonju","hero_title":"Twenty-six years in Jeonju, <em>and a table set with care.</em>","hero_lede":"Honamgak has served Korean table meals in Jeonju since 2000, in a hanok-style room with a main hall, private rooms and space for groups. It has held a Blue Ribbon in the Michelin-type Korean guide for fourteen years.","cta1":"See the table","cta2":"Visit and hours","art_note":"A table for a gathering","art_quote":"“A hanok room in the city, and a meal taken slowly.”","art_fact":"Since 2000 · private rooms · 100+ parking","sec1_kick":"01 — The table","sec1_title":"Jeongchan, and dishes for a family table.","sec1_lede":"The menu runs from the Honamgak jeongchan to hand-made tteokgalbi bibimbap, bulnak jeongol and galbitang. Rooms are used for family meals, engagements and business meetings.","i1_n":"Honamgak jeongchan","i1_d":"The full Korean table, served in courses.","i2_n":"Tteokgalbi bibimbap","i2_d":"Hand-made beef patty with rice and vegetables, as a set meal.","i3_n":"Rooms and group seating","i3_d":"A main hall, private rooms and group seating for family meals and meetings.","i4_n":"Parking","i4_d":"More than 100 parking spaces on site.","sec2_kick":"02 — Visit and hours","sec2_title":"Open every day, 11:00 to 21:00.","h1_l":"Hours","h1_v":"daily 11:00–21:00","h2_l":"Break","h2_v":"weekdays 15:00–16:30","h3_l":"Reservations","h3_v":"10:00–21:00 · 063-278-8150","addr":"560-3 Songcheon-dong 2-ga, Deokjin-gu, Jeonju, Jeollabuk-do","transit":"On-site parking for more than 100 cars. On weekdays, reserve by Naver or by phone; at weekends and on public holidays, by phone only.","foot_tagline":"A Korean table restaurant in Jeonju since 2000 — jeongchan, rooms and group seating."},"ko":{"lang_aria":"언어 선택","lbl_hours":"영업시간","lbl_address":"주소","lbl_getting":"오시는 길","lbl_email":"이메일","lbl_phone":"전화","lbl_messenger":"메신저","concept_badge":"시안 미리보기 · Atelier Web","concept_note":"이 페이지는 Atelier Web이 제안용으로 만든 시안이며 호남각의 공식 홈페이지가 아닙니다.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"바로 연락하기","cta_email":"이메일 보내기","brand_sub":"전주 한정식 · since 2000","nav1":"음식","nav2":"방문 안내","nav3":"예약","nav_cta":"예약 문의","hero_kick":"전주 덕진구 · 송천동","hero_title":"전주에서 26년, <em>한 상을 차리는 마음.</em>","hero_lede":"호남각은 2000년부터 전주에서 한정식을 내온 집입니다. 한옥 분위기의 메인 홀과 프라이빗 룸, 단체석이 있고, 14년 연속 블루리본에 이름을 올렸습니다.","cta1":"음식 보기","cta2":"방문 안내","art_note":"모임을 위한 한 상","art_quote":"“도심 속 한옥에서, 천천히 머무는 식사.”","art_fact":"since 2000 · 프라이빗 룸 · 주차 100대","sec1_kick":"01 — 음식","sec1_title":"정찬, 그리고 가족을 위한 한 상.","sec1_lede":"호남각 정찬부터 수제떡갈비 비빔밥정식, 불낙전골, 갈비탕까지. 가족 식사와 상견례, 비즈니스 모임을 위한 공간도 갖추고 있습니다.","i1_n":"호남각 정찬","i1_d":"코스로 차려지는 한 상.","i2_n":"수제떡갈비 비빔밥정식","i2_d":"손으로 빚은 떡갈비와 나물을 올린 비빔밥 정식.","i3_n":"프라이빗 룸과 단체석","i3_d":"메인 홀, 프라이빗 룸, 단체석에서 가족 모임과 상견례를 합니다.","i4_n":"주차","i4_d":"100대 이상의 전용 주차장이 있습니다.","sec2_kick":"02 — 방문 안내","sec2_title":"매일 11시부터 21시까지.","h1_l":"영업시간","h1_v":"매일 11:00–21:00","h2_l":"브레이크","h2_v":"평일 15:00–16:30","h3_l":"예약 문의","h3_v":"10:00–21:00 · 063-278-8150","addr":"전북특별자치도 전주시 덕진구 송천동2가 560-3","transit":"전용 주차장이 100대 이상입니다. 평일에는 네이버 예약과 전화 예약, 주말·공휴일에는 전화 예약만 받습니다.","foot_tagline":"2000년부터 전주에서 한정식을 내온 집 — 정찬, 프라이빗 룸, 단체석."},"ja":{"lang_aria":"言語","lbl_hours":"営業時間","lbl_address":"住所","lbl_getting":"アクセス","lbl_email":"メール","lbl_phone":"電話","lbl_messenger":"メッセージ","concept_badge":"コンセプトプレビュー · Atelier Web","concept_note":"このページは Atelier Web が提案用に制作したコンセプトで、호남각 の公式サイトではありません。","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"直接のご連絡","cta_email":"メールを書く","brand_sub":"全州 韓定食 · 2000年創業","nav1":"お料理","nav2":"ご来店案内","nav3":"ご予約","nav_cta":"予約する","hero_kick":"全州 徳津区 · ソンチョン洞","hero_title":"全州で26年、<em>一卓を整える心。</em>","hero_lede":"ホナムガクは2000年から全州で韓定食を出してきた店です。韓屋の趣のメインホール、個室、団体席があり、14年連続でブルーリボンに選ばれています。","cta1":"お料理を見る","cta2":"ご来店案内","art_note":"集いのための一卓","art_quote":"「都心の韓屋で、ゆっくりと過ごす食事。」","art_fact":"2000年創業 · 個室 · 駐車100台","sec1_kick":"01 — お料理","sec1_title":"チョンチャン、そして家族のための一卓。","sec1_lede":"ホナムガクのチョンチャンから、手作りテッカルビビビンバ定食、プルナクチョンゴル、カルビタンまで。家族の食事や顔合わせ、ビジネスの集いのための空間も用意しています。","i1_n":"ホナムガク チョンチャン","i1_d":"コース仕立ての韓定食。","i2_n":"テッカルビ ビビンバ定食","i2_d":"手作りのテッカルビとナムルをのせたビビンバ定食。","i3_n":"個室と団体席","i3_d":"メインホール、個室、団体席で家族の集いや顔合わせに。","i4_n":"駐車","i4_d":"100台以上の専用駐車場があります。","sec2_kick":"02 — ご来店案内","sec2_title":"毎日11時から21時まで。","h1_l":"営業時間","h1_v":"毎日 11:00〜21:00","h2_l":"休憩","h2_v":"平日 15:00〜16:30","h3_l":"ご予約","h3_v":"10:00〜21:00 · 063-278-8150","addr":"全羅北道全州市徳津区ソンチョン洞2街560-3","transit":"専用駐車場が100台以上。平日はネイバー予約と電話、週末・祝日は電話予約のみです。","foot_tagline":"2000年から全州で韓定食を出す店 — チョンチャン、個室、団体席。"},"zh":{"lang_aria":"语言","lbl_hours":"营业时间","lbl_address":"地址","lbl_getting":"交通","lbl_email":"邮箱","lbl_phone":"电话","lbl_messenger":"消息","concept_badge":"方案预览 · Atelier Web","concept_note":"本页面是 Atelier Web 制作的概念方案，并非 호남각 的官方网站。","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"直接联系","cta_email":"写邮件","brand_sub":"全州 韩定食 · 2000年","nav1":"菜品","nav2":"到店指南","nav3":"预约","nav_cta":"预约","hero_kick":"全州 德津区 · 松川洞","hero_title":"在全州二十六年，<em>用心摆好一桌。</em>","hero_lede":"湖南阁自2000年起在全州经营韩定食。设有韩屋风格的主厅、包间与团体席，连续十四年入选蓝丝带。","cta1":"查看菜品","cta2":"到店指南","art_note":"为聚会准备的一桌","art_quote":"“城市里的韩屋，慢慢吃完的一餐。”","art_fact":"2000年 · 包间 · 停车100台","sec1_kick":"01 — 菜品","sec1_title":"定食，以及为家人准备的一桌。","sec1_lede":"从湖南阁定食到手工牛肉饼拌饭定食、部队火锅、排骨汤。也为家庭聚餐、见面礼与商务聚会准备空间。","i1_n":"湖南阁定食","i1_d":"按道上的韩式定食。","i2_n":"手工牛肉饼拌饭定食","i2_d":"手工牛肉饼配拌饭与蔬菜的定食。","i3_n":"包间与团体席","i3_d":"主厅、包间与团体席，适合家庭聚餐与见面礼。","i4_n":"停车","i4_d":"专用停车场可停一百辆以上。","sec2_kick":"02 — 到店指南","sec2_title":"每天十一点到二十一点。","h1_l":"营业时间","h1_v":"每天 11:00–21:00","h2_l":"休息","h2_v":"平日 15:00–16:30","h3_l":"预约","h3_v":"10:00–21:00 · 063-278-8150","addr":"全罗北道全州市德津区松川洞2街560-3","transit":"专用停车场可停一百辆以上。平日可用Naver预约或电话，周末与公休日仅接受电话预约。","foot_tagline":"自2000年在全州经营韩定食 — 定食、包间与团体席。"},"es":{"lang_aria":"Idioma","lbl_hours":"Horario","lbl_address":"Dirección","lbl_getting":"Cómo llegar","lbl_email":"Correo","lbl_phone":"Teléfono","lbl_messenger":"Mensaje","concept_badge":"Vista de concepto · Atelier Web","concept_note":"Esta página es una propuesta de concepto preparada por Atelier Web. No es el sitio oficial de 호남각.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"Contacto directo","cta_email":"Escribir un correo","brand_sub":"Mesa coreana · Jeonju, desde 2000","nav1":"La mesa","nav2":"Visita","nav3":"Reservas","nav_cta":"Reservar","hero_kick":"Songcheon-dong · Deokjin-gu, Jeonju","hero_title":"Veintiséis años en Jeonju, <em>y una mesa puesta con cuidado.</em>","hero_lede":"Honamgak sirve mesas coreanas en Jeonju desde 2000, en un salón de estilo hanok con sala principal, salas privadas y espacio para grupos. Lleva catorce años en la guía Blue Ribbon.","cta1":"Ver la mesa","cta2":"Visita y horario","art_note":"Una mesa para reunirse","art_quote":"«Un hanok en la ciudad y una comida sin prisa.»","art_fact":"Desde 2000 · salas privadas · 100+ plazas","sec1_kick":"01 — La mesa","sec1_title":"Jeongchan y platos para una mesa familiar.","sec1_lede":"La carta va del jeongchan de Honamgak al bibimbap con tteokgalbi casero, el bulnak jeongol y el galbitang. Hay salas para comidas familiares, presentaciones y reuniones de trabajo.","i1_n":"Jeongchan Honamgak","i1_d":"La mesa coreana completa, servida por platos.","i2_n":"Bibimbap con tteokgalbi","i2_d":"Pastel de ternera hecho a mano con arroz y verduras, en menú.","i3_n":"Salas y grupos","i3_d":"Sala principal, salas privadas y asientos para grupos.","i4_n":"Aparcamiento","i4_d":"Más de 100 plazas de aparcamiento propio.","sec2_kick":"02 — Visita y horario","sec2_title":"Abierto todos los días, de 11:00 a 21:00.","h1_l":"Horario","h1_v":"todos los días 11:00–21:00","h2_l":"Descanso","h2_v":"entre semana 15:00–16:30","h3_l":"Reservas","h3_v":"10:00–21:00 · 063-278-8150","addr":"560-3 Songcheon-dong 2-ga, Deokjin-gu, Jeonju, Jeollabuk-do","transit":"Aparcamiento propio para más de 100 coches. Entre semana se reserva por Naver o por teléfono; los fines de semana y festivos, solo por teléfono.","foot_tagline":"Una mesa coreana en Jeonju desde 2000: jeongchan, salas privadas y grupos."},"vi":{"lang_aria":"Ngôn ngữ","lbl_hours":"Giờ mở cửa","lbl_address":"Địa chỉ","lbl_getting":"Đường đi","lbl_email":"Email","lbl_phone":"Điện thoại","lbl_messenger":"Tin nhắn","concept_badge":"Bản xem trước ý tưởng · Atelier Web","concept_note":"Trang này là bản phác thảo ý tưởng do Atelier Web thực hiện, không phải website chính thức của 호남각.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"Liên hệ trực tiếp","cta_email":"Gửi email","brand_sub":"Mâm cơm Hàn · Jeonju, từ 2000","nav1":"Món ăn","nav2":"Đến quán","nav3":"Đặt bàn","nav_cta":"Đặt bàn","hero_kick":"Songcheon-dong · Deokjin-gu, Jeonju","hero_title":"26 năm ở Jeonju, <em>và một mâm cơm được dọn cẩn thận.</em>","hero_lede":"Honamgak phục vụ mâm cơm Hàn tại Jeonju từ năm 2000, trong không gian kiểu hanok với sảnh chính, phòng riêng và khu cho đoàn. Mười bốn năm liên tiếp có tên trong Blue Ribbon.","cta1":"Xem mâm cơm","cta2":"Đến quán","art_note":"Một mâm cho buổi họp mặt","art_quote":"“Một căn hanok giữa phố, và bữa ăn chậm rãi.”","art_fact":"Từ 2000 · phòng riêng · 100+ chỗ đỗ","sec1_kick":"01 — Món ăn","sec1_title":"Jeongchan, và mâm cơm cho gia đình.","sec1_lede":"Từ jeongchan Honamgak đến cơm trộn tteokgalbi làm tay, lẩu bulnak và galbitang. Có không gian cho bữa ăn gia đình, lễ gặp mặt và họp công việc.","i1_n":"Jeongchan Honamgak","i1_d":"Mâm cơm Hàn đầy đủ, dọn theo từng món.","i2_n":"Cơm trộn tteokgalbi","i2_d":"Thịt bò viên làm tay với cơm và rau, dọn thành suất.","i3_n":"Phòng riêng và khu đoàn","i3_d":"Sảnh chính, phòng riêng và khu cho đoàn.","i4_n":"Đỗ xe","i4_d":"Bãi đỗ riêng hơn 100 xe.","sec2_kick":"02 — Đến quán","sec2_title":"Mở hằng ngày, 11:00 đến 21:00.","h1_l":"Giờ mở cửa","h1_v":"hằng ngày 11:00–21:00","h2_l":"Nghỉ giữa buổi","h2_v":"ngày thường 15:00–16:30","h3_l":"Đặt bàn","h3_v":"10:00–21:00 · 063-278-8150","addr":"560-3 Songcheon-dong 2-ga, Deokjin-gu, Jeonju, Jeollabuk-do","transit":"Bãi đỗ riêng hơn 100 xe. Ngày thường đặt qua Naver hoặc điện thoại; cuối tuần và ngày lễ chỉ nhận đặt qua điện thoại.","foot_tagline":"Mâm cơm Hàn ở Jeonju từ 2000 — jeongchan, phòng riêng và khu đoàn."}};
+</script>
+<script>
+(function(){
+  var dict = window.I18N || {}, LANGS = ['en','ko','ja','zh','es','vi'], current = 'ko';
+  function t(k){
+    var pack = dict[current] || dict.en || {};
+    if (pack[k] !== undefined) return pack[k];
+    return (dict.en && dict.en[k] !== undefined) ? dict.en[k] : '';
+  }
+  function apply(lang){
+    if (LANGS.indexOf(lang) < 0) lang = 'en';
+    current = lang;
+    document.documentElement.setAttribute('lang', lang === 'zh' ? 'zh-Hans' : lang);
+    document.documentElement.setAttribute('data-lang', lang);
+    document.querySelectorAll('[data-i18n]').forEach(function(el){
+      var v = t(el.getAttribute('data-i18n'));
+      if (v !== '') el.innerHTML = v;
+    });
+    document.querySelectorAll('[data-i18n-aria]').forEach(function(el){
+      var v = t(el.getAttribute('data-i18n-aria'));
+      if (v !== '') el.setAttribute('aria-label', v);
+    });
+    document.querySelectorAll('.lang').forEach(function(b){
+      var on = b.getAttribute('data-lang') === lang;
+      b.classList.toggle('is-on', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    try { localStorage.setItem('aw_concept_lang', lang); } catch(e) {}
+  }
+  document.querySelectorAll('.lang').forEach(function(b){
+    b.addEventListener('click', function(){ apply(b.getAttribute('data-lang')); });
+  });
+  var saved = null;
+  try { saved = localStorage.getItem('aw_concept_lang'); } catch(e) {}
+  if (LANGS.indexOf(saved) < 0) saved = 'ko';
+  apply(saved);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ko" data-lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>호성한의원 — 경주 한의원 (개념 시안)</title>
+<meta name="description" content="Concept preview for Hosung Korean Medicine Clinic near Gyeongju Station, in six languages.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#4A5A3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230F0E0B'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='13' fill='%23F5F1E8' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#F7F5EF; --bg2:#EFEBE1; --card:#FFFFFF; --ink:#15140F; --ink2:#43403A;
+    --muted:#787264; --line:rgba(21,20,15,.14); --accent:#8C5A2B; --accent2:#2E4038;
+    --tint:rgba(140,90,43,.08);
+    --serif:"New York",ui-serif,"Iowan Old Style","Palatino Linotype",Georgia,"Noto Serif KR",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Pretendard",Roboto,Arial,sans-serif;
+    --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+    --r:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+  h1,h2,h3{margin:0;font-family:var(--serif);font-weight:400;letter-spacing:-.01em}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 28px}
+  .eyebrow{font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
+  .topbar{position:fixed;inset:0 0 auto;z-index:50;background:var(--bg);background:color-mix(in srgb,var(--bg) 93%,transparent);
+    -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .topbar-in{max-width:1140px;margin:0 auto;padding:11px 28px;display:flex;align-items:center;gap:22px}
+  .brand{display:flex;flex-direction:column;line-height:1}
+  .brand strong{font-family:var(--serif);font-weight:400;font-size:20px;letter-spacing:.01em}
+  .brand i{font-style:normal;font-family:var(--mono);font-size:7.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+  .nav{display:flex;gap:18px}
+  .nav a{font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);
+    padding-bottom:3px;border-bottom:1px solid transparent}
+  .nav a:hover{color:var(--accent);border-color:var(--accent)}
+  .langs{display:flex;gap:5px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+  .langs::-webkit-scrollbar{display:none}
+  .lang{font-family:var(--mono);font-size:9.5px;border:1px solid var(--line);border-radius:99px;padding:6px 8px;
+    white-space:nowrap;color:var(--ink2);transition:.16s}
+  .lang:hover{border-color:var(--accent);color:var(--accent)}
+  .lang.is-on{background:var(--accent2);color:#fff;border-color:var(--accent2)}
+  .btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent2);color:#fff;border:1px solid var(--accent2);
+    font-family:var(--mono);font-size:9.5px;letter-spacing:.13em;text-transform:uppercase;padding:12px 18px;border-radius:99px;transition:.18s}
+  .btn:hover{background:var(--accent);border-color:var(--accent)}
+  .btn-sm{padding:9px 14px;font-size:8.5px;flex:0 0 auto}
+  .btn-ghost{background:transparent;color:var(--accent2);border-color:var(--line)}
+  .btn-ghost:hover{background:var(--accent2);color:#fff;border-color:var(--accent2)}
+
+  .hero{padding:132px 0 60px}
+  .hero-grid{display:grid;grid-template-columns:1.04fr .96fr;gap:48px;align-items:center}
+  .kicker{font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+  h1{margin-top:16px;font-size:clamp(36px,4.8vw,58px);line-height:1.05}
+  h1 em{font-style:italic;color:var(--accent)}
+  .hero p{margin:18px 0 0;font-size:15.5px;line-height:1.7;color:var(--ink2);max-width:46ch}
+  .hero-cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+  .art{position:relative;border-radius:20px;overflow:hidden;min-height:360px;border:1px solid var(--line);
+    background:linear-gradient(168deg,var(--bg2),var(--bg));
+    background-image:linear-gradient(168deg,var(--bg2),color-mix(in srgb,var(--accent) 12%,var(--bg2)))}
+  .art::before{content:"";position:absolute;width:280px;height:280px;border-radius:50%;left:-50px;top:-70px;
+    border:1px solid var(--line);border-color:color-mix(in srgb,var(--accent) 30%,transparent)}
+  .art::after{content:"";position:absolute;width:150px;height:150px;border-radius:50%;right:-30px;bottom:70px;
+    background:radial-gradient(circle at 35% 30%,#fff,transparent 70%)}
+  .art-note{position:absolute;left:22px;top:22px;font-family:var(--mono);font-size:8px;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--accent)}
+  .art-quote{position:absolute;left:22px;right:22px;top:46%;transform:translateY(-50%);font-family:var(--serif);
+    font-size:23px;line-height:1.28;color:var(--accent2);max-width:24ch}
+  .art-fact{position:absolute;left:22px;right:22px;bottom:20px;background:rgba(255,255,255,.86);border-radius:12px;
+    padding:12px 14px;font-family:var(--mono);font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);
+    box-shadow:0 12px 26px -20px rgba(21,20,15,.5)}
+  .concept{position:absolute;right:16px;top:16px;background:rgba(255,255,255,.9);border:1px solid var(--line);border-radius:99px;
+    padding:5px 10px;font-family:var(--mono);font-size:7.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+
+  .sec{padding:58px 0;border-top:1px solid var(--line)}
+  .sec-head{margin-bottom:26px;max-width:62ch}
+  h2{font-size:clamp(25px,3vw,36px);line-height:1.12;margin-top:10px}
+  .sec-head p{margin:10px 0 0;font-size:13px;line-height:1.65;color:var(--muted)}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .item{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;transition:.2s}
+  .item:hover{border-color:var(--accent);box-shadow:0 16px 30px -26px rgba(21,20,15,.5)}
+  .item .n{font-family:var(--mono);font-size:8.5px;letter-spacing:.16em;color:var(--accent)}
+  .item h3{font-size:18px;margin-top:8px;line-height:1.28}
+  .item p{margin:8px 0 0;font-size:12px;line-height:1.62;color:var(--muted)}
+
+  .visit{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+  .row{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--line);font-size:12px}
+  .row b{font-family:var(--mono);font-size:8.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:400}
+  .row span{font-family:var(--mono);font-size:10.5px;color:var(--ink2);text-align:right}
+  .blocks{margin-top:18px}
+  .block{margin-top:14px}
+  .block b{display:block;font-family:var(--mono);font-size:8px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+  .block span{display:block;margin-top:5px;font-size:12.5px;line-height:1.65;color:var(--ink2)}
+  .contact{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;align-self:start}
+  .contact h3{font-size:19px}
+  .cline{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:12px}
+  .cline:last-of-type{border-bottom:0}
+  .cline b{font-family:var(--mono);font-size:8px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:400}
+  .cline a{font-size:12px;color:var(--accent2);border-bottom:1px solid var(--line);border-bottom-color:color-mix(in srgb,var(--accent) 50%,transparent);
+    text-underline-offset:2px;word-break:break-all}
+  .contact .btn{margin-top:16px;width:100%;justify-content:center}
+
+  footer{background:var(--ink);color:#EEE9DF;padding:44px 0 26px;margin-top:14px}
+  .foot{display:grid;grid-template-columns:1.4fr .6fr;gap:26px}
+  .foot strong{font-family:var(--serif);font-weight:400;font-size:19px}
+  .foot p{margin:12px 0 0;font-size:10.5px;line-height:1.7;color:#B6AE9E;max-width:52ch}
+  .foot .credit{margin-top:14px;font-family:var(--mono);font-size:8.5px;letter-spacing:.08em;color:#D8D0C0}
+  .foot .credit a{border-bottom:1px solid rgba(216,208,192,.5)}
+  .foot-bottom{margin-top:24px;padding-top:14px;border-top:1px solid rgba(238,233,223,.16);display:flex;
+    justify-content:space-between;gap:12px;flex-wrap:wrap;font-family:var(--mono);font-size:8px;letter-spacing:.1em;
+    text-transform:uppercase;color:#9A9282}
+  .foot .concept-note{font-size:10px;line-height:1.6;color:#9A9282;max-width:60ch}
+
+  @media (max-width:960px){
+    .nav{display:none}
+    .hero{padding-top:112px}
+    .hero-grid,.visit,.grid{grid-template-columns:1fr;gap:26px}
+    .foot{grid-template-columns:1fr}
+    .topbar-in{flex-wrap:wrap;gap:10px}
+    .langs{order:3;width:100%;margin-left:0}
+    .btn-sm{margin-left:auto}
+    .art{min-height:320px}
+  }
+  @media (max-width:600px){
+    .wrap,.topbar-in{padding-left:18px;padding-right:18px}
+    .art-quote{font-size:20px}
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="#top"><strong>호성한의원</strong><i data-i18n="brand_sub">경주 한의원 · 경주역</i></a>
+    <nav class="nav">
+      <a href="#offer" data-i18n="nav1">진료</a>
+      <a href="#visit" data-i18n="nav2">방문 안내</a>
+      <a href="mailto:yjwon010@naver.com" data-i18n="nav3">문의</a>
+    </nav>
+    <div class="langs" role="group" data-i18n-aria="lang_aria" aria-label="Language">
+      <button type="button" class="lang" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" class="lang is-on" data-lang="ko" aria-pressed="true">KO</button>
+      <button type="button" class="lang" data-lang="ja" aria-pressed="false">JA</button>
+      <button type="button" class="lang" data-lang="zh" aria-pressed="false">ZH</button>
+      <button type="button" class="lang" data-lang="es" aria-pressed="false">ES</button>
+      <button type="button" class="lang" data-lang="vi" aria-pressed="false">VI</button>
+    </div>
+    <a class="btn btn-sm" href="#visit" data-i18n="nav_cta">진료 문의</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="kicker" data-i18n="hero_kick">경주 원화로 · 경주역</div>
+        <h1 data-i18n="hero_title">경주역 곁에서, <em>천천히 살피는 진료.</em></h1>
+        <p data-i18n="hero_lede">호성한의원은 경주역 북편 50m에 있는 한의원입니다. 한방내과와 한방부인과, 한방소아과, 사상체질과를 진료하고, 건물에 주차할 수 있습니다.</p>
+        <div class="hero-cta">
+          <a class="btn" href="#offer" data-i18n="cta1">진료 분야</a>
+          <a class="btn btn-ghost" href="#visit" data-i18n="cta2">방문 안내</a>
+        </div>
+      </div>
+      <div class="art" aria-hidden="true">
+        <div class="concept" data-i18n="concept_badge">Concept preview · Atelier Web</div>
+        <div class="art-note" data-i18n="art_note">역 앞의 작은 진료실</div>
+        <div class="art-quote" data-i18n="art_quote">“조용한 진료실, 그리고 설명할 시간.”</div>
+        <div class="art-fact" data-i18n="art_fact">한방내과 · 부인과 · 소아과 · 사상체질</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="offer">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow" data-i18n="sec1_kick">01 — 진료</div>
+        <h2 data-i18n="sec1_title">네 갈래의 한방 진료.</h2>
+        <p data-i18n="sec1_lede">한방내과, 한방부인과, 한방소아과, 사상체질과를 진료합니다. 방문 시 진료 내용과 비용은 의원에 직접 문의해 주세요.</p>
+      </div>
+      <div class="grid">
+        <article class="item"><div class="n">i1</div><h3 data-i18n="i1_n">한방내과</h3><p data-i18n="i1_d">한방내과 진료와 상담.</p></article>
+        <article class="item"><div class="n">i2</div><h3 data-i18n="i2_n">한방부인과</h3><p data-i18n="i2_d">한방부인과 진료, 예약 후 방문.</p></article>
+        <article class="item"><div class="n">i3</div><h3 data-i18n="i3_n">한방소아과</h3><p data-i18n="i3_d">어린이를 위한 한방소아과 진료.</p></article>
+        <article class="item"><div class="n">i4</div><h3 data-i18n="i4_n">사상체질과</h3><p data-i18n="i4_d">사상체질 상담과 진료.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="visit">
+    <div class="wrap visit">
+      <div>
+        <div class="eyebrow" data-i18n="sec2_kick">02 — 방문 안내</div>
+        <h2 data-i18n="sec2_title">경주역 북편 50m.</h2>
+        <div style="margin-top:18px">
+          <div class="row"><b data-i18n="h1_l">평일</b><span data-i18n="h1_v">09:00–18:00</span></div>
+          <div class="row"><b data-i18n="h2_l">토요일</b><span data-i18n="h2_v">09:00–13:00</span></div>
+          <div class="row"><b data-i18n="h3_l">점심</b><span data-i18n="h3_v">12:30–14:00</span></div>
+        </div>
+        <div class="blocks">
+          <div class="block"><b data-i18n="lbl_address">Address</b><span data-i18n="addr">경상북도 경주시 원화로 280 (성동동 43-2) 호성빌딩 1층</span></div>
+          <div class="block"><b data-i18n="lbl_getting">Getting here</b><span data-i18n="transit">경주역 북편 50m, 성동시장 북편 맞은편입니다. 주차할 수 있습니다. 일요일과 공휴일은 휴진입니다.</span></div>
+        </div>
+      </div>
+      <div class="contact">
+        <h3 data-i18n="contact_title" style="font-size:16px">Talk to us directly</h3>
+        <div style="margin-top:8px">
+          <div class="cline"><b data-i18n="lbl_email">Email</b><a href="mailto:yjwon010@naver.com">yjwon010@naver.com</a></div>
+          <div class="cline"><b data-i18n="lbl_phone">Phone</b><a href="tel:0547435424">054-743-5424</a></div>
+
+        </div>
+        <a class="btn" href="mailto:yjwon010@naver.com" data-i18n="cta_email">Write an email</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <strong>호성한의원</strong>
+        <p data-i18n="foot_tagline">경주역 곁의 한의원 — 한방내과, 부인과, 소아과, 사상체질.</p>
+        <p class="concept-note" data-i18n="concept_note">이 페이지는 Atelier Web이 제안용으로 만든 시안이며 호성한의원의 공식 홈페이지가 아닙니다.</p>
+        <div class="credit">Concept preview prepared by Atelier Web (<a href="https://atelierweb-studio.github.io/" target="_blank" rel="noopener">atelierweb-studio.github.io</a>)</div>
+      </div>
+      <div>
+        <p style="font-family:var(--mono);font-size:8px;letter-spacing:.18em;text-transform:uppercase;color:#8E8677;margin:0" data-i18n="lbl_hours">Hours</p>
+        <p style="margin-top:8px;font-family:var(--mono);font-size:10px;line-height:1.9;color:#CBC3B3">평일 09:00–18:00 · 토 09:00–13:00</p>
+        <p style="margin-top:10px;font-family:var(--mono);font-size:9px;color:#8E8677" data-i18n="foot_lang">EN · KO · JA · ZH · ES · VI</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>호성한의원 · Gyeongju · near the station</span>
+      <span>© 2026 Atelier Web · concept</span>
+    </div>
+  </div>
+</footer>
+
+<noscript><div style="position:fixed;left:0;right:0;bottom:0;z-index:80;background:#15140F;color:#EEE9DF;font-family:monospace;font-size:9px;padding:9px 14px;text-align:center">JavaScript is off. Open this page in Safari or Chrome for the six-language switch.</div></noscript>
+
+<script>
+window.I18N = {"en":{"lang_aria":"Language","lbl_hours":"Hours","lbl_address":"Address","lbl_getting":"Getting here","lbl_email":"Email","lbl_phone":"Phone","lbl_messenger":"Message","concept_badge":"Concept preview · Atelier Web","concept_note":"This page is an unsolicited concept preview prepared by Atelier Web. It is not the official website of 호성한의원.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"Talk to us directly","cta_email":"Write an email","brand_sub":"Korean medicine · Gyeongju","nav1":"Treatment","nav2":"Visit","nav3":"Contact","nav_cta":"Ask about a visit","hero_kick":"Wonwha-ro · Gyeongju Station","hero_title":"Beside Gyeongju Station, <em>a clinic that takes its time.</em>","hero_lede":"Hosung is a Korean medicine clinic fifty metres north of Gyeongju Station. It treats in internal medicine, gynaecology, paediatrics and the Sasang constitution, and has parking at the building.","cta1":"Treatment areas","cta2":"Visit and hours","art_note":"A clinic near the station","art_quote":"“A quiet room, and enough time to explain.”","art_fact":"Internal medicine · gynaecology · paediatrics","sec1_kick":"01 — Treatment","sec1_title":"Four areas of Korean medicine.","sec1_lede":"The clinic covers Korean internal medicine, gynaecology, paediatrics and the Sasang constitution. Please ask the clinic directly about what a visit involves and what it costs.","i1_n":"Korean internal medicine","i1_d":"Consultation and treatment in Korean internal medicine.","i2_n":"Korean gynaecology","i2_d":"Care in Korean gynaecology, by appointment.","i3_n":"Korean paediatrics","i3_d":"Care for children in Korean paediatrics.","i4_n":"Sasang constitution","i4_d":"Consultation on the Sasang constitution.","sec2_kick":"02 — Visit and hours","sec2_title":"Fifty metres north of Gyeongju Station.","h1_l":"Weekdays","h1_v":"09:00–18:00","h2_l":"Saturday","h2_v":"09:00–13:00","h3_l":"Lunch","h3_v":"12:30–14:00","addr":"1F Hosung Building, 280 Wonwha-ro, Gyeongju, Gyeongsangbuk-do (Seongdong-dong 43-2)","transit":"Fifty metres north of Gyeongju Station, across from the north side of Seongdong Market. Parking is available. Closed Sundays and public holidays.","foot_tagline":"A Korean medicine clinic near Gyeongju Station — internal medicine, gynaecology, paediatrics and Sasang."},"ko":{"lang_aria":"언어 선택","lbl_hours":"영업시간","lbl_address":"주소","lbl_getting":"오시는 길","lbl_email":"이메일","lbl_phone":"전화","lbl_messenger":"메신저","concept_badge":"시안 미리보기 · Atelier Web","concept_note":"이 페이지는 Atelier Web이 제안용으로 만든 시안이며 호성한의원의 공식 홈페이지가 아닙니다.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"바로 연락하기","cta_email":"이메일 보내기","brand_sub":"경주 한의원 · 경주역","nav1":"진료","nav2":"방문 안내","nav3":"문의","nav_cta":"진료 문의","hero_kick":"경주 원화로 · 경주역","hero_title":"경주역 곁에서, <em>천천히 살피는 진료.</em>","hero_lede":"호성한의원은 경주역 북편 50m에 있는 한의원입니다. 한방내과와 한방부인과, 한방소아과, 사상체질과를 진료하고, 건물에 주차할 수 있습니다.","cta1":"진료 분야","cta2":"방문 안내","art_note":"역 앞의 작은 진료실","art_quote":"“조용한 진료실, 그리고 설명할 시간.”","art_fact":"한방내과 · 부인과 · 소아과 · 사상체질","sec1_kick":"01 — 진료","sec1_title":"네 갈래의 한방 진료.","sec1_lede":"한방내과, 한방부인과, 한방소아과, 사상체질과를 진료합니다. 방문 시 진료 내용과 비용은 의원에 직접 문의해 주세요.","i1_n":"한방내과","i1_d":"한방내과 진료와 상담.","i2_n":"한방부인과","i2_d":"한방부인과 진료, 예약 후 방문.","i3_n":"한방소아과","i3_d":"어린이를 위한 한방소아과 진료.","i4_n":"사상체질과","i4_d":"사상체질 상담과 진료.","sec2_kick":"02 — 방문 안내","sec2_title":"경주역 북편 50m.","h1_l":"평일","h1_v":"09:00–18:00","h2_l":"토요일","h2_v":"09:00–13:00","h3_l":"점심","h3_v":"12:30–14:00","addr":"경상북도 경주시 원화로 280 (성동동 43-2) 호성빌딩 1층","transit":"경주역 북편 50m, 성동시장 북편 맞은편입니다. 주차할 수 있습니다. 일요일과 공휴일은 휴진입니다.","foot_tagline":"경주역 곁의 한의원 — 한방내과, 부인과, 소아과, 사상체질."},"ja":{"lang_aria":"言語","lbl_hours":"営業時間","lbl_address":"住所","lbl_getting":"アクセス","lbl_email":"メール","lbl_phone":"電話","lbl_messenger":"メッセージ","concept_badge":"コンセプトプレビュー · Atelier Web","concept_note":"このページは Atelier Web が提案用に制作したコンセプトで、호성한의원 の公式サイトではありません。","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"直接のご連絡","cta_email":"メールを書く","brand_sub":"慶州 韓医院","nav1":"診療","nav2":"ご来院案内","nav3":"お問い合わせ","nav_cta":"診療の相談","hero_kick":"慶州 ウォンファ路 · 慶州駅","hero_title":"慶州駅のそばで、<em>ゆっくり診る診療。</em>","hero_lede":"ホソン韓医院は慶州駅の北50mにある韓医院です。韓方内科、韓方婦人科、韓方小児科、四象体質科を診療し、建物に駐車できます。","cta1":"診療分野","cta2":"ご来院案内","art_note":"駅前の小さな診療室","art_quote":"「静かな診療室、そして説明する時間。」","art_fact":"韓方内科 · 婦人科 · 小児科 · 四象","sec1_kick":"01 — 診療","sec1_title":"四つの韓方診療。","sec1_lede":"韓方内科、韓方婦人科、韓方小児科、四象体質科を診療します。診療内容と費用は医院に直接お問い合わせください。","i1_n":"韓方内科","i1_d":"韓方内科の診療と相談。","i2_n":"韓方婦人科","i2_d":"韓方婦人科の診療、ご予約のうえご来院ください。","i3_n":"韓方小児科","i3_d":"お子さまのための韓方小児科診療。","i4_n":"四象体質科","i4_d":"四象体質の相談と診療。","sec2_kick":"02 — ご来院案内","sec2_title":"慶州駅の北50m。","h1_l":"平日","h1_v":"09:00〜18:00","h2_l":"土曜","h2_v":"09:00〜13:00","h3_l":"昼休み","h3_v":"12:30〜14:00","addr":"慶尚北道慶州市ウォンファ路280（ソンドン洞43-2）ホソンビル1階","transit":"慶州駅の北50m、ソンドン市場の北側の向かいです。駐車できます。日曜と祝日は休診です。","foot_tagline":"慶州駅そばの韓医院 — 韓方内科、婦人科、小児科、四象体質。"},"zh":{"lang_aria":"语言","lbl_hours":"营业时间","lbl_address":"地址","lbl_getting":"交通","lbl_email":"邮箱","lbl_phone":"电话","lbl_messenger":"消息","concept_badge":"方案预览 · Atelier Web","concept_note":"本页面是 Atelier Web 制作的概念方案，并非 호성한의원 的官方网站。","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"直接联系","cta_email":"写邮件","brand_sub":"庆州 韩医院","nav1":"诊疗","nav2":"到院指南","nav3":"联系","nav_cta":"诊疗咨询","hero_kick":"庆州 元晓路 · 庆州站","hero_title":"庆州站旁，<em>慢慢查看的诊疗。</em>","hero_lede":"浩成韩医院位于庆州站北侧50米。诊疗韩方内科、韩方妇科、韩方儿科与四象体质科，楼内可停车。","cta1":"诊疗领域","cta2":"到院指南","art_note":"车站旁的小诊室","art_quote":"“安静的诊室，和说明的时间。”","art_fact":"韩方内科 · 妇科 · 儿科 · 四象","sec1_kick":"01 — 诊疗","sec1_title":"四个韩方诊疗领域。","sec1_lede":"诊疗韩方内科、韩方妇科、韩方儿科与四象体质科。诊疗内容与费用请直接向医院咨询。","i1_n":"韩方内科","i1_d":"韩方内科诊疗与咨询。","i2_n":"韩方妇科","i2_d":"韩方妇科诊疗，请预约后到院。","i3_n":"韩方儿科","i3_d":"为儿童准备的韩方儿科诊疗。","i4_n":"四象体质科","i4_d":"四象体质咨询与诊疗。","sec2_kick":"02 — 到院指南","sec2_title":"庆州站北侧50米。","h1_l":"平日","h1_v":"09:00–18:00","h2_l":"周六","h2_v":"09:00–13:00","h3_l":"午休","h3_v":"12:30–14:00","addr":"庆尚北道庆州市元晓路280（城东洞43-2）浩成大厦一层","transit":"庆州站北侧50米，城东市场北侧对面。可以停车。周日与公休日休诊。","foot_tagline":"庆州站旁的韩医院 — 韩方内科、妇科、儿科与四象体质。"},"es":{"lang_aria":"Idioma","lbl_hours":"Horario","lbl_address":"Dirección","lbl_getting":"Cómo llegar","lbl_email":"Correo","lbl_phone":"Teléfono","lbl_messenger":"Mensaje","concept_badge":"Vista de concepto · Atelier Web","concept_note":"Esta página es una propuesta de concepto preparada por Atelier Web. No es el sitio oficial de 호성한의원.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"Contacto directo","cta_email":"Escribir un correo","brand_sub":"Medicina coreana · Gyeongju","nav1":"Consulta","nav2":"Visita","nav3":"Contacto","nav_cta":"Consultar visita","hero_kick":"Wonwha-ro · estación de Gyeongju","hero_title":"Junto a la estación de Gyeongju, <em>una consulta sin prisa.</em>","hero_lede":"Hosung es una clínica de medicina coreana a cincuenta metros al norte de la estación de Gyeongju. Atiende medicina interna, ginecología, pediatría y constitución Sasang, y hay aparcamiento en el edificio.","cta1":"Áreas de consulta","cta2":"Visita y horario","art_note":"Una clínica junto a la estación","art_quote":"«Una sala tranquila y tiempo para explicar.»","art_fact":"Interna · ginecología · pediatría","sec1_kick":"01 — Consulta","sec1_title":"Cuatro áreas de medicina coreana.","sec1_lede":"La clínica cubre medicina interna coreana, ginecología, pediatría y constitución Sasang. Consulte directamente con la clínica qué incluye una visita y cuánto cuesta.","i1_n":"Medicina interna coreana","i1_d":"Consulta y tratamiento de medicina interna coreana.","i2_n":"Ginecología coreana","i2_d":"Atención de ginecología coreana, con cita previa.","i3_n":"Pediatría coreana","i3_d":"Atención infantil de pediatría coreana.","i4_n":"Constitución Sasang","i4_d":"Consulta sobre la constitución Sasang.","sec2_kick":"02 — Visita y horario","sec2_title":"Cincuenta metros al norte de la estación.","h1_l":"Laborables","h1_v":"09:00–18:00","h2_l":"Sábado","h2_v":"09:00–13:00","h3_l":"Comida","h3_v":"12:30–14:00","addr":"1F Hosung Building, 280 Wonwha-ro, Gyeongju, Gyeongsangbuk-do (Seongdong-dong 43-2)","transit":"Cincuenta metros al norte de la estación de Gyeongju, frente al lado norte del mercado Seongdong. Hay aparcamiento. Cerrado domingos y festivos.","foot_tagline":"Una clínica de medicina coreana junto a la estación de Gyeongju: interna, ginecología, pediatría y Sasang."},"vi":{"lang_aria":"Ngôn ngữ","lbl_hours":"Giờ mở cửa","lbl_address":"Địa chỉ","lbl_getting":"Đường đi","lbl_email":"Email","lbl_phone":"Điện thoại","lbl_messenger":"Tin nhắn","concept_badge":"Bản xem trước ý tưởng · Atelier Web","concept_note":"Trang này là bản phác thảo ý tưởng do Atelier Web thực hiện, không phải website chính thức của 호성한의원.","foot_lang":"EN · KO · JA · ZH · ES · VI","contact_title":"Liên hệ trực tiếp","cta_email":"Gửi email","brand_sub":"Y học Hàn Quốc · Gyeongju","nav1":"Khám","nav2":"Đến phòng khám","nav3":"Liên hệ","nav_cta":"Hỏi khám","hero_kick":"Wonwha-ro · ga Gyeongju","hero_title":"Bên ga Gyeongju, <em>một buổi khám chậm rãi.</em>","hero_lede":"Hosung là phòng khám y học Hàn Quốc cách ga Gyeongju 50 mét về phía bắc. Nơi đây khám nội khoa, phụ khoa, nhi khoa và thể chất Sasang, có chỗ đỗ xe trong tòa nhà.","cta1":"Lĩnh vực khám","cta2":"Đến phòng khám","art_note":"Phòng khám nhỏ bên ga","art_quote":"“Phòng khám yên tĩnh, và thời gian để giải thích.”","art_fact":"Nội khoa · phụ khoa · nhi khoa","sec1_kick":"01 — Khám","sec1_title":"Bốn lĩnh vực y học Hàn Quốc.","sec1_lede":"Phòng khám nhận nội khoa, phụ khoa, nhi khoa và thể chất Sasang. Vui lòng hỏi trực tiếp phòng khám về nội dung và chi phí một lần khám.","i1_n":"Nội khoa Hàn Quốc","i1_d":"Khám và tư vấn nội khoa Hàn Quốc.","i2_n":"Phụ khoa Hàn Quốc","i2_d":"Khám phụ khoa Hàn Quốc, cần đặt hẹn.","i3_n":"Nhi khoa Hàn Quốc","i3_d":"Khám nhi khoa Hàn Quốc cho trẻ em.","i4_n":"Thể chất Sasang","i4_d":"Tư vấn và khám thể chất Sasang.","sec2_kick":"02 — Đến phòng khám","sec2_title":"50 mét về phía bắc ga Gyeongju.","h1_l":"Ngày thường","h1_v":"09:00–18:00","h2_l":"Thứ bảy","h2_v":"09:00–13:00","h3_l":"Nghỉ trưa","h3_v":"12:30–14:00","addr":"1F Hosung Building, 280 Wonwha-ro, Gyeongju, Gyeongsangbuk-do (Seongdong-dong 43-2)","transit":"Cách ga Gyeongju 50 mét về phía bắc, đối diện phía bắc chợ Seongdong. Có chỗ đỗ xe. Nghỉ chủ nhật và ngày lễ.","foot_tagline":"Phòng khám y học Hàn Quốc bên ga Gyeongju — nội khoa, phụ khoa, nhi khoa và Sasang."}};
+</script>
+<script>
+(function(){
+  var dict = window.I18N || {}, LANGS = ['en','ko','ja','zh','es','vi'], current = 'ko';
+  function t(k){
+    var pack = dict[current] || dict.en || {};
+    if (pack[k] !== undefined) return pack[k];
+    return (dict.en && dict.en[k] !== undefined) ? dict.en[k] : '';
+  }
+  function apply(lang){
+    if (LANGS.indexOf(lang) < 0) lang = 'en';
+    current = lang;
+    document.documentElement.setAttribute('lang', lang === 'zh' ? 'zh-Hans' : lang);
+    document.documentElement.setAttribute('data-lang', lang);
+    document.querySelectorAll('[data-i18n]').forEach(function(el){
+      var v = t(el.getAttribute('data-i18n'));
+      if (v !== '') el.innerHTML = v;
+    });
+    document.querySelectorAll('[data-i18n-aria]').forEach(function(el){
+      var v = t(el.getAttribute('data-i18n-aria'));
+      if (v !== '') el.setAttribute('aria-label', v);
+    });
+    document.querySelectorAll('.lang').forEach(function(b){
+      var on = b.getAttribute('data-lang') === lang;
+      b.classList.toggle('is-on', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    try { localStorage.setItem('aw_concept_lang', lang); } catch(e) {}
+  }
+  document.querySelectorAll('.lang').forEach(function(b){
+    b.addEventListener('click', function(){ apply(b.getAttribute('data-lang')); });
+  });
+  var saved = null;
+  try { saved = localStorage.getItem('aw_concept_lang'); } catch(e) {}
+  if (LANGS.indexOf(saved) < 0) saved = 'ko';
+  apply(saved);
+})();
+</script>
+</body>
+</html>
